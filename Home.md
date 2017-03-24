@@ -1,0 +1,45 @@
+Welcome to the raven wiki!
+
+# Installation Notes:
+
+## Needed dependencies
+
+There are several ways to get the dependencies:
+
+Ubuntu (16.04 and newer, otherwise conda or pip should be used):
+```
+sudo apt-get install libtool git python-dev swig g++ \
+  python3-dev python-numpy python-sklearn python-h5py
+```
+
+Fedora:
+
+```
+dnf install swig libtool gcc-c++ redhat-rpm-config python-devel \
+  python3-devel numpy h5py scipy python-scikit-learn \
+  python-matplotlib-qt4
+```
+
+Miniconda (after conda is installed from https://conda.io/miniconda.html )
+
+```
+conda create --name raven_libraries -y numpy=1.11.0 \
+h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
+matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
+```
+
+## Obtaining:
+
+```
+git clone git@github.com:idaholab/raven.git
+cd raven
+git checkout devel
+git submodule update --init moose
+```
+
+## Compiling and Testing
+
+```
+make -j2
+./run_tests -j2
+```
