@@ -31,7 +31,7 @@ matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
 ## Obtaining:
 
 ```
-git clone git@github.com:idaholab/raven.git
+git clone https://github.com/idaholab/raven.git
 cd raven
 git checkout devel
 git submodule update --init moose
