@@ -36,7 +36,7 @@ cd raven
 git checkout devel
 git submodule update --init moose
 ```
-Note. Be sure to have an SSHKey registered in your GITHUB profile
+**Note:** _Be sure to have an SSHKey registered in your GITHUB profile (profile/settings/SSH and GPC keys)_
 
 ## Compiling and Testing
 
