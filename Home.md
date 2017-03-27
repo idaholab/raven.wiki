@@ -28,6 +28,15 @@ h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
 matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
 ```
 
+For macOS, first, obtain the Xcode Command Line Tools by running 
+```
+xcode-select --install
+```
+
+then, get XQuartz 2.7.9 https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.9.dmg
+
+then, get Miniconda, and install the rest of the dependencies from Miniconda.
+
 ## Obtaining:
 
 ```
