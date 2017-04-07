@@ -1,55 +1,24 @@
-Welcome to the raven wiki!
+# For users 
+ * [Installing RAVEN](intallationMain)
+ * [Running RAVEN](runningRAVEN)
+ * [Troubleshooting](Troubleshooting)
+ * [Reporting an issue](contributing) 
+  
+# For developers  
+ * [Development guide](Developer_Information)
+ * [Nuclear Quality Assurance (NQA)](qa-page)
+ * [Advanced Installation Methods](installationAdvanced)
+  
+# Documents 
+ * [Raven user manual (PDF) - stable Branch](raven_user_manual.pdf)
+ * [User guide - stable Branch](https://hpcgitlab.inl.gov/idaholab/raven/tree/devel/Workshop/PSA2015_Workshop/presentations/external_models_and_codes_coupling.pptx)
+ * [Theory manual - stable Branch](raven_user_guide.pdf)
+ * [Workshop slide sets - stable Branch](workshop) 
+  
+# [About us](aboutUs) 
 
-# Installation Notes:
+# [Contributing](contributing)  
 
-## Needed dependencies
+[Installing RAVEN Libraries](Installing_RAVEN_Libraries)
 
-There are several ways to get the dependencies:
-
-Ubuntu (16.04 and newer, otherwise conda or pip should be used):
-```
-sudo apt-get install libtool git python-dev swig g++ \
-  python3-dev python-numpy python-sklearn python-h5py
-```
-
-Fedora:
-
-```
-dnf install swig libtool gcc-c++ redhat-rpm-config python-devel \
-  python3-devel numpy h5py scipy python-scikit-learn \
-  python-matplotlib-qt4
-```
-
-Miniconda (after conda is installed from https://conda.io/miniconda.html )
-
-```
-conda create --name raven_libraries -y numpy=1.11.0 \
-h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
-matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
-```
-
-For macOS, first, obtain the Xcode Command Line Tools by running 
-```
-xcode-select --install
-```
-
-then, get XQuartz 2.7.9 https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.9.dmg
-
-then, get Miniconda, and install the rest of the dependencies from Miniconda.
-
-## Obtaining:
-
-```
-git clone https://github.com/idaholab/raven.git
-cd raven
-git checkout devel
-git submodule update --init moose
-```
-**Note:** _Be sure to have an SSHKey registered in your GITHUB profile (profile/settings/SSH and GPC keys)_
-
-## Compiling and Testing
-
-```
-make -j2
-./run_tests -j2
-```
+[Notes for Using on Falcon](Notes-for-using-on-Falcon)
