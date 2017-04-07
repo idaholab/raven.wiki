@@ -1,0 +1,37 @@
+# History
+
+The RAVEN development started in 2012 at the Idaho National Laboratory (INL). The programs that funded RAVEN are:
+* [NEAMS](http://energy.gov/ne/downloads/nuclear-energy-advanced-modeling-and-simulation-neams-program-plan): Nuclear Energy Advanced Modeling and Simulation 
+* [RISMC](http://www.energy.gov/ne/downloads/risk-informed-safety-margin-characterization-rismc-advanced-test): Risk Informed Safety Margin Characterization (as part of the Light Water Reactor Sustainability, [LWRS](https://lwrs.inl.gov/SitePages/Home.aspx), program)
+
+# People
+
+* Cristian Rabiti
+* Andrea Alfonsi
+* Joshua Cogliati
+* Diego Mandelli
+* Congjian Wang 
+* Daniel Maljovec 
+* Paul Talbot 
+* Robert Kinoshita 
+* Sonat Sen
+* Jong Suk Kim
+* Jun Chen 
+
+
+# Citing RAVEN
+
+The official RAVEN reference is the following:
+
+A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, R. Kinoshita, and A. Naviglio,"RAVEN and Dynamic Probabilistic Risk Assessment: Software Overview,"Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland), 2014.
+
+Bibtex entry:
+
+@inproceedings{RAVEN,  
+  author    = {A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, R. Kinoshita, and A. Naviglio},  
+  title     = {RAVEN and Dynamic Probabilistic Risk Assessment: Software Overview},  
+  booktitle = {Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland)},  
+  year      = {2014},  
+}
+
+
