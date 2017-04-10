@@ -22,3 +22,5 @@
 [Installing RAVEN Libraries](Installing_RAVEN_Libraries)
 
 [Notes for Using on Falcon](Notes-for-using-on-Falcon)
+
+Mailing List: https://groups.google.com/forum/#!forum/inl-raven-users
