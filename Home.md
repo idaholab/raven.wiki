@@ -1,5 +1,5 @@
 
-**# Note that this wiki page is in work in progress**
+# NOTE THAT THIS PAGE IS WORK IN PROGRESS. SOME LINKS WILL NOT WORK YET
 
 
 # For users 
