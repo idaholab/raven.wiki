@@ -51,5 +51,5 @@ git submodule update --init moose
 
 ```
 make -j[ _here the number of cores you want to use_ ]
-./run_tests -j_[here the number of cores you want to use]_
+./run_tests -j _[here the number of cores you want to use]_
 ```
