@@ -26,7 +26,7 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 
 The official RAVEN reference is the following:
 
-A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, R. Kinoshita, and A. Naviglio,"RAVEN and Dynamic Probabilistic Risk Assessment: Software Overview,"Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland), 2014.
+A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, R. Kinoshita, and A. Naviglio,"RAVEN and Dynamic Probabilistic Risk Assessment: Software Overview," Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland), 2014.
 
 Bibtex entry:
 
