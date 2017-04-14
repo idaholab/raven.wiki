@@ -6,8 +6,8 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * NRHES: Nuclear-Renewable Hybrid Energy Systems
 # People
 
-* Cristian Rabiti
-* Andrea Alfonsi
+* Cristian Rabiti (Manager)
+* Andrea Alfonsi (Technical Lead)
 * Joshua Cogliati
 * Diego Mandelli
 * Congjian Wang 
@@ -16,7 +16,10 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * Robert Kinoshita 
 * Sonat Sen
 * Jong Suk Kim
-* Jun Chen 
+* Jun Chen
+* Alessandro Bandini
+* Ivan Rinaldi
+* Claudia Picoco
 
 
 # Citing RAVEN
@@ -33,4 +36,3 @@ Bibtex entry:
   booktitle = {Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland)},  
   year      = {2014},  
 }
-
