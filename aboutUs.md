@@ -36,20 +36,20 @@ C. Rabiti, A. Alfonsi, J. Cogliati, D. Mandelli, R. Kinoshita, S. Sen, C. Wang, 
 
 Bibtex entries:
 
-@techreport{RAVENtheoryMan,
+@techreport{RAVENtheoryMan,  
   author      = {A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, C. Wang, P. W. Talbot, D. P. Maljovec, C. Smith},  
-  title       = {RAVEN Theory Manual and User Guide}, 
+  title       = {RAVEN Theory Manual and User Guide},  
   institution = {Idaho National Laboratory (INL)}   
   booktitle   = {INL/EXT-16-38178},  
-  year        = {2017},
+  year        = {2017},  
 }
 
 @techreport{RAVENuserMan,
   author      = {C. Rabiti, A. Alfonsi, J. Cogliati, D. Mandelli, R. Kinoshita, S. Sen, C. Wang, J. Chen},  
-  title       = {RAVEN User Manual},
-  institution = {Idaho National Laboratory (INL)}  
-  booktitle   = {INL/EXT-15-34123},  
-  year        = {2017},
+  title       = {RAVEN User Manual},  
+  institution = {Idaho National Laboratory (INL)}   
+  booktitle   = {INL/EXT-15-34123},   
+  year        = {2017},  
 }
 
  
