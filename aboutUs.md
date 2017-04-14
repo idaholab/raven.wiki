@@ -3,7 +3,7 @@
 The RAVEN development started in 2012 at the Idaho National Laboratory (INL). The programs that funded RAVEN are:
 * [NEAMS](http://energy.gov/ne/downloads/nuclear-energy-advanced-modeling-and-simulation-neams-program-plan): Nuclear Energy Advanced Modeling and Simulation 
 * [RISMC](http://www.energy.gov/ne/downloads/risk-informed-safety-margin-characterization-rismc-advanced-test): Risk Informed Safety Margin Characterization (as part of the Light Water Reactor Sustainability, [LWRS](https://lwrs.inl.gov/SitePages/Home.aspx), program)
-
+* NRHES: Nuclear-Renewable Hybrid Energy Systems
 # People
 
 * Cristian Rabiti
@@ -33,5 +33,4 @@ Bibtex entry:
   booktitle = {Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland)},  
   year      = {2014},  
 }
-
 
