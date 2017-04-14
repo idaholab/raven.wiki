@@ -27,15 +27,31 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 
 # Citing RAVEN
 
-The official RAVEN reference is the following:
+The official RAVEN references are the following:
 
-A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, R. Kinoshita, and A. Naviglio,"RAVEN and Dynamic Probabilistic Risk Assessment: Software Overview," Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland), 2014.
+A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, C. Wang, P. W. Talbot, D. P. Maljovec, C. Smith, "RAVEN Theory Manual and User Guide," INL/EXT-16-38178, Printed March 2017
 
-Bibtex entry:
+C. Rabiti, A. Alfonsi, J. Cogliati, D. Mandelli, R. Kinoshita, S. Sen, C. Wang, J. Chen, "RAVEN User Manual," INL/EXT-15-34123, Printed March 2017
 
-@inproceedings{RAVEN,  
-  author    = {A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, R. Kinoshita, and A. Naviglio},  
-  title     = {RAVEN and Dynamic Probabilistic Risk Assessment: Software Overview},  
-  booktitle = {Proceedings of European Safety and Reliability Conference (ESREL), Wroklaw (Poland)},  
-  year      = {2014},  
+
+Bibtex entries:
+@techreport{RAVENtheoryMan,
+  author      = {A. Alfonsi, C. Rabiti, D. Mandelli, J. Cogliati, C. Wang, P. W. Talbot, D. P. Maljovec, C. Smith},  
+  title       = {RAVEN Theory Manual and User Guide}, 
+  institution = {Idaho National Laboratory (INL)}   
+  booktitle   = {INL/EXT-16-38178},  
+  year        = {2017},
 }
+
+@techreport{RAVENuserMan,
+  author      = {C. Rabiti, A. Alfonsi, J. Cogliati, D. Mandelli, R. Kinoshita, S. Sen, C. Wang, J. Chen},  
+  title       = {RAVEN User Manual},
+  institution = {Idaho National Laboratory (INL)}  
+  booktitle   = {INL/EXT-15-34123},  
+  year        = {2017},
+}
+
+ 
+
+
+
