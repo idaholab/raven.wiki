@@ -7,6 +7,7 @@
  * [Running RAVEN](runningRAVEN)
  * [Troubleshooting](Troubleshooting)
  * [Reporting an issue](contributing) 
+ * [Notes for Using on Falcon](Notes-for-using-on-Falcon)
   
 # For developers  
  * [Development guide](Developer_Information)
@@ -24,7 +25,5 @@
 # [Contributing](contributing)  
 
 [Installing RAVEN Libraries](Installing_RAVEN_Libraries)
-
-[Notes for Using on Falcon](Notes-for-using-on-Falcon)
 
 Users mailing List: https://groups.google.com/forum/#!forum/inl-raven-users

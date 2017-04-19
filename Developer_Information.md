@@ -8,18 +8,9 @@
 *  [Install Test Results](install-testing-results)
 *  [Quality Assurance Page](qa-page)
 *  [RAVEN Review Checklists](development-checklists)
-* [Advanced Git Tips and Tricks](git-tricks)
+*  [Advanced Git Tips and Tricks](git-tricks)
 
 # Development workflow
-
-## Update crow and raven
-
-```
-cd crow
-git pull
-cd ../raven
-git pull
-```
 
 ## Create a new development branch
 
