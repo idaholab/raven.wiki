@@ -1,4 +1,4 @@
-## Installation of RAVEN libraries
+### Installation of RAVEN libraries
 RAVEN libraries can be installed using two alternative methods:
 * apt-get
 ```
@@ -21,8 +21,8 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 ```
 [~]>mkdir projects
 [~]>cd projects
-[~/projects]>
 [~/projects]>git clone https://github.com/idaholab/raven.git
+[~/projects]>cd raven
 [~/projects/raven]>git submodule update --init crow moose
 ```
 ### Compiling RAVEN
