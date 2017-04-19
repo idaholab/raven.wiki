@@ -35,9 +35,16 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 ```
 [~/projects/raven]>./run_tests -j2
 ```
+A large number of tests are run in order to check that the installation step has been successful.
+At the end, a screen output is generated similar to the one below:
+```
+383 passed, 19 skipped, 0 pending, 0 failed
+```
 ### Update RAVEN 
 ```
 [~/projects]>cd raven
 [~/projects/raven]>git pull
 [~/projects/raven]>./run_tests -j2
+```
+
 ```
