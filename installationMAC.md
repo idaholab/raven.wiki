@@ -1,17 +1,3 @@
-For both methods the XCode command line tools package from Apple Computer is needed.  This package provides the C++ compilers and git source code control tools needed to obtain and build RAVEN. It is freely available from the
-Apple developer site (download and install the appropriate link for your version of OSX): 
- * For El Capitan download and install: 
-
-     https://developer.apple.com/downloads/index.action?name=for%20Xcode
-
- * For Yosemite download and install: 
-
-     https://developer.apple.com/downloads/index.action?name=for%20Xcode%20-
-
-# Installation through GitLab
-<a name="GitLab"></a>
-### Setup SSH keys
-
 ### Installation of RAVEN libraries
 For macOS systems perform the following:
 * obtain the Xcode Command Line Tools by running 
