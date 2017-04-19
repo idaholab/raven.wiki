@@ -2,7 +2,8 @@
 RAVEN libraries can be installed using two alternative methods:
 * apt-get
 ```
-sudo apt-get install libtool git python-dev swig g++ python3-dev python-numpy python-sklearn python-h5py
+sudo apt-get install libtool git python-dev swig g++ 
+python3-dev python-numpy python-sklearn python-h5py
 ```
 * Miniconda (you can install Miniconda from https://conda.io/miniconda.html)
 ```
@@ -13,7 +14,8 @@ matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
 
 Optionally, if you want to be able to edit and rebuild the manual, you can install TEX Live and its related packages:
 ```
-[~/projects]>sudo apt-get install texlive-latex-base texlive-extra-utils texlive-latex-extra texlive-math-extra
+[~/projects]>sudo apt-get install texlive-latex-base 
+texlive-extra-utils texlive-latex-extra texlive-math-extra
 ```
 
 ### Clone RAVEN
