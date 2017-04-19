@@ -24,6 +24,5 @@
 
 # [Contributing](contributing)  
 
-[Installing RAVEN Libraries](Installing_RAVEN_Libraries)
 
 Users mailing List: https://groups.google.com/forum/#!forum/inl-raven-users
