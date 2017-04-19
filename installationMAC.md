@@ -1,10 +1,10 @@
 ### Installation of RAVEN libraries
 For macOS systems perform the following:
-* obtain the Xcode Command Line Tools by running 
+* obtain the Xcode Command Line Tools by launching the Terminal and type:
 ```
 xcode-select --install
 ```
-* get XQuartz 2.7.9 https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.9.dmg
+* install XQuartz 2.7.9 https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.9.dmg
 * install Miniconda (you can install Miniconda from https://conda.io/miniconda.html)
 * install raven libraries
 ```
