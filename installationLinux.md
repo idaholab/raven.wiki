@@ -1,9 +1,14 @@
 ### Installation of RAVEN libraries
 RAVEN libraries can be installed using two alternative methods:
-* apt-get
+* apt-get (Ubuntu) or dnf (Fedora)
 ```
 sudo apt-get install libtool git python-dev swig g++ 
 python3-dev python-numpy python-sklearn python-h5py
+```
+```
+dnf install swig libtool gcc-c++ redhat-rpm-config python-devel \
+  python3-devel numpy h5py scipy python-scikit-learn \
+  python-matplotlib-qt4
 ```
 * Miniconda (you can install Miniconda from https://conda.io/miniconda.html)
 ```
