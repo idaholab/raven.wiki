@@ -16,19 +16,19 @@ matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
 ### Clone RAVEN
 Open a terminal window and cd into the folder where you want to install RAVEN (e.g., projects)
 ```
-[~]>mkdir projects
-[~]>cd projects
-[~/projects]>git clone https://github.com/idaholab/raven.git
-[~/projects]>cd raven
-[~/projects/raven]>git submodule update --init crow moose
+[~]> mkdir projects
+[~]> cd projects
+[~/projects]> git clone https://github.com/idaholab/raven.git
+[~/projects]> cd raven
+[~/projects/raven]> git submodule update --init moose
 ```
 ### Compiling RAVEN
 ```
-[~/projects/raven]>make -j2 
+[~/projects/raven]> make -j2 
 ```
 ### Test RAVEN installation
 ```
-[~/projects/raven]>./run_tests -j2
+[~/projects/raven]> ./run_tests -j2
 ```
 A large number of tests are run in order to check that the installation step has been successful.
 At the end, a screen output is generated similar to the one below:
@@ -37,8 +37,9 @@ At the end, a screen output is generated similar to the one below:
 ```
 ### Update RAVEN 
 ```
-[~/projects]>cd raven
-[~/projects/raven]>git pull
-[~/projects/raven]>./run_tests -j2
+[~/projects]> cd raven
+[~/projects/raven]> git pull
+[~/projects/raven]> make -j2
+[~/projects/raven]> ./run_tests -j2
 ```
 
