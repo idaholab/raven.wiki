@@ -408,45 +408,6 @@ An additional node is optionally available to demonstrate significant revisions 
 </Simulation>
 ```
 
-# Updating crow submodule
-
-First go into the raven directory.  Then initialize the crow submodule.
-
-```
-cd raven
-git submodule init crow
-git submodule update crow
-```
-
-Then go into the submodule crow, and checkout the version you want.
-
-```
-cd crow
-git checkout 0d0671da6e6a4bc8b6d5040cb9fbaa8bfcbfc6cd
-cd ..
-```
-
-Then add crow, and do a commit.
-
-```
-git add crow
-git diff --cached
-git commit
-```
-
-Then, if you don't want to use crow as a submodule, you can deinit it.
-
-```
-git submodule deinit crow
-```
-
-You can check which version of crow is being used by:
-
-```
-git submodule status
-```
-
-
 # Misc Tips and tricks
 
 Find out what a git push --force will do (add --dry-run):
