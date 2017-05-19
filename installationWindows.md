@@ -41,8 +41,8 @@ Note: This installation method has been revised since RAVEN became an open sourc
 ### Obtain and install the base MSYS2 system
 <a name="obtain-and-install-the-base-msys2-system"></a>
 ##### 1. Obtain the latest basic 64-bit MSYS2 installer from [https://msys2.github.io/](https://msys2.github.io/) (it is approximately 50 Megabytes in size):  
+
 ![MSYS2 Installer](images/MSYS2_Installer.png)
-[[https://github.com/idaholab/raven/wiki/blob/master/images/MSYS2_Installer.png]]
 
 ##### 2. The page with the download also contains installation instructions.  Perform the steps described there **up to step 6** to install an up-to-date MSYS2 system.  Make sure that you install to path C:\msys64.  Step 7 shows the installation of git source code control...we'll be doing that next.
 
@@ -179,19 +179,19 @@ In the revised installation, Python will be provided by the Miniconda distributi
 
 ##### 1. Download  and install the 64-bit installer for Python 2.7 from [https://conda.io/miniconda.html](https://conda.io/miniconda.html).  
 
-![Miniconda Download Link](images\Miniconda_download.png)
+![Miniconda Download Link](images/Miniconda_download.png)
 
 * The installer will ask whether Python should be installed for only for the logged in user or for all users.  Either will work, though for these instructions "Just Me" will be chosen.
 
-![Miniconda Install 1](images\Miniconda_install_1.png)
+![Miniconda Install 1](images/Miniconda_install_1.png)
 
 * In the install for "Just Me" case, the installer will suggest a path in your profile:
 
-![Miniconda Install 2](images\Miniconda_install_2.png)
+![Miniconda Install 2](images/Miniconda_install_2.png)
 
 * Have the installer add conda to your Windows PATH environment variable:
 
-![Miniconda Install 3](images\Miniconda_install_3.png)
+![Miniconda Install 3](images/Miniconda_install_3.png)
 
 * Press "Install" to perform the installation.
 
@@ -281,15 +281,15 @@ $ <b>vim ~/.bashrc</b>
 
 Then add three lines for the new path entries as shown in the example and save the file:
 
-![image](/uploads/36ea9f09fb3cbfcaa9c92f768a67ae9d/image.png)
+![Editing bashrc in vim](images/bashrc_path_vim.png)
 
 If a Windows-based editor is desired, _Wordpad_ may be used.  Although _Notepad_ is often used for such tasks, it is less suited for this application because it does not properly display the line endings style used in MSYS2.  Another excellent (and free) editor that is also good for editing RAVEN input files is [Notepad++](https://notepad-plus-plus.org/).  When using a Windows editor, navigation will be needed to open the existing _.bashrc_ file:
 
-![image](/uploads/a8860c3786a7a6388803b5f4ec806d91/image.png)
+![Finding bashrc in Wordpad](images/bashrc_path_wordpad_nav.png)
 
 Add the new lines to the end of the _.bashrc_ file like the example below:
 
-![image](/uploads/f75bc7a832c1e73a9cf5b165fd8751c8/image.png)
+![Editing bashrc in Wordpad](images/bashrc_path_wordpad_edit.png)
 
 After making the changes in the file, all new MSYS2 shells opened will have the proper paths set up. 
 
