@@ -24,6 +24,8 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * Ivan Rinaldi
 * Claudia Picoco
 
+![raven team photo](images/ravenTeamPhoto.JPG)
+
 
 # Citing RAVEN
 

@@ -1,0 +1,110 @@
+# Missing libraries
+
+If there are missing libraries, (for example if you get errors like ```ImportError: No module named sklearn```) then the [Installing RAVEN Libraries](Installing_RAVEN_Libraries) page should be used to try and fix the problem.
+
+In the raven directory, the command:
+
+```
+./run_tests --library_report
+```
+can be used to see which libraries are being used and which are missing.
+
+## Missing sklearn in Mavericks
+
+Older versions of the MOOSE redistributable package (From http://mooseframework.org/getting-started/osx/ ) contains everything needed to run RAVEN except the *scikit-learn* package for Python.  If this package is missing, running the tests looks like this...
+
+```
+[RAVENUser][~/projects/raven]> ./run_tests 
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: No module named sklearn
+No raven_libs found and missing modules sklearn
+core_example.PWR_CoreChannel_pre_dist.................................... skipped (Broken for unknown reason)
+core_example.PWR_CoreChannel_controlled_var_csv......... skipped (Broken, and Josh is not sure what it te...)
+core_example.TypPWR_Mult_CoreChannels_control_csv................................. skipped (Relap issue #111)
+core_example.TypPWR_Mult_CoreChannels_control..................................... skipped (Relap issue #111)
+check_errors.missing_python_file.......................................................................... OK
+core_example.simple_branch................................................................................ OK
+core_example.pump......................................................................................... OK
+DtControlAndProximity.Dt_controlling_test................................................................. OK
+DtControlAndProximity.TimeController_test................................................................. OK
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: No module named sklearn
+framework.simple_framework skipped (Missing python modules: sklearn PYTHONPATH=/Users/bobk/raven_libs/pylibs/lib/python2.7/site-packages/:/opt/moose/distcc-3.2rc1/lib/python2.6/site-packages)
+```
+
+Fortunately, the redistributable includes the Miniconda package manager which can be used to install it.
+
+```
+[RAVENUser][~]> sudo su
+Password:
+sh-3.2# conda install scikit-learn
+Fetching package metadata: ....
+Solving package specifications: .
+Package plan for installation in environment /opt/moose/miniconda:
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    sqlite-3.8.4.1             |                1         824 KB
+    tk-8.5.18                  |                0         1.9 MB
+    conda-env-2.1.4            |           py27_0          15 KB
+    nose-1.3.4                 |           py27_1         189 KB
+    numpy-1.9.2                |           py27_0         2.9 MB
+    requests-2.6.0             |           py27_0         594 KB
+    setuptools-15.0            |           py27_0         436 KB
+    conda-3.10.1               |           py27_0         164 KB
+    pip-6.1.1                  |           py27_0         1.4 MB
+    scikit-learn-0.16.0        |       np19py27_0         3.3 MB
+    ------------------------------------------------------------
+                                           Total:        11.7 MB
+
+The following NEW packages will be INSTALLED:
+
+    nose:         1.3.4-py27_1     
+    pip:          6.1.1-py27_0     
+    scikit-learn: 0.16.0-np19py27_0
+
+The following packages will be UPDATED:
+
+    conda:        3.10.0-py27_0 --> 3.10.1-py27_0    
+    conda-env:    2.1.3-py27_0  --> 2.1.4-py27_0     
+    numpy:        1.9.1-py27_0  --> 1.9.2-py27_0     
+    requests:     2.5.3-py27_0  --> 2.6.0-py27_0     
+    setuptools:   12.2-py27_0   --> 15.0-py27_0      
+    sqlite:       3.8.4.1-0     --> 3.8.4.1-1        
+    tk:           8.5.15-0      --> 8.5.18-0         
+
+Proceed ([y]/n)? y
+
+Fetching packages ...
+sqlite-3.8.4.1 100% |################################| Time: 0:00:01 650.17 kB/s
+tk-8.5.18-0.ta 100% |################################| Time: 0:00:02 717.50 kB/s
+conda-env-2.1. 100% |################################| Time: 0:00:00 203.41 kB/s
+nose-1.3.4-py2 100% |################################| Time: 0:00:00 359.41 kB/s
+numpy-1.9.2-py 100% |################################| Time: 0:00:05 554.83 kB/s
+requests-2.6.0 100% |################################| Time: 0:00:00 639.57 kB/s
+setuptools-15. 100% |################################| Time: 0:00:00 597.81 kB/s
+conda-3.10.1-p 100% |################################| Time: 0:00:00 466.21 kB/s
+pip-6.1.1-py27 100% |################################| Time: 0:00:01 771.29 kB/s
+scikit-learn-0 100% |################################| Time: 0:00:04 865.69 kB/s
+Extracting packages ...
+[      COMPLETE      ] |##################################################| 100%
+Unlinking packages ...
+[      COMPLETE      ] |##################################################| 100%
+Linking packages ...
+[      COMPLETE      ] |##################################################| 100%
+sh-3.2# 
+```
+
+# Missing crow libaries
+
+If there are problems with distribution1D or interpolationND these are problems with the crow libraries.  These can be built with ```make framework_modules``` in the raven directory.
+
+# Cannot connect to internet
+
+If some of the data can not be retrieved from the internet (or git clone or update commands fail) possibly the proxy is not being used.  See [INL proxy](Developer_Information#inl-proxy)
+
+

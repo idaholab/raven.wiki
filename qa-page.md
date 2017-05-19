@@ -28,8 +28,7 @@
 *  [Python Code coverage](https://hpcsc.inl.gov/ssl/RAVEN/python-coverage/) 
 *  [Code Documentation (Doxygen)](https://hpcsc/ssl/RAVEN/docs/classes.html) 
 *  [Install Test Results](install-testing-results)
-*  [User Manual](https://hpcgitlab.inl.gov/idaholab/raven/wikis/raven_user_manual.pdf)
-*  [Code Standards](https://hpcgitlab.inl.gov/idaholab/raven/wikis/Developer_Information#python-code-standard)
+*  [Code Standards](Developer_Information)
 *  [RAVEN Review Checklists](development-checklists)
 *  [RAVEN Team and Contact Info](team_and_roles)
 

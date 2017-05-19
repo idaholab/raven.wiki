@@ -53,4 +53,3 @@ At the end, a screen output is generated similar to the one below:
 [~/projects/raven]> ./run_tests -j2
 ```
 
-```

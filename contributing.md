@@ -6,6 +6,4 @@ If you are a user and:
 
 feel free to:
  * contact us using the RAVEN user mailing list (inl-raven-users@googlegroups.com)
- * create a new issue in the webpage: https://github.com/idaholab/raven/issues. If the issue is not assigned to a specific developer, please mention it to @alfoa @cogljj or @mandd in the issue description. If possible, include: input files, output files and version of the libraries  
-
-so we can recreate and fix the issue more quickly.
+ * create a new issue in the webpage: https://github.com/idaholab/raven/issues. If the issue is not assigned to a specific developer, please mention it to @alfoa @cogljj or @mandd in the issue description. If possible, include: input files, output files and version of the libraries so we can recreate and fix the issue more quickly.

@@ -1,13 +1,13 @@
 ## Compiling and Testing
 
 ```
-make -j2
-./run_tests -j2
+[~/projects/raven]> make -j2
+[~/projects/raven]> ./run_tests -j2
 ```
 
 ## Running
 
 Use:
 ```
-raven_framework <inputfile>
+[~/projects/raven]> raven_framework inputfile.xml
 ```
