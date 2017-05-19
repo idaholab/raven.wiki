@@ -2,7 +2,7 @@
 
 The two modules need to be loaded:
 ```
-module load pbs raven-devel-gcc
+[~]> module load pbs raven-devel-gcc
 ```
 Then a regular installation can be done:
 

@@ -1,19 +1,19 @@
 # Software Development Documents
 
 * [Maintenance and Operations Plan for the MOOSE Project PLN-4003](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4003)
- * Project planning information
- * High level overview touching on our entire project and software development
+  * Project planning information
+  * High level overview touching on our entire project and software development
 * [Configuration Management Plan for Modeling and Simulation Software PLN-4004](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4004)
- * Contains Roles and Responsibilities
- * Contains Merge Request Workflow
- * Contains Workflow Diagram
+  * Contains Roles and Responsibilities
+  * Contains Merge Request Workflow
+  * Contains Workflow Diagram
 * [Software Quality Assurance Plan for Modeling and Simulation Software PLN-4005](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4005)
- * Overall plan for developing software
- * Contains document references to other relevant plans and procedures
- * Contains information about SSD and QLD
+  * Overall plan for developing software
+  * Contains document references to other relevant plans and procedures
+  * Contains information about SSD and QLD
 *  [Verification & Validation Plan for Modeling and Simulation Software PLN-4006](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4006)
- * Contains definitions of software V&V (not Modeling V&V)
- * Contains methods and procedures for our software V&V
+  * Contains definitions of software V&V (not Modeling V&V)
+  * Contains methods and procedures for our software V&V
 *  [Project Management Plan for Modeling and Simulation Software PLN-4213](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4213)
 
 * [LWP-20000-01: Conduct of Research Plan](https://inl-edms/pls/inl_docs/inl_ipds.doc_3?f_doc=LWP-20000-01)
