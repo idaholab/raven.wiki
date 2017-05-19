@@ -17,9 +17,9 @@
 
 ## Developers who are members of the Change Control Board (Can submit and accept merge requests)
 
-* Andrea Alfonsi @alfoa
+* [Andrea Alfonsi](http://www.andreaalfonsi.net) @alfoa
 * Congjian Wang @wangc
-* Diego Mandelli @mandd
+* [Diego Mandelli](http://www.diegomandelli.com) @mandd
 * Daniel Maljovec @maljdan
 * Joshua Cogliati @cogljj
 * Paul Talbot @talbpaul
