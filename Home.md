@@ -13,7 +13,7 @@
  * [Raven user manual](docs/raven_user_manual.pdf)
  * [User guide](docs/raven_user_guide.pdf)
  * [Theory manual](docs/raven_theory_manual.pdf)
- * [Workshop slide sets - stable Branch](workshop) 
+ * [Workshop slide sets](workshop) 
   
 # [About us](aboutUs) 
 
