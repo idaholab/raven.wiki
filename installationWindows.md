@@ -41,7 +41,8 @@ Note: This installation method has been revised since RAVEN became an open sourc
 ### Obtain and install the base MSYS2 system
 <a name="obtain-and-install-the-base-msys2-system"></a>
 ##### 1. Obtain the latest basic 64-bit MSYS2 installer from [https://msys2.github.io/](https://msys2.github.io/) (it is approximately 50 Megabytes in size):  
-  ![MSYS2_Installer](/uploads/88137a04f4f44a8a326401a7eb4c6159/MSYS2_Installer.png)
+![MSYS2 Installer](images/MSYS2_Installer.png)
+[[https://github.com/idaholab/raven/wiki/blob/master/images/MSYS2_Installer.png]]
 
 ##### 2. The page with the download also contains installation instructions.  Perform the steps described there **up to step 6** to install an up-to-date MSYS2 system.  Make sure that you install to path C:\msys64.  Step 7 shows the installation of git source code control...we'll be doing that next.
 
@@ -178,19 +179,19 @@ In the revised installation, Python will be provided by the Miniconda distributi
 
 ##### 1. Download  and install the 64-bit installer for Python 2.7 from [https://conda.io/miniconda.html](https://conda.io/miniconda.html).  
 
-![image](/uploads/7075afb69e95a311e473e8a63c57ec3a/image.png)
+![Miniconda Download Link](images\Miniconda_download.png)
 
 * The installer will ask whether Python should be installed for only for the logged in user or for all users.  Either will work, though for these instructions "Just Me" will be chosen.
 
-![image](/uploads/083a5ad1826343198ea513a0b4549486/image.png)
+![Miniconda Install 1](images\Miniconda_install_1.png)
 
 * In the install for "Just Me" case, the installer will suggest a path in your profile:
 
-![image](/uploads/0fa76dd282aba92e32c78fdba1366c23/image.png)
+![Miniconda Install 2](images\Miniconda_install_2.png)
 
 * Have the installer add conda to your Windows PATH environment variable:
 
-![image](/uploads/88e7414e4f71dc5374d5a578b5c16927/image.png)
+![Miniconda Install 3](images\Miniconda_install_3.png)
 
 * Press "Install" to perform the installation.
 
@@ -527,13 +528,13 @@ Even though RAVEN is primarily written in the Python language, it makes use of c
 
 An C++ language compiler that supports C++11 features is needed to perform this step.  Microsoft's Visual Studio Community Edition is free and available [here](https://www.visualstudio.com/downloads/). 
 
-![image](/uploads/e6a8e1a45e4da0d0d74dc282fdac3fbc/image.png)
+![Visual Studio Download](images/visual_studio_download.png)
 
 The current version (as of this writing) is 2017.  The 2015 and 2017 versions have been successfully used to build RAVEN.  Professional and Enterprise versions of these will also work.  If one of these is already present on your system, it is not necessary to obtain another one.  Note that because C++11 language features are required, the "Microsoft Visual C++ Compiler for Python 2.7" as found [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266) will __not__ work.
 
 After downloading and running the Visual Studio installer, it will ask what features to install.  For building RAVEN, "Desktop development with C++" is needed at a minimum.  Installation of other Visual Studio features should be fine.
 
-![image](/uploads/5ff71051d24debd0617767ca3f2e148c/image.png)
+![Visual Studio Install](images/visual_studio_install.png)
 
 
 ##### 2. Let the build system know where to find the compiler
