@@ -1,7 +1,3 @@
-Here is a place to find some git tips, tricks, and advanced features.
- - [Tracking the Merge Request where a commit originated](https://hpcgitlab.inl.gov/idaholab/raven/wikis/git-tricks#tracking-the-merge-request-where-a-commit-originated)
- - [Abort a git merge](https://hpcgitlab.inl.gov/idaholab/raven/wikis/git-tricks#abort-a-git-merge)
-
 # Tracking the Merge Request where a commit originated
 
 You may need to do a bit of digging to find the correct commit, but this handy command will list all of the commits labeled as merges that date back to when a commit was created:

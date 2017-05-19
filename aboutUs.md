@@ -10,9 +10,9 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 # People
 
 * Cristian Rabiti (Manager)
-* Andrea Alfonsi (Technical Lead)
+* [Andrea Alfonsi](http://www.andreaalfonsi.net) (Technical Lead)
 * Joshua Cogliati
-* Diego Mandelli
+* [Diego Mandelli](http://www.diegomandelli.com)
 * Congjian Wang 
 * Daniel Maljovec 
 * Paul Talbot 

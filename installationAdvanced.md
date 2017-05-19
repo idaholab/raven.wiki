@@ -1,7 +1,7 @@
 This page is for when the recommended methods of installation do not work.  Miniconda or PIP can be used to install the raven libraries and hints for using them are below.  [Easybuild](http://hpcugent.github.io/easybuild/) has also been used, but is only recommended if you are already using Easybuild for other software.
 
 # Miniconda
-Miniconda can be directly installed using the instructions at the [Miniconda website](http://conda.pydata.org/miniconda.html).  Conda may need to be told about web proxies.  For INL users, how to do this is explained at [INL-proxy](https://hpcgitlab.inl.gov/idaholab/raven/wikis/Developer_Information#inl-proxy).
+Miniconda can be directly installed using the instructions at the [Miniconda website](http://conda.pydata.org/miniconda.html).  Conda may need to be told about web proxies.  For INL users, how to do this is explained at [INL-proxy](Developer_Information).
 Once Miniconda is installed, you can install RAVEN library dependencies as follows:  
 ```
 conda install numpy=1.11.0 h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml

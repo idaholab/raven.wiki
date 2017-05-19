@@ -15,45 +15,45 @@
 ## Create a new development branch
 
 ```
-cd raven
-git checkout devel
-git checkout -b username/branch_name
+[~]> cd projects/raven
+[~/projects/raven]> git checkout devel
+[~/projects/raven]> git checkout -b username/branch_name
 ```
 
 ## Download an existing development branch
 
 ```
-cd raven
-git fetch
-git checkout username/branch_name
+[~/projects/raven]> cd raven
+[~/projects/raven]> git fetch
+[~/projects/raven]> git checkout username/branch_name
 ```
 
 ## Do development
 
 ```
 #edit files
-git add -u
+[~/projects/raven]> git add -u
 #create a new file
-git add new_file
-git commit
+[~/projects/raven]> git add new_file
+[~/projects/raven]> git commit -m "add a meaningful text"
 ```
 
 ## Push
 
 Note that this assumes that:
 ```
-git config --global push.default simple
+[~/projects/raven]> git config --global push.default simple
 ```
 is used.
 
 ```
-git push --set-upstream origin username/branch_name
+[~/projects/raven]> git push --set-upstream origin username/branch_name
 ```
 
 After the first push, then:
 
 ```
-git push
+[~/projects/raven]> git push
 ```
 
 can be used.
@@ -64,12 +64,12 @@ Certain versions are tagged.
 
 The list of tags can be seen with
 ```
-git tag -n
+[~/projects/raven]> git tag -n
 ```
 
 The tags can be checkout out:
 ```
-git checkout tag_number_2
+[~/projects/raven]> git checkout tag_number_2
 ```
 
 ## Conversion Scripts
@@ -413,24 +413,24 @@ An additional node is optionally available to demonstrate significant revisions 
 Find out what a git push --force will do (add --dry-run):
 
 ```
-git push --force --dry-run
+[~/projects/raven]> git push --force --dry-run
 ```
 
 Clean out ignored and uncommited files in current and subdirectories:
 
 ```
-git clean -f -x .
+[~/projects/raven]> git clean -f -x .
 ```
 
 Edit the last 4 commits:
 
 ```
-git rebase -i HEAD~4
+[~/projects/raven]> git rebase -i HEAD~4
 ```
 
 Cache the username and password for https:
 ```
-git config --global credential.helper cache
+[~/projects/raven]> git config --global credential.helper cache
 ```
 
 To find all the floating point errors in crow:
@@ -452,10 +452,8 @@ There is a script to remove whitespace (put the directory you want it to use as 
 ../raven/developer_tools/delete_trailing_whitespace.sh .
 ```
 
-The crow and amsc libraries can be manually compiled with setup.py 
+The amsc library can be manually compiled with setup.py 
 ```
-cd crow
-python setup.py build_ext build install --install-platlib=`pwd`/install
 cd ../raven/
 python setup.py build_ext build  install --install-platlib=`pwd`/src/contrib
 ```
