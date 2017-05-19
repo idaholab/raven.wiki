@@ -13,5 +13,4 @@
 
 # Input files
 
-The RAVEN input files and the models used as example in the workshops can be found in the RAVEN folder:  
-doc/workshop/
+The RAVEN input files and the models used as example in the workshops can be found in the RAVEN folder: doc/workshop/

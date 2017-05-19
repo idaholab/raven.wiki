@@ -5,8 +5,8 @@
  * [Notes for Using on Falcon](Notes-for-using-on-Falcon)
   
 # For developers  
-TODO * [Development guide](Developer_Information)
-TODO * [Nuclear Quality Assurance (NQA)](qa-page)
+ * [Development guide](Developer_Information)
+ * [Nuclear Quality Assurance (NQA)](qa-page)
  * [Advanced Installation Methods](installationAdvanced)
   
 # Documents 
