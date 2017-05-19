@@ -4,7 +4,7 @@
 * Cristian Rabiti @crisr <cristian.rabiti@inl.gov>
 
 ## Technical Lead
-* Andrea Alfonsi @alfoa <andrea.alfonsi@inl.gov>
+* [Andrea Alfonsi](http://www.andreaalfonsi.net) @alfoa <andrea.alfonsi@inl.gov>
 
 ## Testing, Quality Assurance and Installation
 * Joshua Cogliati @cogljj <joshua.cogliati@inl.gov>
@@ -34,6 +34,5 @@
 
 
 # Other Contacts
-* RAVEN user list <raven-users@inl.gov>
-* RAVEN service id <raven@inl.gov>
+* RAVEN user list <inl-raven-users@googlegroups.com>
 * RAVEN Development list <raven-devel@inl.gov>
