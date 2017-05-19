@@ -11,7 +11,7 @@
   * Overall plan for developing software
   * Contains document references to other relevant plans and procedures
   * Contains information about SSD and QLD
-*  [Verification & Validation Plan for Modeling and Simulation Software PLN-4006](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4006)
+* [Verification & Validation Plan for Modeling and Simulation Software PLN-4006](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4006)
   * Contains definitions of software V&V (not Modeling V&V)
   * Contains methods and procedures for our software V&V
 *  [Project Management Plan for Modeling and Simulation Software PLN-4213](https://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-4213)
