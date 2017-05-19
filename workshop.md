@@ -9,7 +9,7 @@
 * [Static data analysis](https://github.com/idaholab/raven/blob/devel/doc/workshop/staticDataAnalysis/static_data_analysis.pdf)
 * [Stochastic collocation](https://github.com/idaholab/raven/blob/devel/doc/workshop/stochasticCollocation/StocColl.pdf)
 * [Time dependent data analysis](https://github.com/idaholab/raven/blob/devel/doc/workshop/timeDepDataAnalysis/time_dep_relational_analysis.pdf)
-* [Time dependent data mining](https://github.com/idaholab/raven/blob/devel/doc/workshop/timeDepDataMining/data_analysis.pdf)
+* [Time dependent data mining](https://github.com/idaholab/raven/tree/devel/doc/workshop/timeDepDataMining/data_analysis.pdf)
 
 # Input files
 

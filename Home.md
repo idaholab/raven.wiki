@@ -2,12 +2,12 @@
  * [Installing RAVEN](intallationMain)
  * [Running RAVEN](runningRAVEN)
  * [Reporting an issue](contributing) 
- * [Notes for Using on Falcon](Notes-for-using-on-Falcon)
+ * [Notes for using on Falcon](Notes-for-using-on-Falcon)
   
 # For developers  
  * [Development guide](Developer_Information)
  * [Nuclear Quality Assurance (NQA)](qa-page)
- * [Advanced Installation Methods](installationAdvanced)
+ * [Advanced installation methods](installationAdvanced)
   
 # Documents 
  * [Raven user manual](docs/raven_user_manual.pdf)
