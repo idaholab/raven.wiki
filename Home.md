@@ -2,26 +2,24 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
 
 [[images/logo.jpg]]
 
-# For users 
+## For users 
  * [Installing RAVEN](intallationMain)
  * [Running RAVEN](runningRAVEN)
+ * [Getting started](gettingStarted)
  * [Reporting an issue](contributing) 
- * [Notes for using on Falcon](Notes-for-using-on-Falcon)
   
-# For developers  
+## For developers  
  * [Development guide](Developer_Information)
- * [Nuclear Quality Assurance (NQA)](qa-page)
  * [Advanced installation methods](installationAdvanced)
   
-# Documents 
+## Documents 
  * [Raven user manual](docs/raven_user_manual.pdf)
  * [User guide](docs/raven_user_guide.pdf)
  * [Theory manual](docs/raven_theory_manual.pdf)
  * [Workshop slide sets](workshop) 
   
-# [About us](aboutUs) 
-
-# [Contributing](contributing)  
-
-
-Users mailing List: https://groups.google.com/forum/#!forum/inl-raven-users
+## Community
+ * [About us](aboutUs) 
+ * Questions? [Contact us](contributing)
+ * mailing list: inl-raven-users@googlegroups.com
+ * google forum: https://groups.google.com/forum/#!forum/inl-raven-users

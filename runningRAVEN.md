@@ -11,3 +11,5 @@ Use:
 ```
 [~/projects/raven]> raven_framework inputfile.xml
 ```
+
+For the users that are using RAVEN at INL please refer to this [page](Notes-for-using-on-Falcon)
