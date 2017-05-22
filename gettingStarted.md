@@ -8,4 +8,4 @@ In particular take a look at:
 
 Then, read the RAVEN [user guide](docs/raven_user_guide.pdf) which contains step-by-step information about building a RAVEN input file.
 
-The RAVEN [user manual](docs/raven_user_manual.pdf) can be consulted to determine the correct Syntax of the each RAVEN object.    
+The RAVEN [user manual](docs/raven_user_manual.pdf) can be consulted to determine the correct syntax of the each RAVEN object.    
