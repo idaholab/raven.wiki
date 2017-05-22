@@ -27,7 +27,7 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 ![raven team photo](images/ravenTeamPhoto.JPG)
 
 
-# Citing
+# Citing RAVEN
 
 The official RAVEN references are the following:
 
