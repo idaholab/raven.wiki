@@ -742,7 +742,7 @@ $
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
 BOBK@INL601546 MINGW64 ~/projects/raven
-$ <b>./run_tests -j \<number of concurrent processes to use\></b>
+$ <b>./run_tests -j &lt;number of concurrent processes to use&gt;</b>
 /c/Users/bobk/AppData/Local/Continuum/Miniconda2/Scripts/conda
 \tests\cluster_tests.test_mpi........................................................ skipped (not real test)
 \tests\cluster_tests.test_pbsdsh..................................................... skipped (not real test)
