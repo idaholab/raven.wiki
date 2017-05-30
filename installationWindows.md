@@ -328,7 +328,7 @@ $ conda install numpy=1.11.0 h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 matplot
 Fetching package metadata: ....
 Solving package specifications: .........
 
-Package plan for installation in environment C:\Users\bobk\AppData\Local\Continuum\Miniconda2:
+Package plan for installation in environment C:\Users\user\AppData\Local\Continuum\Miniconda2:
 
 The following packages will be downloaded:
 
@@ -508,7 +508,7 @@ $ <b>cd raven</b>
 USER@COMPUTER MINGW64 ~/projects/raven
 $ <b>git submodule update --init moose</b>
 Submodule 'moose' (https://github.com/idaholab/moose.git) registered for path 'moose'
-Cloning into '/home/BOBK/projects/test/raven/moose'...
+Cloning into '/home/USER/projects/test/raven/moose'...
 Submodule path 'moose': checked out '786576deef33a317e654558f39f5f45617c7442b'
 
 USER@COMPUTER MINGW64 ~/projects/raven
@@ -638,11 +638,11 @@ USER@COMPUTER MINGW64 ~/projects
 $ <b>cd raven</b>
 USER@COMPUTER MINGW64 ~/projects/raven
 $ <b>make framework_modules</b>
-/c/Users/bobk/AppData/Local/Continuum/Miniconda2/Scripts/conda
+/c/Users/user/AppData/Local/Continuum/Miniconda2/Scripts/conda
 running build_ext
 building '_distribution1Dpy2' extension
 swigging crow_modules/distribution1Dpy2.i to crow_modules/distribution1Dpy2_wrap.cpp
-C:\Users\bobk\AppData\Local\Continuum\Miniconda2\Library\bin\swig.exe -python -c++ -Iinclude/distributions -Iinclude/utilities -o crow_modules/distribution1Dpy2_wrap.cpp crow_modules/distribution1Dpy2.i
+C:\Users\user\AppData\Local\Continuum\Miniconda2\Library\bin\swig.exe -python -c++ -Iinclude/distributions -Iinclude/utilities -o crow_modules/distribution1Dpy2_wrap.cpp crow_modules/distribution1Dpy2.i
 creating build
 creating build\temp.win-amd64-2.7
 creating build\temp.win-amd64-2.7\Release
@@ -650,12 +650,12 @@ creating build\temp.win-amd64-2.7\Release\crow_modules
 creating build\temp.win-amd64-2.7\Release\src
 creating build\temp.win-amd64-2.7\Release\src\distributions
 creating build\temp.win-amd64-2.7\Release\src\utilities
-C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\BIN\amd64\cl.exe /c /nologo /Ox /MD /W3 /GS- /DNDEBUG -Iinclude/distributions -Iinclude/utilities -Icontrib/include -IC:\Users\bobk\AppData\Local\Continuum\Miniconda2\include -IC:\Users\bobk\AppData\Local\Continuum\Miniconda2\PC /Tpcrow_modules/distribution1Dpy2_wrap.cpp /Fobuild\temp.win-amd64-2.7\Release\crow_modules/distribution1Dpy2_wrap.obj -std=c++11
+C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\BIN\amd64\cl.exe /c /nologo /Ox /MD /W3 /GS- /DNDEBUG -Iinclude/distributions -Iinclude/utilities -Icontrib/include -IC:\Users\user\AppData\Local\Continuum\Miniconda2\include -IC:\Users\user\AppData\Local\Continuum\Miniconda2\PC /Tpcrow_modules/distribution1Dpy2_wrap.cpp /Fobuild\temp.win-amd64-2.7\Release\crow_modules/distribution1Dpy2_wrap.obj -std=c++11
 cl : Command line warning D9002 : ignoring unknown option '-std=c++11'
 distribution1Dpy2_wrap.cpp
 C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\INCLUDE\xlocale(341): warning C4530: C++ exception handler used, but unwind semantics are not enabled. Specify /EHsc
 C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\INCLUDE\exception(359): warning C4577: 'noexcept' used with no exception handling mode specified; termination on exception is not guaranteed. Specify /EHsc
-C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\BIN\amd64\cl.exe /c /nologo /Ox /MD /W3 /GS- /DNDEBUG -Iinclude/distributions -Iinclude/utilities -Icontrib/include -IC:\Users\bobk\AppData\Local\Continuum\Miniconda2\include -IC:\Users\bobk\AppData\Local\Continuum\Miniconda2\PC /Tpsrc/distributions/distribution.cxx /Fobuild\temp.win-amd64-2.7\Release\src/distributions/distribution.obj -std=c++11
+C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\BIN\amd64\cl.exe /c /nologo /Ox /MD /W3 /GS- /DNDEBUG -Iinclude/distributions -Iinclude/utilities -Icontrib/include -IC:\Users\user\AppData\Local\Continuum\Miniconda2\include -IC:\Users\user\AppData\Local\Continuum\Miniconda2\PC /Tpsrc/distributions/distribution.cxx /Fobuild\temp.win-amd64-2.7\Release\src/distributions/distribution.obj -std=c++11
 cl : Command line warning D9002 : ignoring unknown option '-std=c++11'
 distribution.cxx
 C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\INCLUDE\xlocale(341): warning C4530: C++ exception handler used, but unwind semantics are not enabled. Specify /EHsc
@@ -664,7 +664,7 @@ C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\INCLUDE\xlocale(341): war
   .   .   .
 C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\INCLUDE\cmath(303): warning C4577: 'noexcept' used with no exception handling mode specified; termination on exception is not guaranteed. Specify /EHsc
 creating build\lib.win-amd64-2.7
-C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\BIN\amd64\link.exe /DLL /nologo /INCREMENTAL:NO /LIBPATH:C:\Users\bobk\AppData\Local\Continuum\Miniconda2\libs /LIBPATH:C:\Users\bobk\AppData\Local\Continuum\Miniconda2\PCbuild\amd64 /LIBPATH:C:\Users\bobk\AppData\Local\Continuum\Miniconda2\PC\VS9.0\amd64 /EXPORT:init_amsc build\temp.win-amd64-2.7\Release\src/contrib/amsc_wrap.obj build\temp.win-amd64-2.7\Release\src/contrib/UnionFind.obj build\temp.win-amd64-2.7\Release\src/contrib/AMSC.obj /OUT:build\lib.win-amd64-2.7\_amsc.pyd /IMPLIB:build\temp.win-amd64-2.7\Release\src/contrib\_amsc.lib /MANIFESTFILE:build\temp.win-amd64-2.7\Release\src/contrib\_amsc.pyd.manifest
+C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\BIN\amd64\link.exe /DLL /nologo /INCREMENTAL:NO /LIBPATH:C:\Users\user\AppData\Local\Continuum\Miniconda2\libs /LIBPATH:C:\Users\user\AppData\Local\Continuum\Miniconda2\PCbuild\amd64 /LIBPATH:C:\Users\user\AppData\Local\Continuum\Miniconda2\PC\VS9.0\amd64 /EXPORT:init_amsc build\temp.win-amd64-2.7\Release\src/contrib/amsc_wrap.obj build\temp.win-amd64-2.7\Release\src/contrib/UnionFind.obj build\temp.win-amd64-2.7\Release\src/contrib/AMSC.obj /OUT:build\lib.win-amd64-2.7\_amsc.pyd /IMPLIB:build\temp.win-amd64-2.7\Release\src/contrib\_amsc.lib /MANIFESTFILE:build\temp.win-amd64-2.7\Release\src/contrib\_amsc.pyd.manifest
 amsc_wrap.obj : warning LNK4197: export 'init_amsc' specified multiple times; using first specification
    Creating library build\temp.win-amd64-2.7\Release\src/contrib\_amsc.lib and object build\temp.win-amd64-2.7\Release\src/contrib\_amsc.exp
 running build
@@ -741,9 +741,8 @@ $
 <a name="test-raven-installation"></a>
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
-BOBK@INL601546 MINGW64 ~/projects/raven
 $ <b>./run_tests -j &lt;number of concurrent processes to use&gt;</b>
-/c/Users/bobk/AppData/Local/Continuum/Miniconda2/Scripts/conda
+/c/Users/user/AppData/Local/Continuum/Miniconda2/Scripts/conda
 \tests\cluster_tests.test_mpi........................................................ skipped (not real test)
 \tests\cluster_tests.test_pbsdsh..................................................... skipped (not real test)
 \tests\cluster_tests.test_mpiqsub.................................................... skipped (not real test)
