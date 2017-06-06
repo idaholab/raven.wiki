@@ -234,7 +234,7 @@ MSYS2 has its own separate PATH which must also be adjusted so that Python and i
 
 * Convert the Python location determined in step 2 to its MSYS2-compatible form:
 <a name="ConvertPath"></a>
-This is done by turning all backslashes ('\') in the path to be converted to forward slashes ('/'), and changing the drive letter from its '\<letter\>:' form to '/\<letter\>'.  In addition, any spaces in the path must be _escaped_ using a backslash ('\') when converted.
+This is done by turning all backslashes ('\\') in the path to be converted to forward slashes ('/'), and changing the drive letter from its '\<letter\>:' form to '/\<letter\>'.  In addition, any spaces in the path must be _escaped_ using a backslash ('\') when converted.
 
 For example:
 ```
@@ -486,7 +486,7 @@ $
 <a name="clone-raven"></a>
 <pre>
 USER@COMPUTER MINGW64 ~/projects
-$ <b>git clone https://github.com:idaholab/raven.git</b>
+$ <b>git clone https://github.com/idaholab/raven.git</b>
 Cloning into 'raven'...
 remote: Counting objects: 76407, done.
 remote: Compressing objects: 100% (10/10), done.
