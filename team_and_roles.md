@@ -25,7 +25,7 @@
 * Paul Talbot @talbpaul
 * Robert Kinoshita @bobk 
 
-## Developers (Can only submit merge requests)
+## Developers (Can only submit pull requests)
 * Aaron Epiney @epinas
 * Alain Giorla @gioralai (inactive)
 
