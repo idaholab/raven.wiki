@@ -9,26 +9,23 @@
 ## Testing, Quality Assurance and Installation
 * Joshua Cogliati @cogljj <joshua.cogliati@inl.gov>
 
-## Master developers (Can accept stable merges and requirements changes)
+## Master developers (Can accept stable pull requests and requirements changes)
 
 * Andrea Alfonsi @alfoa
 * Joshua Cogliati @cogljj
 * Cristian Rabiti @crisr
 
-## Developers who are members of the Change Control Board (Can submit and accept merge requests)
+## Developers who are members of the Change Control Board (Can submit and accept pull requests)
 
 * [Andrea Alfonsi](http://www.andreaalfonsi.net) @alfoa
-* Congjian Wang @wangc
 * [Diego Mandelli](http://www.diegomandelli.com) @mandd
+* Congjian Wang @wangc
 * Daniel Maljovec @maljdan
 * Joshua Cogliati @cogljj
 * Paul Talbot @talbpaul
 * Robert Kinoshita @bobk 
 
 ## Developers (Can only submit merge requests)
-
-* Jun Chen @chenj
-* Jong Suk Kim @kimj 
 * Aaron Epiney @epinas
 * Alain Giorla @gioralai (inactive)
 
