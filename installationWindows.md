@@ -62,6 +62,15 @@ $ <b>export https_proxy=$http_proxy</b>
 </pre>
 Keep in mind that these commands only last until the shell window is closed.  
 
+For example, for INL users the proxy command is:
+<pre>
+USER@HOSTNAME MSYS ~
+$ <b>export http_proxy="http://webbalance.inl.gov:8080"</b>
+
+USER@HOSTNAME MSYS ~
+$ <b>export https_proxy=$http_proxy</b>
+</pre>
+
 ##### 3. Use the MSYS2 package manager _pacman_ to install a few tools that will be needed later.  Use the following command in an MSYS shell window to install them:
 <pre>
 USER@HOSTNAME MSYS ~
