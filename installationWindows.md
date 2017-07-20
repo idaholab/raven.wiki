@@ -537,7 +537,7 @@ An C++ language compiler that supports C++11 features is needed to perform this 
 
 ![Visual Studio Download](images/visual_studio_download.png)
 
-The current version (as of this writing) is 2017.  The 2015 and 2017 versions have been successfully used to build RAVEN.  Professional and Enterprise versions of these will also work.  If one of these is already present on your system, it is not necessary to obtain another one.  Note that because C++11 language features are required, the "Microsoft Visual C++ Compiler for Python 2.7" as found [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266) will __not__ work.
+The current version (as of this writing) is 2017.  The 2013, 2015 and 2017 versions have been successfully used to build RAVEN.  Professional and Enterprise versions of these will also work.  If one of these is already present on your system, it is not necessary to obtain another one.  Note that because C++11 language features are required, the "Microsoft Visual C++ Compiler for Python 2.7" as found [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266) will __not__ work.
 
 After downloading and running the Visual Studio installer, it will ask what features to install.  For building RAVEN, "Desktop development with C++" is needed at a minimum.  Installation of other Visual Studio features should be fine.
 
@@ -567,6 +567,7 @@ This happens because Python version 2.7 has not been updated to automatically lo
 
 | Visual Studio Version | Directory Containing VCVARSALL.BAT |
 | :----------- | :------ |
+| 2013 | C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC |
 | 2015 | C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC |
 | 2017 | C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\ |
 
