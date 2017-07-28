@@ -3,7 +3,15 @@
 * [Prerequisites](#prerequisites)
 * [Installation](#installation)
   * [Obtain and install the base MSYS2 system](#obtain-and-install-the-base-msys2-system)
+    * [Download the latest basic 64-bit MSYS2 installer](#download-latest-msys2-installer)
+    * [Follow installation instructions on the download page](#follow-msys2-instructions)
+    * [Install additional MSYS2 tools](#install-msys2-tools)
   * [Install Python language and package support](#install-python)
+    * [Download  and install the 64-bit installer for Python 2.7](#download-and-install-conda-installer)
+    * [Locate and test Python](#locate-and-test-python)
+    * [Setup MSYS2 to find Python](#setup-msys2-to-find-python)
+    * [Test Python in MSYS2](#test-python-in-msys2)
+    * [Install Python packages needed for RAVEN](#install-python-packages-needed-for-raven)
   * [Download and Build RAVEN](#download-and-build-raven)
     * [Clone RAVEN](#clone-raven)
     * [Clone RAVEN Dependency MOOSE](#clone-moose)
@@ -26,8 +34,8 @@ RAVEN can be used on the Microsoft Windows platform!  This is particularly usefu
 
 Note: This installation method has been revised since RAVEN became an open source project.  The updated procedure has the advantage of not requiring any packages distributed by project developers.  All supporting files are obtained directly from third-party sources. 
 
-# Prerequisites
 <a name="Prerequisities"></a>
+# Prerequisites
 * A system running a 64-bit version of Microsoft Windows.  Installation and operation has been verified on Windows 7, Windows 10, and Windows Server 2012 R2 Standard.  While there is also a 32-bit version of MSYS2 available, the RAVEN installation described here will not work with it.
 * At least 9 Gigabytes of available disk space:
   * 0.5 GB for MSYS2, including supporting tools and git source code control
@@ -36,14 +44,16 @@ Note: This installation method has been revised since RAVEN became an open sourc
   * 5.0 GB for the Visual Studio compiler needed to build RAVEN
   * Also reserve some space for whatever external code(s) RAVEN will be used with and room for files generated during RAVEN runs
 
-# Installation
 <a name="Installation"></a>
-### Obtain and install the base MSYS2 system
+# Installation
 <a name="obtain-and-install-the-base-msys2-system"></a>
+### Obtain and install the base MSYS2 system
+<a name="download-latest-msys2-installer"></a>
 ##### 1. Obtain the latest basic 64-bit MSYS2 installer from [https://msys2.github.io/](https://msys2.github.io/) (it is approximately 50 Megabytes in size):  
 
 ![MSYS2 Installer](images/MSYS2_Installer.png)
 
+<a name="follow-msys2-instructions"></a>
 ##### 2. The page with the download also contains installation instructions.  Perform the steps described there **up to step 6** to install an up-to-date MSYS2 system.  Make sure that you install to path C:\msys64.  Step 7 shows the installation of git source code control...we'll be doing that next.
 
 Note: Steps five and six of this process use MSYS2's built-in package manager _pacman_ to retrieve updates to the base system from a remote server.  If you see an error like the following when using _pacman_ it usually indicates that your computer requires a proxy server to connect to the internet.
@@ -71,6 +81,7 @@ USER@HOSTNAME MSYS ~
 $ <b>export https_proxy=$http_proxy</b>
 </pre>
 
+<a name="install-msys2-tools"></a>
 ##### 3. Use the MSYS2 package manager _pacman_ to install a few tools that will be needed later.  Use the following command in an MSYS shell window to install them:
 <pre>
 USER@HOSTNAME MSYS ~
@@ -182,10 +193,11 @@ USER@HOSTNAME MSYS ~
 $
 </pre>
 
-### Install Python language and package support 
 <a name="install-python"></a>
+### Install Python language and package support 
 In the revised installation, Python will be provided by the Miniconda distribution for Windows.  This allows Python package versions needed by RAVEN to be more easily upgraded.  If you already have a Python distribution installed on your system, those based on _conda_ should work (skip to step 2). 
 
+<a name="download-and-install-conda-installer"></a>
 ##### 1. Download  and install the 64-bit installer for Python 2.7 from [https://conda.io/miniconda.html](https://conda.io/miniconda.html).  
 
 ![Miniconda Download Link](images/Miniconda_download.png)
@@ -204,6 +216,7 @@ In the revised installation, Python will be provided by the Miniconda distributi
 
 * Press "Install" to perform the installation.
 
+<a name="locate-and-test-python"></a>
 ##### 2. Locate and test Python 
 
 * Open a Windows command prompt and enter "where python", which attempts to locate a program called "python" in the current system PATH.  When successful, it look like this (Note this result, it will be needed later):
@@ -237,8 +250,9 @@ C:\Users\USERID>
 
 * Enter "quit()" to exit Python, or simply close the command prompt window.
 
+<a name="setup-msys2-to-find-python"></a>
 ##### 3. Setup MSYS2 to find Python 
-<a name="SetupMSYS2"></a>
+
 MSYS2 has its own separate PATH which must also be adjusted so that Python and its associated tools may be found.  This is done by converting the file system location of Python determined in the previous step to its MSYS2-compatible equivalent and using the result to setup MSYS2 so that it too can find it in the future. 
 
 * Convert the Python location determined in step 2 to its MSYS2-compatible form:
@@ -262,6 +276,7 @@ converted to MSYS2 form would become
 /c/Program\ Files/Common\ Files
 ```
 
+<a name="configure-the-path-in-msys2"></a>
 * Configure the PATH in MSYS2
 
 Three paths must be added to MSYS2 to enable all of the Python tools needed to be found.  These are:
@@ -302,7 +317,7 @@ Add the new lines to the end of the _.bashrc_ file like the example below:
 
 After making the changes in the file, all new MSYS2 shells opened will have the proper paths set up. 
 
-
+<a name="test-python-in-msys2"></a>
 ##### 4. Test Python in MSYS2
 
 At this point open a new MSYS2 shell window and see if Python is now found in the PATH:
@@ -322,6 +337,7 @@ USER@COMPUTER MSYS ~
 $
 </pre>
 
+<a name="install-python-packages-needed-for-raven"></a>
 ##### 5. Install Python packages needed for RAVEN
 
 RAVEN requires several Python packages to function properly.  Now the _conda_ command will be used to download and install them in an automated manner.  The following asks _conda_ to obtain the specified versions of the listed packages, as well as all of their dependencies.
@@ -478,8 +494,8 @@ USER@COMPUTER MSYS ~
 $
 </pre>
 
-# Download and Build RAVEN
 <a name="download-and-build-raven"></a>
+# Download and Build RAVEN
 Once the MSYS2 system is installed on your Windows machine, installation is very similar to what is done on other platforms.  RAVEN is publicly available from its repository at [GitHub](https://github.com/idaholab/raven).  Open a terminal window using and cd into the folder where you want to install RAVEN (e.g., projects)
 <pre>
 USER@COMPUTER MINGW64 ~
@@ -491,8 +507,8 @@ $ <b>cd projects</b>
 USER@COMPUTER MINGW64 ~/projects
 $
 </pre>
-### Clone RAVEN
 <a name="clone-raven"></a>
+### Clone RAVEN
 <pre>
 USER@COMPUTER MINGW64 ~/projects
 $ <b>git clone https://github.com/idaholab/raven.git</b>
@@ -507,8 +523,8 @@ Checking out files: 100% (6367/6367), done.
 USER@COMPUTER MINGW64 ~/projects
 $
 </pre>
-### Clone RAVEN Dependency MOOSE
 <a name="clone-moose"></a>
+### Clone RAVEN Dependency MOOSE
 RAVEN makes use of Multiphysics Object Oriented Simulation Environment [MOOSE](https://github.com/idaholab/moose), which is implemented as a git submodule.  
 <pre>
 USER@COMPUTER MINGW64 ~/projects
@@ -525,12 +541,12 @@ $
 </pre>
 
 
-## Compiling RAVEN
 <a name="compiling-raven"></a>
+## Compiling RAVEN
 Even though RAVEN is primarily written in the Python language, it makes use of code written in C++, which is compiled .  This primarily includes the code in the crow directory, which contains functions needed by RAVEN which are implemented in the C++ language for performance reasons.  Also needed is  a library written in C++ that implements the Approximate Morse-Smale Complex (AMSC) algorithm.  This step builds these modules and creates interfaces so that they may be used by Python scripts.
 
-### Compiler Installation and Configuration
 <a name="compiler-installation"></a>
+### Compiler Installation and Configuration
 ##### 1. Download and install Visual Studio
 
 An C++ language compiler that supports C++11 features is needed to perform this step.  Microsoft's Visual Studio Community Edition is free and available [here](https://www.visualstudio.com/downloads/). 
@@ -636,8 +652,10 @@ USER@COMPUTER MINGW64 ~/projects/raven
 $
 </pre>
 
-### Starting the Build
+Although only necessary when rebuilding RAVEN, you may wish to add the above command that sets the value of _VS90COMNTOOLS_ to your .bashrc file.  That way it will be already set every time you start an MSYS2 shell window.  This may be done using the above procedure used to setup MSYS2 to find Python, found [here](#setup-msys2-to-find-python).
+
 <a name="starting-the-build"></a>
+### Starting the Build
 To build RAVEN navigate to the directory where it was downloaded and run 
 ```
 make framework_modules
@@ -692,8 +710,8 @@ USER@COMPUTER MINGW64 ~/projects/raven
 $
 </pre>
 
-### Test RAVEN Dependencies
 <a name="test-raven-dependencies"></a>
+### Test RAVEN Dependencies
 The test script can be used to verify that all necessary Python libraries are present and are of sufficient version for proper operation of RAVEN.  It also reports the current versions of Python, the operating system, the compiler, and the MOOSE, and RAVEN modules.  When reporting problems with RAVEN, the output of _./run_tests --library-report_ will often be useful:
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
@@ -747,8 +765,8 @@ USER@COMPUTER MINGW64 ~/projects/raven
 $
 </pre>
 
-### Test RAVEN installation
 <a name="test-raven-installation"></a>
+### Test RAVEN installation
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
 $ <b>./run_tests -j &lt;number of concurrent processes to use&gt;</b>
@@ -793,9 +811,8 @@ $
 
 Please note that this output may not exactly match your result due to tests being changed over time.  However, there should be no failures if things are functioning properly.
 
-
-### Keeping RAVEN and MOOSE Up to Date
 <a name="keeping-raven-crow-and-moose-up-to-date"></a>
+### Keeping RAVEN and MOOSE Up to Date
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
 $ <b>git pull</b>
