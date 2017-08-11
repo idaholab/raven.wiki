@@ -8,8 +8,8 @@ xcode-select --install
 * install Miniconda (you can install Miniconda from https://conda.io/miniconda.html)
 * install raven libraries
 ```
-conda create --name raven_libraries -y numpy=1.11.0
-h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1
+conda create --name raven_libraries -y numpy=1.11.0 \
+h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
 matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
 ```
 
