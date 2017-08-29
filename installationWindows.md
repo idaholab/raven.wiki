@@ -543,7 +543,7 @@ $
 
 <a name="compiling-raven"></a>
 ## Compiling RAVEN
-Even though RAVEN is primarily written in the Python language, it makes use of code written in C++, which is compiled .  This primarily includes the code in the crow directory, which contains functions needed by RAVEN which are implemented in the C++ language for performance reasons.  Also needed is  a library written in C++ that implements the Approximate Morse-Smale Complex (AMSC) algorithm.  This step builds these modules and creates interfaces so that they may be used by Python scripts.
+Even though RAVEN is primarily written in the Python language, it makes use of code written in C++, which is compiled.  This primarily includes the code in the crow directory, which contains functions needed by RAVEN which are implemented in the C++ language for performance reasons.  Also needed is  a library written in C++ that implements the Approximate Morse-Smale Complex (AMSC) algorithm.  This step builds these modules and creates interfaces so that they may be used by Python scripts.
 
 <a name="compiler-installation"></a>
 ### Compiler Installation and Configuration
