@@ -257,7 +257,7 @@ MSYS2 has its own separate PATH which must also be adjusted so that Python and i
 
 * Convert the Python location determined in step 2 to its MSYS2-compatible form:
 <a name="ConvertPath"></a>
-This is done by turning all backslashes ('\\') in the path to be converted to forward slashes ('/'), and changing the drive letter from its '\<letter\>:' form to '/\<letter\>'.  In addition, any spaces in the path must be _escaped_ using a backslash ('\') when converted.
+This is done by turning all backslashes ('\\') in the path to be converted to forward slashes ('/'), and changing the drive letter from its '\<letter\>:' form to '/\<letter\>'.  In addition, any space characters in the path must be _escaped_ by inserting a backslash ('\\') in front of each one when converting to MSYS2 form.
 
 For example:
 ```
@@ -305,7 +305,7 @@ $ <b>vim ~/.bashrc</b>
 
 Then add three lines for the new path entries as shown in the example and save the file:
 
-![Editing bashrc in vim](images/bashrc_path_vim.png)
+![Image: Editing bashrc in vim](images/bashrc_path_vim.png)
 
 If a Windows-based editor is desired, _Wordpad_ may be used.  Although _Notepad_ is often used for such tasks, it is less suited for this application because it does not properly display the line endings style used in MSYS2.  Another excellent (and free) editor that is also good for editing RAVEN input files is [Notepad++](https://notepad-plus-plus.org/).  When using a Windows editor, navigation will be needed to open the existing _.bashrc_ file:
 
