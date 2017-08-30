@@ -4,11 +4,12 @@
 *  [Python Code coverage](https://hpcsc.inl.gov/ssl/RAVEN/python-coverage/) 
 *  [Doxygen](https://hpcsc/ssl/RAVEN/docs/classes.html) 
 *  [Development Mailing List](https://groups.google.com/a/inl.gov/forum/#!forum/raven-devel)
-*  [User Mailing List](https://groups.google.com/a/inl.gov/forum/#!forum/raven-users)
+*  [User Mailing List](https://groups.google.com/forum/#!forum/inl-raven-users)
 *  [Install Test Results](install-testing-results)
 *  [Quality Assurance Page](qa-page)
 *  [RAVEN Review Checklists](development-checklists)
 *  [Advanced Git Tips and Tricks](git-tricks)
+*  [InputData file format specification and reading](input-data)
 
 # Development workflow
 
