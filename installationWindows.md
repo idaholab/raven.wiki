@@ -349,7 +349,7 @@ conda install numpy=1.11.0 h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 matplotli
 When this command is run, the output of this command should resemble the following (Since this command will retrieve any needed packages from the internet, any proxy setup as indicated above will also be necessary here):
 
 <pre>
-$ conda install numpy=1.11.0 h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
+$ <b>conda install numpy=1.11.0 h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml</b>
 Fetching package metadata: ....
 Solving package specifications: .........
 
@@ -642,10 +642,10 @@ After creating the new _VCVARSALL.BAT_ in the directory _VC_, one more thing nee
 
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
-$ export VS90COMNTOOLS=~/VC/target
+$ <b>export VS90COMNTOOLS=~/VC/target</b>
 
 USER@COMPUTER MINGW64 ~/projects/raven
-$ echo $VS90COMNTOOLS
+$ <b>echo $VS90COMNTOOLS</b>
 /home/user/VC/target
 
 USER@COMPUTER MINGW64 ~/projects/raven
