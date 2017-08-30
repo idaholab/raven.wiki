@@ -51,7 +51,7 @@ Note: This installation method has been revised since RAVEN became an open sourc
 <a name="download-latest-msys2-installer"></a>
 ##### 1. Obtain the latest basic 64-bit MSYS2 installer from [https://msys2.github.io/](https://msys2.github.io/) (it is approximately 50 Megabytes in size):  
 
-![MSYS2 Installer](images/MSYS2_Installer.png)
+![Image: MSYS2 Installer](images/MSYS2_Installer.png)
 
 <a name="follow-msys2-instructions"></a>
 ##### 2. The page with the download also contains installation instructions.  Perform the steps described there **up to step 6** to install an up-to-date MSYS2 system.  Make sure that you install to path C:\msys64.  Step 7 shows the installation of git source code control...we'll be doing that next.
@@ -200,19 +200,19 @@ In the revised installation, Python will be provided by the Miniconda distributi
 <a name="download-and-install-conda-installer"></a>
 ##### 1. Download  and install the 64-bit installer for Python 2.7 from [https://conda.io/miniconda.html](https://conda.io/miniconda.html).  
 
-![Miniconda Download Link](images/Miniconda_download.png)
+![Image: Miniconda Download Link](images/Miniconda_download.png)
 
 * The installer will ask whether Python should be installed for only for the logged in user or for all users.  Either will work, though for these instructions "Just Me" will be chosen.
 
-![Miniconda Install 1](images/Miniconda_install_1.png)
+![Image: Miniconda Install 1](images/Miniconda_install_1.png)
 
 * In the install for "Just Me" case, the installer will suggest a path in your profile:
 
-![Miniconda Install 2](images/Miniconda_install_2.png)
+![Image: Miniconda Install 2](images/Miniconda_install_2.png)
 
 * Have the installer add conda to your Windows PATH environment variable:
 
-![Miniconda Install 3](images/Miniconda_install_3.png)
+![Image: Miniconda Install 3](images/Miniconda_install_3.png)
 
 * Press "Install" to perform the installation.
 
@@ -309,11 +309,11 @@ Then add three lines for the new path entries as shown in the example and save t
 
 If a Windows-based editor is desired, _Wordpad_ may be used.  Although _Notepad_ is often used for such tasks, it is less suited for this application because it does not properly display the line endings style used in MSYS2.  Another excellent (and free) editor that is also good for editing RAVEN input files is [Notepad++](https://notepad-plus-plus.org/).  When using a Windows editor, navigation will be needed to open the existing _.bashrc_ file:
 
-![Finding bashrc in Wordpad](images/bashrc_path_wordpad_nav.png)
+![Image: Finding bashrc in Wordpad](images/bashrc_path_wordpad_nav.png)
 
 Add the new lines to the end of the _.bashrc_ file like the example below:
 
-![Editing bashrc in Wordpad](images/bashrc_path_wordpad_edit.png)
+![Image: Editing bashrc in Wordpad](images/bashrc_path_wordpad_edit.png)
 
 After making the changes in the file, all new MSYS2 shells opened will have the proper paths set up. 
 
@@ -551,13 +551,13 @@ Even though RAVEN is primarily written in the Python language, it makes use of c
 
 An C++ language compiler that supports C++11 features is needed to perform this step.  Microsoft's Visual Studio Community Edition is free and available [here](https://www.visualstudio.com/downloads/). 
 
-![Visual Studio Download](images/visual_studio_download.png)
+![Image: Visual Studio Download](images/visual_studio_download.png)
 
 The current version (as of this writing) is 2017.  The 2013, 2015 and 2017 versions have been successfully used to build RAVEN.  Professional and Enterprise versions of these will also work.  If one of these is already present on your system, it is not necessary to obtain another one.  Note that because C++11 language features are required, the "Microsoft Visual C++ Compiler for Python 2.7" as found [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266) will __not__ work.
 
 After downloading and running the Visual Studio installer, it will ask what features to install.  For building RAVEN, "Desktop development with C++" is needed at a minimum.  Installation of other Visual Studio features should be fine.
 
-![Visual Studio Install](images/visual_studio_install.png)
+![Image: Visual Studio Install](images/visual_studio_install.png)
 
 
 ##### 2. Let the build system know where to find the compiler
