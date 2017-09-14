@@ -4,6 +4,22 @@
 # [HPC](installationHPC)
 # [Virtual Machines](virtualMachinesInstallation)
 
+# Note on how to clone RAVEN
+There are 2 ways to clone RAVEN:
+* HTTPS procedure
+* SSH procedure
+The HTTP cloning procedure does require to execute the following command:
+```
+ git clone https://github.com/idaholab/raven.git
+```
+
+The SSH version requires an addition step. The user needs to create an SSH key 
+(See: https://help.github.com/articles/connecting-to-github-with-ssh/). Once the
+SSH key has been created, to clone RAVEN the following command should be executed:
+```
+ git clone git@github.com:idaholab/raven.git
+```
+
 # Compile docs
 In order to compile the RAVEN docs perform the following:
 ```
