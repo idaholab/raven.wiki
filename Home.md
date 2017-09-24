@@ -19,7 +19,7 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
  * [Workshop slide sets](workshop) 
   
 ## Community
- * [About us](About Us) 
+ * [About us](AboutUs) 
  * Questions? [Contact us](contributing)
  * [[Cite us | aboutUs#Citing]]
  * mailing list: inl-raven-users@googlegroups.com
