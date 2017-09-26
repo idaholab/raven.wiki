@@ -511,10 +511,10 @@ This is a list of issues for tests that fail randomly sometimes.  If a test fail
 
 - [ ] [Gitlab #369](https://hpcgitlab.inl.gov/idaholab/raven/issues/369) (moved to [#80](https://github.com/idaholab/raven/issues/80) though I am not sure this issue captures the nuance of this failure)
 - [x] ~~[Gitlab #405](https://hpcgitlab.inl.gov/idaholab/raven/issues/405)~~
-- [x] ~~#439~~
-- [x] ~~#516~~
-- [x] ~~#528~~
-- [x] ~~#536~~
+- [x] ~~[Gitlab #439](https://hpcgitlab.inl.gov/idaholab/raven/issues/439)~~
+- [x] ~~[Gitlab #516](https://hpcgitlab.inl.gov/idaholab/raven/issues/516)~~
+- [x] ~~[Gitlab #528](https://hpcgitlab.inl.gov/idaholab/raven/issues/528)~~
+- [x] ~~[Gitlab #536](https://hpcgitlab.inl.gov/idaholab/raven/issues/536)~~
 - [x] ~~[Gitlab #836](https://hpcgitlab.inl.gov/idaholab/raven/issues/836) (moved to [#37](https://github.com/idaholab/raven/issues/37) )~~ Closed due to failure to replicate
 - [ ] [Gitlab #583](https://hpcgitlab.inl.gov/idaholab/raven/issues/583) (moved to [#83](https://github.com/idaholab/raven/issues/83) )
 - [x] ~~[Gitlab #673](https://hpcgitlab.inl.gov/idaholab/raven/issues/673)~~
