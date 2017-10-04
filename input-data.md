@@ -51,6 +51,18 @@ Example:
 YesOrNoType = InputData.makeEnumType("YesOrNo","YesOrNoType",["yes","no"])
 ```
 
+To create a subnode, first create it, and then add it to the parent node with 
+adSub
+
+Example:
+```python
+metricInput = InputData.parameterInputFactory("Metric", contentType=InputData.StringType)
+metricInput.addParam("class", InputData.StringType, True)
+metricInput.addParam("type", InputData.StringType, True)
+inputSpecification.addSub(metricInput)
+```
+
+
 Where to put code:
 
 The standard method for defining these is to add a class method called
@@ -110,4 +122,12 @@ dataFilename = paramInput.findFirst('dataFilename')
 if dataFilename != None:
   self.dataFilename = os.path.join(self.workingDir,dataFilename.value)
   functionType = dataFilename.parameterValues['type']
+```
+
+Example Reading subnodes:
+```python
+for child in paramInput.subparts:
+  if child.getName() == 'Metric':
+    metricType = child.parameterValues['type']
+    metricText = child.value
 ```
