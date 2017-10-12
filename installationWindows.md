@@ -27,6 +27,8 @@
   * [Adding a New Directory to Your PATH](#adding-a-new-directory-to-your-path) 
   * [Additional LaTeX packages needed to build RAVEN Documentation](#additional-latex-packages-needed-to-build-raven-documentation)
   * [How to Build the RAVEN Manual](#how-to-build-the-raven-manual)
+* [Troubleshooting](#troubleshooting)
+  * [Don't find c headers during compilation of framework_modules](#dont-find-c-headers)
 
 # Introduction
 <a name="Introduction"></a>
@@ -660,7 +662,7 @@ To build RAVEN navigate to the directory where it was downloaded and run
 ```
 make framework_modules
 ```
-When it works properly, the output looks like the following:
+When it works properly, the output looks like the following. When not, try to find a solution to your problem in the [Troubleshooting](#troubleshooting) section.
 <pre>
 USER@COMPUTER MINGW64 ~/projects 
 $ <b>cd raven</b>
@@ -924,3 +926,34 @@ Building in tests...
 USER@COMPUTER MINGW64 ~/projects/raven/doc
 $ 
 </pre>
+
+# Troubleshooting
+<a name="troubleshooting"></a>
+### Don't find c headers during compilation of framework_modules
+<a name="dont-find-c-headers"></a>
+In some particular cases on Win10, the Visual Studio compiler does not find some the c headers, i.e. not all needed directories are in the INCLUDE path. When trying to <b>make framework_modules</b>, the compiler errors indicating he can not find a particular .h file, like:
+<pre>
+$ make framework_modules
+Building /home/USER/projects/raven/src/contrib/_amsc.so...
+(cd /home/USER/projects/raven && unset CXX CC && if test `uname` = Darwin; then MACOSX_DEPLOYMENT_TARGET=10.9; export MACOSX_DEPLOYMENT_TARGET; fi && . /home/USER/projects/raven/scripts/setup_raven_libs && python ./setup.py build_ext build install --install-platlib=./framework/contrib/AMSC)
+/c/Users/USER/Miniconda2/Scripts/conda
+running build_ext
+building '_amsc' extension
+swigging src/contrib/amsc.i to src/contrib/amsc_wrap.cpp
+C:\Users\USER\Miniconda2\Library\bin\swig.exe -python -c++ -Iinclude\contrib -IC:\msys64\home\USER\projects\raven\crow\contrib\include -o src/contrib/amsc_wrap.cpp src/contrib/amsc.i
+creating build
+creating build\temp.win-amd64-2.7
+creating build\temp.win-amd64-2.7\Release
+creating build\temp.win-amd64-2.7\Release\src
+creating build\temp.win-amd64-2.7\Release\src\contrib
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.11.25503\bin\HostX64\x64\cl.exe /c /nologo /Ox /MD /W3 /GS- /DNDEBUG -Iinclude\contrib -IC:\msys64\home\USER\projects\raven\crow\contrib\include -IC:\Users\USER\Miniconda2\include -IC:\Users\USER\Miniconda2\PC /Tpsrc/contrib/amsc_wrap.cpp /Fobuild\temp.win-amd64-2.7\Release\src/contrib/amsc_wrap.obj -std=c++11
+cl : Command line warning D9002 : ignoring unknown option '-std=c++11'
+amsc_wrap.cpp
+<b> c:\users\USER\miniconda2\include\pyconfig.h(68): fatal error C1083: Cannot open include file: 'io.h': No such file or directory </b>
+error: command 'C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Community\\VC\\Tools\\MSVC\\14.11.25503\\bin\\HostX64\\x64\\cl.exe' failed with exit status 2
+make: *** [/home/USER/projects/raven/amsc.mk:10: /home/USER/projects/raven/src/contrib/_amsc.so] Error 1
+</pre>
+
+It looks like the execution of <b>VCVARSALL.BAT</b> is not able to set up the environment properly, i.e. it cannot find the include path for the Windows 10 SDK include directories.
+
+A possible solutions is to <b>run MSYS2 with administrator rights </b> for the compilation of the framework modules.
