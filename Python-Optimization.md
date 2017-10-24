@@ -1,5 +1,5 @@
 # Optimization
-
+Table of Contents
 1. [Where to optimize](#where-to-optimize)
 2. [`for` loops](#for-loops)
     1. [List Comprehensions](#list-comprehensions)
@@ -8,6 +8,7 @@
 3. [List Lookups](#list-lookups)
 4. [Assertions](#assertions)
 
+## Introduction
 While RAVEN takes great advantage of the power and flexibility of Python, sometimes the most efficient methods in Python are unintuitive.  To that end, we gather here a list of suggestions for rapid development.
 
 If you find additional tips, let us know!
