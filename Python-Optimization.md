@@ -17,6 +17,7 @@ If you find additional tips, let us know!
 In general, python is quite efficient and it is seldom worth spending significant time optimizing every line of code.  However, there are a few instances where optimization is very worthwhile:
  - A line of code could be evaluated millions of times per RAVEN run,
  - A line of code is in the serial portions of a RAVEN run, instead of the parallel portion.
+
 In these cases, it may be worth trying to improve the speed of the code.
 
 ## `for` loops
