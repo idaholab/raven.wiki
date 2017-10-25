@@ -309,7 +309,27 @@ To raise an error, call `self.raiseAnError(errortype, msg)`.  `errortype` is a P
 
 `if x>3: self.raiseAnError(ValueError, 'x cannot be greater than 3!')`
 
-Nowhere in RAVEN should it be necessary to use syntax such as `raise IOError(msg)`. 
+Nowhere in RAVEN (except `utils`) should it be necessary to use syntax such as `raise IOError(msg)`. 
+
+## Assertions
+Python `assert` statements are a way to quickly check something before moving forward.  They can be skipped by running `python -O <script>.py`.  RAVEN takes advantage of this by using assertions when developing code that is exclusively internal; that is, the user cannot fail the assertion because of an input error, but the assertion might be failed because of internal communication when new development is performed.
+
+For example, when adding a realization to a DataObject, we might assert that the type of the realization is a dict, as
+```python
+assert(type(rls)==dict)
+```
+The user never directly interfaces with this code, so the assertion cannot be failed because of an input error.  However, the assertion is useful in the event development is being performed which (intentionally or unintentionally) changes the type of `rls`.
+
+Because it can be removed using Python's opt mode, this kind of assertion is preferable to this following:
+```python
+# not like this
+if type(rls) != dict:
+  self.raiseAnError(TypeError,'Wrong type sent in as a realization!')
+```
+which is slower than asserting and can't be optimized out.
+
+By default, when `raven_framework` is run, the `-O` option is used, so assertions are removed.  To preserve assertions when debugging, run `raven_framework -D` to enter development mode.  As a recommendation if consistently developing, alias `raven_framework -D` to `raven`, or something similar.
+
 
 ## Warnings, Messages, and Debugs
 To print a warning, message, or debug to the standard output, call `self.raiseAWarning(msg)` or `self.raiseAMessage(msg)` or `self.raiseAMessage(msg)` respectively. `msg` is the message to display.  For example:
