@@ -21,6 +21,8 @@ This section provides an outline on creating a new RAVEN plugin.  For more infor
 Creating a plugin requires no changes to the RAVEN repository itself.  Instead, a plugin is created and located
 in RAVEN under `raven/plugins`.
 
+The structure for a plugin includes a `README.md` file as well as three directories.  The README is for any explanation of process or performance for your plugin.  The three directories to include are `doc`, where LaTeX documentation can be included; `src`, where the plugin objects reside; and `tests`, where RAVEN's automated regression system can find regression tests for the plugin.
+
 External models are added to a plugin by creating class modules and object definitions in the plugin folder.  For more details on the methods RAVEN uses to interface with your external models, see the user manual description of adding external model plugins.
 
 ### Registration and Installation
