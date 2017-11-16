@@ -358,7 +358,7 @@ The other reference is: https://www.w3.org/TR/xmlschema-0/
 
 # Merging
 
-Go to https://hpcgitlab.inl.gov/idaholab/raven/merge_requests
+Go to https://github.com/idaholab/raven/pulls
 and click on "New Merge Request".  Then select the branch you pushed, and add a description, and "Submit merge request".
 
 Then, someone else can look at it and merge it.
