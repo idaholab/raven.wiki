@@ -76,13 +76,13 @@ The tags can be checkout out:
 
 ## Conversion Scripts
 
-Whenever a merge request is issued that renders existing input formats invalid, a conversion script needs to be created to fix old input files.  The script should have the following properties:
+Whenever a pull request is issued that renders existing input formats invalid, a conversion script needs to be created to fix old input files.  The script should have the following properties:
  - Resides in the directory `raven/scripts/conversionScripts`
  - Is a python module that has a method of the following form.  Notably, it is called `convert`, it accepts one parameter `tree`, and returns one parameter `tree`.
 
 ```python
 def convert(tree):
-  " Converts input files to be compatible with merge request 1234.
+  " Converts input files to be compatible with pull request 1234.
     @In, tree, xml.etree.ElementTree object, the entire contents of an input file
     @Out, tree, xml.etree.ElementTree object, the modified contents of an input file
   "
@@ -359,12 +359,12 @@ The other reference is: https://www.w3.org/TR/xmlschema-0/
 # Merging
 
 Go to https://github.com/idaholab/raven/pulls
-and click on "New Merge Request".  Then select the branch you pushed, and add a description, and "Submit merge request".
+and click on "New Pull Request".  Then select the branch you pushed, and add a description, and "Submit pull request".
 
 Then, someone else can look at it and merge it.
 
 ## Merging REMARKS
-The "Merge Request" should represent a complete task but as small as possible. This improves the quality of the review process.
+The "Pull Request" should represent a complete task but as small as possible. This improves the quality of the review process.
 
 ## Input file changes
 
@@ -485,6 +485,7 @@ python setup.py build_ext build  install --install-platlib=`pwd`/src/contrib
 * developer_tools - Extra tools for developers (such as a relap7 to raven input converter tool)
 * doc - doxygen directories, qa documents and user manuals and other documentation.
 * framework - The directories for the RAVEN framework that allows multiple RAVEN's to be run, branched etc.
+* plugin - Plugin directory. In here multiple plugins can be stored
 * gui - Code for the graphical interface peacock
 * include - C++ include files
 * inputs - Extra example inputs
