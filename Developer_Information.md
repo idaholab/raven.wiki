@@ -393,7 +393,7 @@ Regression tests for the python RAVEN framework are found in `raven/tests/framew
   ...
   <TestInfo>
     <name>framework/path/to/test/label</name>
-    <author>AuthorGitLabTag</author>
+    <author>AuthorGitHubTag</author>
     <created>YYYY-MM-DD</created>
     <classesTested>Module.Class, Module.Class</classesTested>
     <description>
@@ -408,7 +408,7 @@ Regression tests for the python RAVEN framework are found in `raven/tests/framew
 ```
 The `<requirements>` and `<analytic>` nodes are optional, for those tests who satisfy an NQA design requirement and/or have an analytic solution documented in the analytic tests document.  Other notes on block contents:
  - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using the MOOSE testing harness (`run_tests`).
- - author: this is the GitLab tag of the author who constructed this test originally, i.e. `alfoa` for @alfoa.
+ - author: this is the GitHub tag of the author who constructed this test originally, i.e. `alfoa` for @alfoa.
  - created: this is the date on which the test was originally created, in year-month-day YYYY-MM-DD XSD date format.
  - classesTested: a list of the classes tested in the python framework, listed as Entity.Class, i.e. `Samplers.MonteCarlo`.
  - description: general notes about what workflows or other methods are tested.
@@ -422,7 +422,7 @@ An additional node is optionally available to demonstrate significant revisions 
   <TestInfo>
     ...
     <revisions>
-      <revision author="AuthorGitLabTag" date="YYYY-MM-DD">paragraph description of revision</revision>
+      <revision author="AuthorGitHubTag" date="YYYY-MM-DD">paragraph description of revision</revision>
     </revisions>
     ...
   </TestInfo>
