@@ -20,7 +20,8 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~]> cd projects
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
-[~/projects/raven]> git submodule update --init moose
+[~/projects/raven]> git submodule init
+[~/projects/raven]> git submodule update
 ```
 ### Compiling RAVEN
 ```
