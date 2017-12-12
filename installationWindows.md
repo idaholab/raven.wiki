@@ -15,6 +15,7 @@
   * [Download and Build RAVEN](#download-and-build-raven)
     * [Clone RAVEN](#clone-raven)
     * [Clone RAVEN Dependency MOOSE](#clone-moose)
+    * [Clone RAVEN plugins](#clone-plugins)
     * [Compiling RAVEN](#compiling-raven)
       * [Compiler Installation and Configuration](#compiler-installation)
       * [Starting the Build](#starting-the-build)
@@ -542,6 +543,23 @@ USER@COMPUTER MINGW64 ~/projects/raven
 $
 </pre>
 
+<a name="clone-plugins"></a>
+### Clone RAVEN Plugins
+In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
+be functional with RAVEN (as submodule).
+<pre>
+USER@COMPUTER MINGW64 ~/projects
+$ <b>cd raven</b>
+
+USER@COMPUTER MINGW64 ~/projects/raven
+$ <b>git submodule update --init **pluginName**</b>
+Submodule 'moose' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
+Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
+Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
+
+USER@COMPUTER MINGW64 ~/projects/raven
+$
+</pre>
 
 <a name="compiling-raven"></a>
 ## Compiling RAVEN
