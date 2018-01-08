@@ -12,8 +12,8 @@ Then a regular installation can be done:
 [~]> cd projects
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
-[~/projects/raven]> git submodule init 
-[~/projects/raven]> git submodule update
+[~/projects/raven]> git submodule init moose
+[~/projects/raven]> git submodule update moose
 ```
 ### Compiling RAVEN
 ```
