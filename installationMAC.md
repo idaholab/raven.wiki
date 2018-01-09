@@ -23,6 +23,19 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~/projects/raven]> git submodule init moose
 [~/projects/raven]> git submodule update moose
 ```
+### Clone RAVEN Plugins
+In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
+be functional with RAVEN (as submodule).
+<pre>
+USER@COMPUTER MINGW64 ~/projects
+$ <b>cd raven</b>
+
+USER@COMPUTER MINGW64 ~/projects/raven
+$ <b>git submodule update --init **pluginName**</b>
+Submodule 'moose' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
+Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
+Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
+
 ### Compiling RAVEN
 ```
 [~/projects/raven]> make -j2 
