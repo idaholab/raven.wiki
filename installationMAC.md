@@ -30,10 +30,12 @@ be functional with RAVEN (as submodule).
 [~]> cd projects/raven
 [~/projects/raven]> git submodule update --init **pluginName**
 ```
+The result of the command is as follows:
+```
 Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
 Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
 Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
-
+```
 ### Compiling RAVEN
 ```
 [~/projects/raven]> make -j2 
