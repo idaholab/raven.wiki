@@ -28,9 +28,9 @@ External models are added to a plugin by creating class modules and object defin
 ### Registration and Installation
 To register the plugin with RAVEN and make its components accessible, run the script 
 ```bash
-  raven/scripts/install_plugins.py myPlugin
+  raven/scripts/install_plugins.py -s /abs/path/to/myPlugin -f
 ```
-replacing `myPlugin` with the path to your plugin and the name of the directory, such as `/user/projects/raven/plugins/myNewPlugin`.  Use the absolute path to your new plugin to avoid any navigation problems.
+replacing `myPlugin` with the path to your plugin and the name of the directory, such as `/user/projects/raven/plugins/myNewPlugin`.  Use the absolute path to your new plugin to avoid any navigation problems.  It might not be necessary to include the `-f` flag, but in general this assures installation overwrites any previous files in the plugin install directory.
 
 At this stage, RAVEN will import all the plugins within that directory and perform some error checking.
 
