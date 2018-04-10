@@ -30,6 +30,7 @@
   * [How to Build the RAVEN Manual](#how-to-build-the-raven-manual)
 * [Troubleshooting](#troubleshooting)
   * [Don't find c headers during compilation of framework_modules](#dont-find-c-headers)
+  * [Still didn't find vcvarsall.bat](#vcvarsall_wrong_dir)
 
 # Introduction
 <a name="Introduction"></a>
