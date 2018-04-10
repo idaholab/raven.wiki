@@ -947,6 +947,9 @@ $
 
 # Troubleshooting
 <a name="troubleshooting"></a>
+
+***
+
 ### Don't find c headers during compilation of framework_modules
 <a name="dont-find-c-headers"></a>
 In some particular cases on Win10, the Visual Studio compiler does not find some the c headers, i.e. not all needed directories are in the INCLUDE path. When trying to <b>make framework_modules</b>, the compiler errors indicating he can not find a particular .h file, like:
@@ -975,3 +978,16 @@ make: *** [/home/USER/projects/raven/amsc.mk:10: /home/USER/projects/raven/src/c
 It looks like the execution of <b>VCVARSALL.BAT</b> is not able to set up the environment properly, i.e. it cannot find the include path for the Windows 10 SDK include directories.
 
 A possible solutions is to <b>run MSYS2 with administrator rights </b> for the compilation of the framework modules.
+
+
+***
+
+### Still didn't find vcvarsall.bat
+<a name="vcvarsall_wrong_dir"></a>
+After setting the `VS90COMNTOOLS` variable the `vcvasrsall.bat` file still isn't found, check carefully that the following folder structure exists for the VC folder:
+```
+  VC/
+    target
+    VCVARSALL.BAT
+```
+Especially make sure `VCVARSALL.BAT` is not inside the "target" folder.
