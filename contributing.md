@@ -22,4 +22,6 @@ It is important to notice that an external development will be accepted if:
 * If the development follows the RAVEN standards (e.g. coding standards, check lists, documentation). More information about development standards can be found [here-dev_guide](https://github.com/idaholab/raven/wiki/Developer_Information) and [here-check_lists](https://github.com/idaholab/raven/wiki/development-checklists).
 
 ## New Code Interface
- to be added
+ A typical external developers' contribution is represented by the coupling of RAVEN with an external Code. 
+ The procedure to couple a new code to RAVEN is detailed in the user manual (**_./doc/user_manual/raven_user_manual.pdf_**) 
+ 
