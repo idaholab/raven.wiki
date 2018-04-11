@@ -41,33 +41,9 @@ Once the development of a new Code interface is finalized, two requirements need
 &nbsp; The procedure to add a new test is as follows:
     * Navigate to directory ```./raven/tests/framework/CodeInterfaceTests/```
     * Create a new folder named as the name of the newly developed Code Interface (e.g. ```RELAP5``` if the class of the code interface is named ```RELAP5``` (```class RELAP5(CodeInterfaceBase):```)
-    * Create a text file named ```tests``` in the just-created directory. In this file, the tests specs are going to be reported
+    * Create a text file named ```tests``` in the just-created directory. In this file, the tests specs are going to be reported. An example and explaination of the most common parameters is reported in the image below:
+[[images/ExampleTestRavenYAML.png]]
 
-
-
-```
-[Tests]
- [./newCodeInterfaceTest1]
-   type = 'RavenFramework'
-   input = 'raven_input_file.xml'
-   output = 'path/to/any/output/file/output1.out'
-   UnorderedCsv = 'path/to/unordered/CSV/output/file/output2.csv'
-   csv = 'path/to/ordered/CSV/output/file/output3.csv'
-   UnorderedXml = 'path/to/unordered/XML/output/file/output4.xml'
-   xml = 'path/to/ordered/XML/output/file/output5.xml'
-   text = 'path/to/text/output/file/inputFile1.inp path/to/text/output/file/inputFile2.inp'
-   rel_err = 1e-5
-   max_time = 1000
- [../]
- [./newCodeInterfaceTest2]
-   type = 'RavenFramework'
-   (...)
- [../]
- (...)
-[]
-
-
-```
 
 
 
