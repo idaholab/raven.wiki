@@ -31,5 +31,5 @@ It is important to notice that an external development will be accepted if:
     3. **Files**: Section explaining which input files might be required and the way to list them. For example, allowed input files, input files' extensions, special types (e.g. <Files> <Input name="userDefinedName" type="specialType">input.inp</Input> </Files>)
     4. **Samplers/Optimizers**: Section explaining the syntax of the variables' naming conventions used to "inform" the code interface on how to perturb the input files (e.g. <variable name="path/to/var"/>)
     5. **Output Files conversion**: Section explaining the way the output files of the driven code are converted into the RAVEN-compatible CSV file (e.g. variable naming conventions, types of outputs that are exported, etc.)
- * A set of tests (at least 1) to test the new code interface:
+ * A set of tests (at least 1) to test the new code interface:   
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This will appear with six spa
