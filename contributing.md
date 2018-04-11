@@ -42,6 +42,26 @@ Once the development of a new Code interface is finalized, two requirements need
     * Navigate to directory ```./raven/tests/framework/CodeInterfaceTests/```
     * Create a new folder named as the name of the newly developed Code Interface (e.g. ```RELAP5``` if the class of the code interface is named ```RELAP5``` (```class RELAP5(CodeInterfaceBase):```)
     * Create a text file named ```tests``` in the just-created directory. In this file, the tests specs are going to be reported. An example and explanation of the most common parameters is reported in the image below:
+```
+[Tests]
+ [./test_1]
+  type = 'RavenFramework'
+  input = 'raven_input_file.xml'
+  output = 'path/to/output/out_1.out path/to/output/out_2.out'
+  csv = 'path/to/ordered/csv/csv_1.csv path/to/ordered/csv/csv_2.csv'
+  UnorderedCsv = 'path/to/unordered/csv/u_csv_1.csv path/to/unordered/csv/u_csv_2.csv'
+  xml = 'path/to/ordered/xml/xml_1.xml path/to/ordered/csv/xml_2.xml'
+  UnorderedXml = 'path/to/unordered/xml/u_xml_1.xml path/to/unordered/xml/u_xml_2.xml'
+  text = 'path/to/a/text/file/a_text.inp path/to/a/text/file/a_text.out'
+  max_time = 500
+  rel_err = 1e-5
+ [../]
+ [./test_2]
+  ...
+ [../]
+ ...
+[]
+```
 [[images/ExampleTestRavenYAML.png]]
 
 
