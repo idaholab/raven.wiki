@@ -26,7 +26,8 @@ It is important to notice that an external development will be accepted if:
  The procedure to couple a new code is detailed in:
  * the user manual, located in "**_./doc/user_manual/raven_user_manual.pdf_**", and 
  * the workshop presentation that can be found in "_**./doc/workshop/codeCoupling/code_coupling.pptx**_"
- Once the development of a new Code interface is finalized, two requirements need to be satisfied before the contribution can be pushed to RAVEN main repository:
+ 
+Once the development of a new Code interface is finalized, two requirements need to be satisfied before the contribution can be pushed to RAVEN main repository:
 * The RAVEN user manual needs to be updated, adding a new chapter under the section **_Existing Interfaces_** explaining the usage of the new code interface. The new section must contain (at least) the following subsections:
     1. **General Information**: General description of the newly developed interface (e.g. usage, possible limitations, etc.)
     2. **Models**: Section explaining how to invoke the new code interface, with a clear description of all the possible additional XML nodes that the new code interface requires to be run correctly (e.g. special keywords, initialization options, etc.)
