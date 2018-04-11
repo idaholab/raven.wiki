@@ -23,5 +23,5 @@ It is important to notice that an external development will be accepted if:
 
 ## New Code Interface
  A typical external developers' contribution is represented by the coupling of RAVEN with an external Code. 
- The procedure to couple a new code to RAVEN is detailed in the user manual (**_./doc/user_manual/raven_user_manual.pdf_**) 
+ The procedure to couple a new code to RAVEN is detailed in the user manual (**_./doc/user_manual/raven_user_manual.pdf_**) and in the workshop presentation "_**./doc/workshop/codeCoupling/code_coupling.pptx **_"
  
