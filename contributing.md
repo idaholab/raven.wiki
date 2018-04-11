@@ -24,15 +24,15 @@ It is important to notice that an external development will be accepted if:
 ## New Code Interface
  A typical external developers' contribution is represented by the coupling of RAVEN with an external Code. 
  The procedure to couple a new code is detailed in:
- * the user manual, located in "**_./doc/user_manual/raven_user_manual.pdf_**", and 
- * the workshop presentation that can be found in "_**./doc/workshop/codeCoupling/code_coupling.pptx**_"
+ * the user manual, located in ```./doc/user_manual/raven_user_manual.pdf```, and 
+ * the workshop presentation that can be found in ```./doc/workshop/codeCoupling/code_coupling.pptx```.
  
 Once the development of a new Code interface is finalized, two requirements need to be satisfied before the contribution can be pushed to RAVEN main repository:
-* The RAVEN user manual needs to be updated, adding a new chapter under the section **_Existing Interfaces_** explaining the usage of the new code interface. The new section must contain (at least) the following subsections:
+* The RAVEN user manual needs to be updated, adding a new chapter under the section ```Existing Interfaces``` explaining the usage of the new code interface. The new section must contain (at least) the following subsections:
     1. **General Information**: General description of the newly developed interface (e.g. usage, possible limitations, etc.)
     2. **Models**: Section explaining how to invoke the new code interface, with a clear description of all the possible additional XML nodes that the new code interface requires to be run correctly (e.g. special keywords, initialization options, etc.)
     3. **Files**: Section explaining which input files might be required and the way to list them. For example, allowed input files, input files' extensions, special types (e.g. <Files> <Input name="userDefinedName" type="specialType">input.inp</Input> </Files>)
     4. **Samplers/Optimizers**: Section explaining the syntax of the variables' naming conventions used to "inform" the code interface on how to perturb the input files (e.g. <variable name="path/to/var"/>)
     5. **Output Files conversion**: Section explaining the way the output files of the driven code are converted into the RAVEN-compatible CSV file (e.g. variable naming conventions, types of outputs that are exported, etc.)
  * A set of tests (at least 1) to test the new code interface:   
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This will appear with six spa
+  &nbsp;&nbsp;&nbsp;&nbsp;This will appear with six spa
