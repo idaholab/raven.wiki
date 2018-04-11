@@ -35,4 +35,6 @@ Once the development of a new Code interface is finalized, two requirements need
     4. **Samplers/Optimizers**: Section explaining the syntax of the variables' naming conventions used to "inform" the code interface on how to perturb the input files (e.g. <variable name="path/to/var"/>)
     5. **Output Files conversion**: Section explaining the way the output files of the driven code are converted into the RAVEN-compatible CSV file (e.g. variable naming conventions, types of outputs that are exported, etc.)
  * A set of tests (at least 1) to test the new code interface:   
-  &nbsp;This will appear with six spa
+  &nbsp;The tests need to cover all the mechanics present in the newly developed Code interface, such as 1) input parsing, 2) output parsing and conversion into RAVEN-compatible CSV file and, 3) all possible options that Code interface allow (e.g. different calculation types of the driven code, different optional outputs, etc.).
+ &nbsp; The procedure to add a new test is as follows:
+    * aaaaaa
