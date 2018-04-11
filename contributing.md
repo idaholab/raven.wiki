@@ -55,6 +55,7 @@ Once the development of a new Code interface is finalized, two requirements need
   text = 'path/to/a/text/file/a_text.inp path/to/a/text/file/a_text.out'
   max_time = 500
   rel_err = 1e-5
+  test_interface_only = True 
  [../]
  [./test_2]
   ...
