@@ -37,4 +37,5 @@ Once the development of a new Code interface is finalized, two requirements need
  * A set of tests (at least 1) to test the new code interface:   
   &nbsp;The tests need to cover all the mechanics present in the newly developed Code interface, such as 1) input parsing, 2) output parsing and conversion into RAVEN-compatible CSV file and, 3) all possible options that Code interface allow (e.g. different calculation types of the driven code, different optional outputs, etc.).
 &nbsp; The procedure to add a new test is as follows:
-    * aaaaaa
+    * Navigate to directory ```./raven/tests/framework/CodeInterfaceTests/```
+    * Create a new folder named as the name of the newly developed Code Interface (e.g. ```RELAP5``` if the class of the code interface is named ```RELAP5``` (```class RELAP5(CodeInterfaceBase):```)
