@@ -64,7 +64,7 @@ Once the development of a new Code interface is finalized, two requirements need
 []
 ```
 [[images/ExampleTestRavenYAML.png]]
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In order to create a test for a newly developed Code interface (without the need to have an executable), the tag ```test_interface_only``` must be set to ```True```.
 
 
 
