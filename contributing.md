@@ -73,19 +73,75 @@ The procedure to add a new test is as follows:
  ...
 []
 ```
-[[images/ExampleTestRavenYAML.png]]
+|       Tag name      | Required |  Default |                                                                                                             Description                                                                                                            |
+|:-------------------:|:--------:|:--------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|         type        |   TRUE   |   None   | String, type of test: In case of RAVEN, this tag is equal to "RavenFramework"                                                                                                                                                      |
+|        input        |   TRUE   |   None   | String, test input file: RAVEN input file                                                                                                                                                                                          |
+| test_interface_only |   FALSE  |   FALSE  | Bool, interface check: Used to inform RAVEN that an external code executable is not present and to assume that the outputs from a specific Step are already present in the working directory. Used for all Code Interface tests.   |
+|       output&ast;       |   FALSE  |   None   | Space separated value, list of strings: List of output files that the tester is going to look for (and error out if not found)                                                                                                     |
+|         csv&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values need to match raw by row and column by column.                  |
+|    UnorderedCsv&ast;    |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values will be reordered so different order of the data is acceptable. |
+|         xml&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (XML) that the tester is going to compare with a reference solution in the gold directory. The values in each XML node need to match entry by entry.                  |
+|    UnorderedXml&ast;    |   FALSE  |   None   | Space separated value, list of strings: List of output files (XML) that the tester is going to compare with a reference solution in the gold directory. The values in each XML node will be reordered before comparing.            |
+|        text&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of text files that the tester is going to compare with a reference solution in the gold directory. The files are going to be compared as plain DIFF.                                  |
+|       rel_err       |   FALSE  | 1.00E-08 | Float, relative error: tolerated relative error between reference solution in the gold directory and the generated output files                                                                                                    |
+|       max_time      |   FALSE  |    500   | Float, max time: maximum time of the test to run. If the test takes longer, it gets automatically tagged as failed                                                                                                                 |
 
-&nbsp;In order to create a test for a Code interface (without the need to have an executable), the tag ```test_interface_only``` must be set to ```True```. In addition, any file that needs to be compared with any of the _DIFFER_ reported above needs to be placed in ```./raven/tests/framework/CodeInterfaceTests/**NewInterfaceFolder**/gold/**path/to/output/file***```.
+_**&ast; At least one of these tags must be present**_
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In order to create a test for a Code interface (without the need to have an executable), the tag ```test_interface_only``` must be set to &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;```True```. In addition, any file that needs to be compared by any of the _DIFFER_ reported above needs to be placed in ```./raven/tests/``` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ```framework/CodeInterfaceTests/**NewInterfaceFolder**/gold/**path/to/output/file***```.
 * Add the output files of the driven code in the right directory:
 &nbsp;The only difference between a test with or without the executable of the driven code is represented by the presence of the output in the working directory.
 &nbsp;For example, assume that:
-    * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/Scale```, 
-    * the <workingDir> (in ```test_my_interface.xml```) is set to ```SCALE_triton```, 
-    * the <Step> is named ```sampleScale``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```triton_dv1a.out```
-&nbsp; the output ```triton_dv1a.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/Scale/Scale_triton/sampleScale/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/Scale/Scale_triton/sampleScale/2/```. 
-&nbsp; The image below graphically shows it.
-[[images/CodeInterfaceTestOutputLocationExample.png]]
+    * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest```, 
+    * the ```<workingDir>``` (in ```test_my_interface.xml```) is set to ```MyFirstTest```, 
+    * the ```<Step>``` is named ```sampleMyCode``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```my_output.out```
+&nbsp; the output ```my_output.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/2/```. 
+&nbsp; The image below shows an example for one of the Codes RAVEN is currently coupled to (SCALE)
 
+[[images/CodeInterfaceTestOutputLocationExample.png]]
+* Finally modify all the test files (e.g. ```test_my_interface.xml```) and add the ```<TestInfo>``` XML node  within the `<Simulation>` block:
+```xml
+<Simulation>
+  ...
+  <TestInfo>
+    <name>framework/path/to/test/label</name>
+    <author>AuthorGitHubTag</author>
+    <created>YYYY-MM-DD</created>
+    <classesTested>Module.Class, Module.Class</classesTested>
+    <description>
+        Paragraph describing workflows, modules, classes, entities, et cetera, how they are tested, and any other notes
+    </description>
+    <requirements>RequirementsLabel</requirements>
+    <analytic>paragraph description of analytic test</analytic>
+    ...
+  </TestInfo>
+  ...
+</Simulation>
+```
+The `<requirements>` and `<analytic>` nodes are optional, for those tests who satisfy an NQA design requirement and/or have an analytic solution documented in the analytic tests document.  Other notes on block contents:
+ - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using the testing harness (`run_tests`). For example, if the test is named, in ```tests``` file, "test_1" and located in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/```, the ```<name>``` must be set to ```frameworkCodeInterfaceTests/MyInterfaceTest.test_1```
+ - author: this is the GitHub tag of the author who constructed this test originally, i.e. `alfoa` for @alfoa.
+ - created: this is the date on which the test was originally created, in year-month-day YYYY-MM-DD XSD date format.
+ - classesTested: a list of the classes tested in the python framework, listed as Entity.Class, i.e. `Models.Code.MyInterfaceClass`.
+ - description: general notes about what workflows or other methods are tested.
+ - requirements: (optional) lists the NQA requirement that this test satisfies.
+ - analytic: (optional) describes the analytic nature of this test and how it is documented in the analytic tests documentation.
+
+An additional node is optionally available to demonstrate significant revisions to a test:
+```xml
+<Simulation>
+  ...
+  <TestInfo>
+    ...
+    <revisions>
+      <revision author="AuthorGitHubTag" date="YYYY-MM-DD">paragraph description of revision</revision>
+    </revisions>
+    ...
+  </TestInfo>
+  ...
+</Simulation>
+```
 
 
 
