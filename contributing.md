@@ -97,6 +97,7 @@ _**&ast; At least one of these tags must be present**_
     * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest```, 
     * the ```<workingDir>``` (in ```test_my_interface.xml```) is set to ```MyFirstTest```, 
     * the ```<Step>``` is named ```sampleMyCode``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```my_output.out```
+
 &nbsp; the output ```my_output.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/2/```. 
 &nbsp; The image below shows an example for one of the Codes RAVEN is currently coupled to (SCALE)
 
@@ -121,7 +122,7 @@ _**&ast; At least one of these tags must be present**_
 </Simulation>
 ```
 The `<requirements>` and `<analytic>` nodes are optional, for those tests who satisfy an NQA design requirement and/or have an analytic solution documented in the analytic tests document.  Other notes on block contents:
- - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using the testing harness (`run_tests`). For example, if the test is named, in ```tests``` file, "test_1" and located in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/```, the ```<name>``` must be set to ```frameworkCodeInterfaceTests/MyInterfaceTest.test_1```
+ - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using the testing harness (`run_tests`). For example, if the test is named, in ```tests``` file, "test_1" and located in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/```, the ```<name>``` must be set to ```framework/CodeInterfaceTests/MyInterfaceTest.test_1```
  - author: this is the GitHub tag of the author who constructed this test originally, i.e. `alfoa` for @alfoa.
  - created: this is the date on which the test was originally created, in year-month-day YYYY-MM-DD XSD date format.
  - classesTested: a list of the classes tested in the python framework, listed as Entity.Class, i.e. `Models.Code.MyInterfaceClass`.
