@@ -93,12 +93,13 @@ _**&ast; At least one of these tags must be present**_
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In order to create a test for a Code interface (without the need to have an executable), the tag ```test_interface_only``` must be set to &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;```True```. In addition, any file that needs to be compared by any of the _DIFFER_ reported above needs to be placed in ```./raven/tests/``` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ```framework/CodeInterfaceTests/**NewInterfaceFolder**/gold/**path/to/output/file***```.
 * Add the output files of the driven code in the right directory:
 &nbsp;The only difference between a test with or without the executable of the driven code is represented by the presence of the output in the working directory.
-&nbsp;For example, assume that:
-    * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest```, 
-    * the ```<workingDir>``` (in ```test_my_interface.xml```) is set to ```MyFirstTest```, 
-    * the ```<Step>``` is named ```sampleMyCode``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```my_output.out```
+&nbsp;
+    * For example, assume that:
+       * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest```, 
+       * the ```<workingDir>``` (in ```test_my_interface.xml```) is set to ```MyFirstTest```, 
+       * the ```<Step>``` is named ```sampleMyCode``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```my_output.out```
+    * Consequentially, the output ```my_output.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/2/```. 
 
-&nbsp; the output ```my_output.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/2/```. 
 &nbsp; The image below shows an example for one of the Codes RAVEN is currently coupled to (SCALE)
 
 [[images/CodeInterfaceTestOutputLocationExample.png]]
