@@ -32,6 +32,7 @@ It is important to notice that an external development will be accepted if:
 Once the development of a new Code interface is finalized, two requirements need to be satisfied before the contribution can be pushed to RAVEN main repository:
 * User Manual Update
 * Addition of test cases
+
 In the following subsections, these two requirements are further discussed.
 ### User Manual Update
 The RAVEN user manual needs to be updated, adding a new chapter under the section ```Existing Interfaces``` explaining the usage of the new code interface. The new section must contain (at least) the following subsections:
