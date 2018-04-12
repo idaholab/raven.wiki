@@ -98,7 +98,24 @@ _**&ast; At least one of these tags must be present**_
        * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest```, 
        * the ```<workingDir>``` (in ```test_my_interface.xml```) is set to ```MyFirstTest```, 
        * the ```<Step>``` is named ```sampleMyCode``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```my_output.out```
+       * ```test_my_interface.xml``` has a CSV OutStreams (e.g. ```<OutStreams> <Print name="out_streams_RAVEN"> (...) </Print> </OutStreams> ```)
     * Consequentially, the output ```my_output.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/2/```. 
+    * And finally, the ```tests``` file in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest``` would look like the following:
+```
+[Tests]
+ [./test_1]
+  type = 'RavenFramework'
+  input = 'test_my_interface.xml'
+  output = 'MyFirstTest/sampleMyCode/1/my_output.csv MyFirstTest/sampleMyCode/2/my_output.csv'
+  UnorderedCsv = 'MyFirstTest/out_streams_RAVEN.csv'
+  text = 'MyFirstTest/sampleMyCode/1/my_input.inp'
+  max_time = 500
+  rel_err = 1e-5
+  test_interface_only = True 
+ [../]
+[]
+```
+
 
 &nbsp; The image below shows an example for one of the Codes RAVEN is currently coupled to (SCALE)
 
