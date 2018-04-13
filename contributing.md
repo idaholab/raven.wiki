@@ -27,7 +27,9 @@ It is important to notice that an external development will be accepted if:
  * the user manual, located in ```./doc/user_manual/raven_user_manual.pdf```, and 
  * the workshop presentation that can be found in ```./doc/workshop/codeCoupling/code_coupling.pptx```.
 
-**Note:** Only Code Interfaces that inherits from ```CodeInterfaceBase``` base class (i.e. ```class NewCodeInterface(CodeInterfaceBase)```) will be accepted since the base class ```CodeInterfaceBase``` allows RAVEN to test the mechanics of the Interface without the need of an executable (see below).
+**Note (1):** Only Code Interfaces that inherits from ```CodeInterfaceBase``` base class (i.e. ```class NewCodeInterface(CodeInterfaceBase)```) will be accepted since the base class ```CodeInterfaceBase``` allows RAVEN to test the mechanics of the Interface without the need of an executable (see below).
+
+**Note (2):** The Pull Request for a new Code Interface must reference to the issue [#611](https://github.com/idaholab/raven/issues/611) for tracking purpose.
 
 Once the development of a new Code interface is finalized, two requirements need to be satisfied before the contribution can be pushed to RAVEN main repository:
 * User Manual Update
