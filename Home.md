@@ -9,7 +9,11 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
  * [Running RAVEN](runningRAVEN)
  * [Getting started](gettingStarted)
  * [Reporting an issue](contributing) 
-  
+
+## For external developers  
+ * [Development guide](Developer_Information)
+ * [External Contribution](contributing)
+
 ## For developers  
  * [Development guide](Developer_Information)
  * [Advanced installation methods](installationAdvanced)
