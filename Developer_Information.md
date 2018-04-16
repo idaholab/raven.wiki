@@ -12,6 +12,8 @@
 *  [InputData file format specification and reading](input-data)
 *  [Avoid Using Model State when in Parallel Execution Context](Avoid-Using-Model-State-when-in-Parallel-Execution-Context)
 *  [Python Optimization](Python-Optimization)
+*  [Adding Tests](https://github.com/idaholab/raven/wiki/Adding-New-Tests)
+
 # Development workflow
 
 ## Create a new development branch
