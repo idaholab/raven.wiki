@@ -27,7 +27,7 @@ It is important to notice that an external development will be accepted if:
  * the user manual, located in ```./doc/user_manual/raven_user_manual.pdf```, and 
  * the workshop presentation that can be found in ```./doc/workshop/codeCoupling/code_coupling.pptx```.
 
-**Note (1):** Only Code Interfaces that inherits from ```CodeInterfaceBase``` base class (i.e. ```class NewCodeInterface(CodeInterfaceBase)```) will be accepted since the base class ```CodeInterfaceBase``` allows RAVEN to test the mechanics of the Interface without the need of an executable (see below).
+**Note (1):** Only Code Interfaces that inherit from ```CodeInterfaceBase``` base class (i.e. ```class NewCodeInterface(CodeInterfaceBase)```) will be accepted since the base class ```CodeInterfaceBase``` allows RAVEN to test the mechanics of the Interface without the need of an executable (see below).
 
 **Note (2):** The Pull Request for a new Code Interface must reference to the issue [#611](https://github.com/idaholab/raven/issues/611) for tracking purpose.
 
@@ -82,7 +82,7 @@ The procedure to add a new test is as follows:
 |        input        |   TRUE   |   None   | String, test input file: RAVEN input file                                                                                                                                                                                          |
 | test_interface_only |   FALSE  |   FALSE  | Bool, interface check: Used to inform RAVEN that an external code executable is not present and to assume that the outputs from a specific Step are already present in the working directory. Used for all Code Interface tests.   |
 |       output&ast;       |   FALSE  |   None   | Space separated value, list of strings: List of output files that the tester is going to look for (and error out if not found)                                                                                                     |
-|         csv&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values need to match raw by row and column by column.                  |
+|         csv&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values need to match row by row and column by column.                  |
 |    UnorderedCsv&ast;    |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values will be reordered so different order of the data is acceptable. |
 |         xml&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (XML) that the tester is going to compare with a reference solution in the gold directory. The values in each XML node need to match entry by entry.                  |
 |    UnorderedXml&ast;    |   FALSE  |   None   | Space separated value, list of strings: List of output files (XML) that the tester is going to compare with a reference solution in the gold directory. The values in each XML node will be reordered before comparing.            |
