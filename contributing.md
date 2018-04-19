@@ -122,7 +122,7 @@ _**&ast; At least one of these tags must be present**_
 &nbsp; The image below shows an example for one of the Codes RAVEN is currently coupled to (SCALE)
 
 [[images/CodeInterfaceTestOutputLocationExample.png]]
-* Finally modify all the test files (e.g. ```test_my_interface.xml```) and add the ```<TestInfo>``` XML node  within the `<Simulation>` block:
+* Modify all the test files (e.g. ```test_my_interface.xml```) and add the ```<TestInfo>``` XML node  within the `<Simulation>` block:
 ```xml
 <Simulation>
   ...
@@ -164,6 +164,8 @@ An additional node is optionally available to demonstrate significant revisions 
   ...
 </Simulation>
 ```
-
+* Now you are ready to check if the just-created test(s) are working fine in our regression test suite (navigate to the raven root folder (e.g. ```/home/username/projects/raven/```):
+    * Execute the command ```./run_tests -j8``` and check if your tests get run among all the other tests **or,**
+    * Execute the command ```./run_tests --re=framework/CodeInterfaceTests/MyInterfaceTest``` and check if your test(s) are working as expected
 
 
