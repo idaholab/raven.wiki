@@ -14,7 +14,7 @@ The contribution of external users/developer is welcome.
 In order to contribute to the RAVEN code, follow the steps below:
 * Open an ISSUE ([here](https://github.com/idaholab/raven/issues/new)) explaining the development and/or feature
 * Create a branch in your own FORK of RAVEN
-* Perform the development
+* Perform the development ([here-dev_guide](https://github.com/idaholab/raven/wiki/Developer_Information))
 * Open a Pull Request ([here](https://github.com/idaholab/raven/compare)) and wait for a RAVEN developer to review it
 
 It is important to notice that an external development will be accepted if:
@@ -167,5 +167,4 @@ An additional node is optionally available to demonstrate significant revisions 
 * Now you are ready to check if the just-created test(s) are working fine in our regression test suite (navigate to the raven root folder (e.g. ```/home/username/projects/raven/```):
     * Execute the command ```./run_tests -j8``` and check if your tests get run among all the other tests **or,**
     * Execute the command ```./run_tests --re=framework/CodeInterfaceTests/MyInterfaceTest``` and check if your test(s) are working as expected
-
 
