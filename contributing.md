@@ -19,7 +19,7 @@ In order to contribute to the RAVEN code, follow the steps below:
 
 It is important to notice that an external development will be accepted if:
 * The RAVEN team agrees that such development should be placed in RAVEN mainstream (wait for a developer to review your ISSUE before beginning the development).
-* If the development follows the RAVEN standards (e.g. coding standards, check lists, documentation). More information about development standards can be found [here-dev_guide](https://github.com/idaholab/raven/wiki/Developer_Information) and [here-check_lists](https://github.com/idaholab/raven/wiki/development-checklists).
+* **If the development follows the RAVEN standards (e.g. coding standards, check lists, documentation).** More information about development standards can be found [here-dev_guide](https://github.com/idaholab/raven/wiki/Developer_Information) and [here-check_lists](https://github.com/idaholab/raven/wiki/development-checklists).
 
 ## New Code Interface
  A typical external developers' contribution is represented by the coupling of RAVEN with an external Code. 
