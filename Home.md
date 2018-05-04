@@ -22,6 +22,8 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
  * [Raven user manual](docs/raven_user_manual.pdf)
  * [User guide](docs/raven_user_guide.pdf)
  * [Theory manual](docs/raven_theory_manual.pdf)
+ * [Tests' documentation](docs/regression_tests_documentation.pdf)
+ * [Analytical tests' documentation](docs/analytic_tests.pdf)
  * [Workshop slide sets](workshop) 
   
 ## Community
