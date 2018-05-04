@@ -14,12 +14,12 @@ The contribution of external users/developer is welcome.
 In order to contribute to the RAVEN code, follow the steps below:
 * Open an ISSUE ([here](https://github.com/idaholab/raven/issues/new)) explaining the development and/or feature
 * Create a branch in your own FORK of RAVEN
-* Perform the development
+* Perform the development ([here-dev_guide](https://github.com/idaholab/raven/wiki/Developer_Information))
 * Open a Pull Request ([here](https://github.com/idaholab/raven/compare)) and wait for a RAVEN developer to review it
 
 It is important to notice that an external development will be accepted if:
 * The RAVEN team agrees that such development should be placed in RAVEN mainstream (wait for a developer to review your ISSUE before beginning the development).
-* If the development follows the RAVEN standards (e.g. coding standards, check lists, documentation). More information about development standards can be found [here-dev_guide](https://github.com/idaholab/raven/wiki/Developer_Information) and [here-check_lists](https://github.com/idaholab/raven/wiki/development-checklists).
+* **If the development follows the RAVEN standards (e.g. coding standards, check lists, documentation).** More information about development standards can be found [here-dev_guide](https://github.com/idaholab/raven/wiki/Developer_Information) and [here-check_lists](https://github.com/idaholab/raven/wiki/development-checklists).
 
 ## New Code Interface
  A typical external developers' contribution is represented by the coupling of RAVEN with an external Code. 
@@ -27,11 +27,14 @@ It is important to notice that an external development will be accepted if:
  * the user manual, located in ```./doc/user_manual/raven_user_manual.pdf```, and 
  * the workshop presentation that can be found in ```./doc/workshop/codeCoupling/code_coupling.pptx```.
 
-**Note:** Only Code Interfaces that inherits from ```CodeInterfaceBase``` base class (i.e. ```class NewCodeInterface(CodeInterfaceBase)```) will be accepted since the base class ```CodeInterfaceBase``` allows RAVEN to test the mechanics of the Interface without the need of an executable (see below).
+**Note (1):** Only Code Interfaces that inherit from ```CodeInterfaceBase``` base class (i.e. ```class NewCodeInterface(CodeInterfaceBase)```) will be accepted since the base class ```CodeInterfaceBase``` allows RAVEN to test the mechanics of the Interface without the need of an executable (see below).
+
+**Note (2):** The Pull Request for a new Code Interface must reference to the issue [#611](https://github.com/idaholab/raven/issues/611) for tracking purpose.
 
 Once the development of a new Code interface is finalized, two requirements need to be satisfied before the contribution can be pushed to RAVEN main repository:
 * User Manual Update
 * Addition of test cases
+
 In the following subsections, these two requirements are further discussed.
 ### User Manual Update
 The RAVEN user manual needs to be updated, adding a new chapter under the section ```Existing Interfaces``` explaining the usage of the new code interface. The new section must contain (at least) the following subsections:
@@ -79,7 +82,7 @@ The procedure to add a new test is as follows:
 |        input        |   TRUE   |   None   | String, test input file: RAVEN input file                                                                                                                                                                                          |
 | test_interface_only |   FALSE  |   FALSE  | Bool, interface check: Used to inform RAVEN that an external code executable is not present and to assume that the outputs from a specific Step are already present in the working directory. Used for all Code Interface tests.   |
 |       output&ast;       |   FALSE  |   None   | Space separated value, list of strings: List of output files that the tester is going to look for (and error out if not found)                                                                                                     |
-|         csv&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values need to match raw by row and column by column.                  |
+|         csv&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values need to match row by row and column by column.                  |
 |    UnorderedCsv&ast;    |   FALSE  |   None   | Space separated value, list of strings: List of output files (CSV) that the tester is going to compare with a reference solution in the gold directory. The values will be reordered so different order of the data is acceptable. |
 |         xml&ast;        |   FALSE  |   None   | Space separated value, list of strings: List of output files (XML) that the tester is going to compare with a reference solution in the gold directory. The values in each XML node need to match entry by entry.                  |
 |    UnorderedXml&ast;    |   FALSE  |   None   | Space separated value, list of strings: List of output files (XML) that the tester is going to compare with a reference solution in the gold directory. The values in each XML node will be reordered before comparing.            |
@@ -92,15 +95,34 @@ _**&ast; At least one of these tags must be present**_
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In order to create a test for a Code interface (without the need to have an executable), the tag ```test_interface_only``` must be set to &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;```True```. In addition, any file that needs to be compared by any of the _DIFFER_ reported above needs to be placed in ```./raven/tests/``` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ```framework/CodeInterfaceTests/**NewInterfaceFolder**/gold/**path/to/output/file***```.
 * Add the output files of the driven code in the right directory:
 &nbsp;The only difference between a test with or without the executable of the driven code is represented by the presence of the output in the working directory.
-&nbsp;For example, assume that:
-    * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest```, 
-    * the ```<workingDir>``` (in ```test_my_interface.xml```) is set to ```MyFirstTest```, 
-    * the ```<Step>``` is named ```sampleMyCode``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```my_output.out```
-&nbsp; the output ```my_output.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/2/```. 
+&nbsp;
+    * For example, assume that:
+       * the test ```test_my_interface.xml``` is located in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest```, 
+       * the ```<workingDir>``` (in ```test_my_interface.xml```) is set to ```MyFirstTest```, 
+       * the ```<Step>``` is named ```sampleMyCode``` and it generates 2 realizations (samples) of the driven model, whose outputs are named ```my_output.out```
+       * ```test_my_interface.xml``` has a CSV OutStreams (e.g. ```<OutStreams> <Print name="out_streams_RAVEN"> (...) </Print> </OutStreams> ```)
+    * Consequentially, the output ```my_output.out``` for the first realization must be added in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/1/``` and for the second in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/MyFirstTest/sampleMyCode/2/```. 
+    * And finally, the ```tests``` file in the directory ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest``` would look like the following:
+```
+[Tests]
+ [./test_1]
+  type = 'RavenFramework'
+  input = 'test_my_interface.xml'
+  output = 'MyFirstTest/sampleMyCode/1/my_output.csv MyFirstTest/sampleMyCode/2/my_output.csv'
+  UnorderedCsv = 'MyFirstTest/out_streams_RAVEN.csv'
+  text = 'MyFirstTest/sampleMyCode/1/my_input.inp'
+  max_time = 500
+  rel_err = 1e-5
+  test_interface_only = True 
+ [../]
+[]
+```
+
+
 &nbsp; The image below shows an example for one of the Codes RAVEN is currently coupled to (SCALE)
 
 [[images/CodeInterfaceTestOutputLocationExample.png]]
-* Finally modify all the test files (e.g. ```test_my_interface.xml```) and add the ```<TestInfo>``` XML node  within the `<Simulation>` block:
+* Modify all the test files (e.g. ```test_my_interface.xml```) and add the ```<TestInfo>``` XML node  within the `<Simulation>` block:
 ```xml
 <Simulation>
   ...
@@ -120,7 +142,7 @@ _**&ast; At least one of these tags must be present**_
 </Simulation>
 ```
 The `<requirements>` and `<analytic>` nodes are optional, for those tests who satisfy an NQA design requirement and/or have an analytic solution documented in the analytic tests document.  Other notes on block contents:
- - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using the testing harness (`run_tests`). For example, if the test is named, in ```tests``` file, "test_1" and located in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/```, the ```<name>``` must be set to ```frameworkCodeInterfaceTests/MyInterfaceTest.test_1```
+ - name: this is the test framework path, as well as the name/label assigned in the `tests` file block.  This is the path and name that show up when running the tests using the testing harness (`run_tests`). For example, if the test is named, in ```tests``` file, "test_1" and located in ```./raven/tests/framework/CodeInterfaceTests/MyInterfaceTest/```, the ```<name>``` must be set to ```framework/CodeInterfaceTests/MyInterfaceTest.test_1```
  - author: this is the GitHub tag of the author who constructed this test originally, i.e. `alfoa` for @alfoa.
  - created: this is the date on which the test was originally created, in year-month-day YYYY-MM-DD XSD date format.
  - classesTested: a list of the classes tested in the python framework, listed as Entity.Class, i.e. `Models.Code.MyInterfaceClass`.
@@ -142,6 +164,7 @@ An additional node is optionally available to demonstrate significant revisions 
   ...
 </Simulation>
 ```
-
-
+* Now you are ready to check if the just-created test(s) are working fine in our regression test suite (navigate to the raven root folder (e.g. ```/home/username/projects/raven/```):
+    * Execute the command ```./run_tests -j8``` and check if your tests get run among all the other tests **or,**
+    * Execute the command ```./run_tests --re=framework/CodeInterfaceTests/MyInterfaceTest``` and check if your test(s) are working as expected
 

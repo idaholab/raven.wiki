@@ -12,6 +12,8 @@
 *  [InputData file format specification and reading](input-data)
 *  [Avoid Using Model State when in Parallel Execution Context](Avoid-Using-Model-State-when-in-Parallel-Execution-Context)
 *  [Python Optimization](Python-Optimization)
+*  [Adding Tests](https://github.com/idaholab/raven/wiki/Adding-New-Tests)
+
 # Development workflow
 
 ## Create a new development branch
@@ -387,6 +389,8 @@ For most of the time, \n should be used for newlines.  For print and text mode f
 |open(...,"wb")| fails | works       |
 
 # Developing Regression Tests
+See [Adding New Tests](https://github.com/idaholab/raven/wiki/Adding-New-Tests) for more information.
+
 Regression tests for the python RAVEN framework are found in `raven/tests/framework`.  There is a hierarchy of folders with tests collected by similar testing.  In order to add a new test, the following node must be included in the test file within the `<Simulation>` block:
 ```xml
 <Simulation>
