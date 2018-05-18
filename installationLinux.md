@@ -20,10 +20,10 @@ dnf install swig libtool gcc-c++ redhat-rpm-config python-devel \
     ```
     * install raven libraries ([devel branch](https://github.com/idaholab/raven))
     ```
-    conda install h5py=2.6.0 scipy=0.17.1 scikit-learn=0.18.0 \
-    pandas=0.20.3 \ xarray=0.9.5 netcdf4=1.2.4 statsmodels=0.8.0 \
-    matplotlib=1.5.3 python=2.7 pyside swig pylint coverage \
-    lxml nomkl numexpr
+    create --name raven_libraries -y h5py=2.6.0 scipy=0.17.1 \
+    scikit-learn=0.18.0 pandas=0.20.3 xarray=0.9.5 netcdf4=1.2.4 \
+    statsmodels=0.8.0 matplotlib=1.5.3 python=2.7 pyside swig pylint \
+    coverage lxml nomkl numexpr
     ```
 Optionally, if you want to be able to edit and rebuild the manual, you can install TEX Live and its related packages:
 ```
