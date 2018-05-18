@@ -10,13 +10,21 @@ dnf install swig libtool gcc-c++ redhat-rpm-config python-devel \
   python3-devel numpy h5py scipy python-scikit-learn \
   python-matplotlib-qt4
 ```
-* Miniconda (you can install Miniconda from https://conda.io/miniconda.html)
-```
-conda create --name raven_libraries -y numpy=1.11.0 \
-h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
-matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
-```
+* Miniconda (you can install Miniconda from https://conda.io/miniconda.html):
 
+    * install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
+    ```
+    conda create --name raven_libraries -y numpy=1.11.0 \
+    h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
+    matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
+    ```
+    * install raven libraries ([devel branch](https://github.com/idaholab/raven))
+    ```
+    conda install h5py=2.6.0 scipy=0.17.1 scikit-learn=0.18.0 \
+    pandas=0.20.3 \ xarray=0.9.5 netcdf4=1.2.4 statsmodels=0.8.0 \
+    matplotlib=1.5.3 python=2.7 pyside swig pylint coverage \
+    lxml nomkl numexpr
+    ```
 Optionally, if you want to be able to edit and rebuild the manual, you can install TEX Live and its related packages:
 ```
 [~/projects]> sudo apt-get install texlive-latex-base \
