@@ -345,10 +345,20 @@ $
 ##### 5. Install Python packages needed for RAVEN
 
 RAVEN requires several Python packages to function properly.  Now the _conda_ command will be used to download and install them in an automated manner.  The following asks _conda_ to obtain the specified versions of the listed packages, as well as all of their dependencies.
-
-```
-conda install numpy=1.11.0 h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
-```
+* install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
+    ```
+    conda create --name raven_libraries -y numpy=1.11.0 \
+    h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
+    matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
+    ```
+or
+* install raven libraries ([devel branch](https://github.com/idaholab/raven))
+    ```
+    conda install h5py=2.6.0 scipy=0.17.1 scikit-learn=0.18.0 \
+    pandas=0.20.3 \ xarray=0.9.5 netcdf4=1.2.4 statsmodels=0.8.0 \
+    matplotlib=1.5.3 python=2.7 pyside swig pylint coverage \
+    lxml nomkl numexpr
+    ```
 
 When this command is run, the output of this command should resemble the following (Since this command will retrieve any needed packages from the internet, any proxy setup as indicated above will also be necessary here):
 
