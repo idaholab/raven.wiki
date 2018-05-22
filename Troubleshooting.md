@@ -107,4 +107,8 @@ If there are problems with distribution1D or interpolationND these are problems 
 
 If some of the data can not be retrieved from the internet (or git clone or update commands fail) possibly the proxy is not being used.  See [INL proxy](Developer_Information#inl-proxy)
 
+# QT Related Errors (such as AttributeError: 'figure()' is not a Qt property or a signal)
 
+On some systems (for example Ubuntu 16) the default backend for matplotlib is set to Qt5Agg, which may not be properly set up after installing libraries through conda.  A simple fix is to change the default backend to something more generic, for example TkAgg.
+
+The matplotlib defaults file for the `raven_libraries` conda environment is usually located in `~/miniconda2/envs/raven_libraries/lib/python2.7/site-packages/matplotlib/mpl-data/matplotlibrc`.  The keyword to change is "backend".
