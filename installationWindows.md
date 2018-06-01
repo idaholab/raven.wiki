@@ -366,7 +366,7 @@ or
      conda create --name raven_libraries -y h5py=2.6.0 scipy=0.17.1 \
      scikit-learn=0.18.0 pandas=0.20.3 xarray=0.9.5 netcdf4=1.2.4 \
      statsmodels=0.8.0 matplotlib=1.5.3 python=2.7 pyside swig pylint \
-     coverage lxml numexpr
+     coverage lxml numexpr cython
     ```
 
 When this command is run, the output of this command should resemble the following (Since this command will retrieve any needed packages from the internet, any proxy setup as indicated above will also be necessary here):
