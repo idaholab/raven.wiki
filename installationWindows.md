@@ -1011,3 +1011,6 @@ After setting the `VS90COMNTOOLS` variable the `vcvasrsall.bat` file still isn't
     VCVARSALL.BAT
 ```
 Especially make sure `VCVARSALL.BAT` is not inside the "target" folder.
+
+### Other problems
+If you still have some problems, please check [General Troubleshooting](Troubleshooting) page first before you contact raven development teams. 
