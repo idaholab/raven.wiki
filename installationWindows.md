@@ -1029,7 +1029,7 @@ drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 TestHarness
 -rw-r--r-- 1 WANGC Domain Users   91 Jun  1 10:05 testroot
 make: *** [/home/WANGC/projects/raven/raven.mk:12: hit] Error 2
 ```
-Please check above to see how to export `VS90COMNTOOLS` variable.
+The current RAVEN with updated MOOSE does not require CYTHON. When you see this message, you need to check your exported `VS90COMNTOOLS` variable. Please check above to see how to export `VS90COMNTOOLS` variable correctly.
 
 ***
 ### Still didn't find vcvarsall.bat
