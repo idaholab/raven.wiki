@@ -999,9 +999,39 @@ It looks like the execution of <b>VCVARSALL.BAT</b> is not able to set up the en
 
 A possible solutions is to <b>run MSYS2 with administrator rights </b> for the compilation of the framework modules.
 
+***
+### Check `VS90COMNTOOLS` variable
+If `VS90COMNTOOLS` was not exported correctly, you will see the following error message:
+```
+make[1]: Entering directory '/home/WANGC/projects/raven/moose/framework/contrib/hit'
+cython --cplus hit.pyx
+make[1]: cython: Command not found
+make[1]: *** [Makefile:19: hit.cpp] Error 127
+make[1]: Leaving directory '/home/WANGC/projects/raven/moose/framework/contrib/hit'
+cp: cannot stat '../../../moose/framework/contrib/hit/hit.so': No such file or directory
+ls -l ../../../moose/python
+total 6
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 calphad
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 chigger
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 ClusterLauncher
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 contrib
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 FactorySystem
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 GridVTKData
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 jacobiandebug
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 MooseDocs
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 mooseutils
+-rw-r--r-- 1 WANGC Domain Users 1081 Jun  1 10:05 path_tool.py
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 peacock
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 postprocessing
+-rw-r--r-- 1 WANGC Domain Users   20 Jun  1 10:05 run_tests
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 test_files
+drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 TestHarness
+-rw-r--r-- 1 WANGC Domain Users   91 Jun  1 10:05 testroot
+make: *** [/home/WANGC/projects/raven/raven.mk:12: hit] Error 2
+```
+Please check above to see how to export `VS90COMNTOOLS` variable.
 
 ***
-
 ### Still didn't find vcvarsall.bat
 <a name="vcvarsall_wrong_dir"></a>
 After setting the `VS90COMNTOOLS` variable the `vcvasrsall.bat` file still isn't found, check carefully that the following folder structure exists for the VC folder:
