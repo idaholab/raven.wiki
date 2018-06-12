@@ -1,8 +1,10 @@
-# [MAC](installationMAC)
-# [Linux](installationLinux)
-# [Windows](installationWindows)
-# [HPC](installationHPC)
-# [Virtual Machines](virtualMachinesInstallation)
+The streamlined installation process for Microsoft Windows, Apple OSX, and Ubuntu are included and maintained in the RAVEN user manual.  This documentation is intended to mirror the user manual, and offer some additional alternatives and troubleshooting.
+
+## [MAC](installationMAC)
+## [Linux](installationLinux)
+## [Windows](installationWindows)
+## [HPC](installationHPC)
+## [Virtual Machines](virtualMachinesInstallation)
 
 # Note on how to clone RAVEN
 There are 2 ways to clone RAVEN:
