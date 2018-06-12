@@ -1,3 +1,13 @@
+# Conda Unavailable
+We strongly encourage using `conda` to maintain the Python libraries on which RAVEN depends.  Note that conda can be installed locally without administrative privileges on most systems.  However, if `conda` is not available, the necessary libraries and versions can be obtained by the following call:
+```bash
+cd raven
+python scripts/TestHarness/testers/RavenUtils.py --conda-install
+```
+This will print to terminal a command that includes a listing of all the libraries, some with specific tagged versions.  These libraries may be installed through `pip` or other Python or OS package managers, after which RAVEN can be run.
+
+If library versions other than the specific tagged versions are installed, RAVEN will exit when run and complain of improper libraries for the version of RAVEN you are trying to run.
+
 # Missing libraries
 
 If there are missing libraries, (for example if you get errors like ```ImportError: No module named sklearn```) then the [Installing RAVEN Libraries](Installing_RAVEN_Libraries) page should be used to try and fix the problem.
