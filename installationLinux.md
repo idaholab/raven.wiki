@@ -49,7 +49,7 @@ Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c744
 [~/projects/raven]> ./run_tests -j2
 ```
 A large number of tests are run in order to check that the installation step has been successful.
-At the end, a screen output is generated similar to the one below:
+At the end, a screen output is generated similar to the one below, although the number of tests will not be the same:
 ```
 383 passed, 19 skipped, 0 pending, 0 failed
 ```
