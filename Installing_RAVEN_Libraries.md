@@ -1,6 +1,33 @@
 # Installing Libraries Needed to Run RAVEN
 
-RAVEN requires various python libraries to run
+RAVEN requires various python libraries to run.
+
+## Standard Installation
+RAVEN uses `conda` to maintain a contained library environment with all the specific tested python library versions needed to run RAVEN.  The requirements may change from commit to commit, but can be updated via a simple utility.
+
+To install or update Python libraries, navigate to the folder where `raven` is located and do the following:
+```bash
+cd raven
+scripts/establish_conda_env.sh
+```
+This will install the correct set of libraries for your copy of RAVEN.
+
+In the event that there is some problem with the conda environemnt, it may be necessary to refresh it (this might be caused by old libraries linking incorrectly with new ones).  To do this, do the following:
+```bash
+cd raven
+conda deactivate
+conda remove -n raven_libraries --all
+scripts/establish_conda_env.sh
+```
+When prompted if you want to remove all libraries from `raven_libraries`, confirm the action.
+
+## Alternate Installation
+In the event `conda` cannot be used, some suggestions for operating systems are listed below.  To get the full list of libraries RAVEN needs to install, along with their specific versions, run the commands:
+```bash
+cd raven
+python scripts/TestHarness/testers/RavenUtils.py --conda-install
+```
+which will print to terminal the list of libraries that should be installed for RAVEN to run, along with specific tagged versions.  These libraries will need to be installed through a package manager such as `conda` or `pip`, or via the operating system tools listed below.  Note the library lists in the examples below are not exhaustive, but give an example of how the libraries can be installed.
 
 ## OSX 
 
