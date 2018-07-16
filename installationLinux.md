@@ -42,7 +42,7 @@ Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c744
 
 ### Compiling RAVEN
 ```
-[~/projects/raven]> make -j2 
+[~/projects/raven]> ./build_raven 
 ```
 ### Test RAVEN installation
 ```
