@@ -698,7 +698,7 @@ Although only necessary when rebuilding RAVEN, you may wish to add the above com
 ### Starting the Build
 To build RAVEN navigate to the directory where it was downloaded and run 
 ```
-make framework_modules
+./build_raven
 ```
 When it works properly, the output looks like the following. When not, try to find a solution to your problem in the [Troubleshooting](#troubleshooting) section.
 <pre>
