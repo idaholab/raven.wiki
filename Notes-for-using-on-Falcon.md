@@ -1,7 +1,4 @@
-On INL HPC's falcon computer, there is a module that can be used instead of building the raven libs. Use:
-```
-module load pbs raven-devel-gcc
-```
+When running RAVEN on INL HPC's falcon computer, follow the instructions for [HPC installation](https://github.com/idaholab/raven/wiki/installationHPC).
 
 In order to run qsub on falcon, a project needs to be specified with the clusterParameters node in RunInfo.  This can be specified in an external xml in ```~/.raven/default_runinfo.xml``` that is used every time.  Example default_runinfo.xml:
 ```
