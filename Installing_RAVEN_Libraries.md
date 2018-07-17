@@ -3,7 +3,7 @@
 RAVEN requires various python libraries to run.
 
 ## Standard Installation
-RAVEN uses `conda` to maintain a contained library environment with all the specific tested python library versions needed to run RAVEN.  The requirements may change from commit to commit, but can be updated via a simple utility.
+RAVEN uses `conda` to maintain a contained library environment with all the specific tested python library versions needed to run RAVEN.  If conda is not present on a system, it can usually be installed locally with no issue.  The requirements may change from commit to commit, but can be updated via a simple utility.
 
 To install or update Python libraries, navigate to the folder where `raven` is located and do the following:
 ```bash
@@ -12,6 +12,23 @@ scripts/establish_conda_env.sh --install
 ```
 This will install the correct set of libraries for your copy of RAVEN.
 
+## Conda Options
+For facilitating a variety of computing environments, there are additional options for installing the Python libraries.
+
+### Defining location of conda
+RAVEN will assume conda is in the default install location, which is operating system-dependent, unless it is told another directory to use.  If conda is not installed in the default location, the `establish_conda_env.sh` script needs to be told where "conda.sh" is using the argument "--conda-defs":
+```bash
+scripts/establish_conda_env.sh --install --conda-defs ~/myconda/etc/profile.d/conda.sh
+```
+where `myconda` might be replaced with any path to the conda installation location.  This location will be stored to the file `raven/.ravenrc` and referred to whenever RAVEN is run.
+
+### Changing RAVEN libraries name
+By default, RAVEN installs the required Python libraries into a conda environment named "raven_libraries".  In the event another name is desired, a bash global environment variable "RAVEN_LIBS_NAME" can be defined to override this default.  For example, to rename the environment to "myRavenLibs":
+```bash
+export RAVEN_LIBS_NAME=myRavenLibs
+scripts/establish_conda_env.sh
+```
+This name will be stored to the file `raven/.ravenrc` and referred to each time RAVEN runs.
 
 ## Alternate Installation
 In the event `conda` cannot be used, some suggestions for operating systems are listed below.  To get the full list of libraries RAVEN needs to install, along with their specific versions, run the commands:
