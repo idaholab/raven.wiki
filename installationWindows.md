@@ -335,24 +335,80 @@ USER@COMPUTER MSYS ~
 $
 </pre>
 
+<a name="download-and-build-raven"></a>
+# Download and Build RAVEN
+Once the MSYS2 system is installed on your Windows machine, installation is very similar to what is done on other platforms.  RAVEN is publicly available from its repository at [GitHub](https://github.com/idaholab/raven).  Open a terminal window using and cd into the folder where you want to install RAVEN (e.g., projects)
+<pre>
+USER@COMPUTER MINGW64 ~
+$ <b>mkdir projects</b>
+
+USER@COMPUTER MINGW64 ~
+$ <b>cd projects</b>
+
+USER@COMPUTER MINGW64 ~/projects
+$
+</pre>
+<a name="clone-raven"></a>
+### Clone RAVEN
+<pre>
+USER@COMPUTER MINGW64 ~/projects
+$ <b>git clone https://github.com/idaholab/raven.git</b>
+Cloning into 'raven'...
+remote: Counting objects: 76407, done.
+remote: Compressing objects: 100% (10/10), done.
+remote: Total 76407 (delta 0), reused 0 (delta 0), pack-reused 76396
+Receiving objects: 100% (76407/76407), 442.33 MiB | 12.19 MiB/s, done.
+Resolving deltas: 100% (52644/52644), done.
+Checking out files: 100% (6367/6367), done.
+
+USER@COMPUTER MINGW64 ~/projects
+$
+</pre>
+<a name="clone-moose"></a>
+### Clone RAVEN Dependency MOOSE
+RAVEN makes use of Multiphysics Object Oriented Simulation Environment [MOOSE](https://github.com/idaholab/moose), which is implemented as a git submodule.  
+<pre>
+USER@COMPUTER MINGW64 ~/projects
+$ <b>cd raven</b>
+
+USER@COMPUTER MINGW64 ~/projects/raven
+$ <b>git submodule update --init moose</b>
+Submodule 'moose' (https://github.com/idaholab/moose.git) registered for path 'moose'
+Cloning into '/home/USER/projects/test/raven/moose'...
+Submodule path 'moose': checked out '786576deef33a317e654558f39f5f45617c7442b'
+
+USER@COMPUTER MINGW64 ~/projects/raven
+$
+</pre>
+
+<a name="clone-plugins"></a>
+### Clone RAVEN Plugins
+In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
+be functional with RAVEN (as submodule).
+<pre>
+USER@COMPUTER MINGW64 ~/projects
+$ <b>cd raven</b>
+
+USER@COMPUTER MINGW64 ~/projects/raven
+$ <b>git submodule update --init **pluginName**</b>
+Submodule 'moose' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
+Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
+Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
+
+USER@COMPUTER MINGW64 ~/projects/raven
+$
+</pre>
+
 <a name="install-python-packages-needed-for-raven"></a>
 ##### 5. Install Python packages needed for RAVEN
 
 RAVEN requires several Python packages to function properly.  Now the _conda_ command will be used to download and install them in an automated manner.  The following asks _conda_ to obtain the specified versions of the listed packages, as well as all of their dependencies.
-* install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
-    ```
-    conda create --name raven_libraries -y numpy=1.11.0 \
-    h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
-    matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
-    ```
-or
-* install raven libraries ([devel branch](https://github.com/idaholab/raven))
-    ```
-     conda create --name raven_libraries -y h5py=2.6.0 scipy=0.17.1 \
-     scikit-learn=0.18.0 pandas=0.20.3 xarray=0.9.5 netcdf4=1.2.4 \
-     statsmodels=0.8.0 matplotlib=1.5.3 python=2.7 pyside swig pylint \
-     coverage lxml numexpr cython
-    ```
+* install raven libraries 
+```bash
+cd raven/scripts
+./establish_conda_env.sh --install
+```
+If `conda` is not found, see additional information in [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
 
 When this command is run, the output of this command should resemble the following (Since this command will retrieve any needed packages from the internet, any proxy setup as indicated above will also be necessary here):
 
@@ -502,69 +558,6 @@ USER@COMPUTER MSYS ~
 $
 </pre>
 
-<a name="download-and-build-raven"></a>
-# Download and Build RAVEN
-Once the MSYS2 system is installed on your Windows machine, installation is very similar to what is done on other platforms.  RAVEN is publicly available from its repository at [GitHub](https://github.com/idaholab/raven).  Open a terminal window using and cd into the folder where you want to install RAVEN (e.g., projects)
-<pre>
-USER@COMPUTER MINGW64 ~
-$ <b>mkdir projects</b>
-
-USER@COMPUTER MINGW64 ~
-$ <b>cd projects</b>
-
-USER@COMPUTER MINGW64 ~/projects
-$
-</pre>
-<a name="clone-raven"></a>
-### Clone RAVEN
-<pre>
-USER@COMPUTER MINGW64 ~/projects
-$ <b>git clone https://github.com/idaholab/raven.git</b>
-Cloning into 'raven'...
-remote: Counting objects: 76407, done.
-remote: Compressing objects: 100% (10/10), done.
-remote: Total 76407 (delta 0), reused 0 (delta 0), pack-reused 76396
-Receiving objects: 100% (76407/76407), 442.33 MiB | 12.19 MiB/s, done.
-Resolving deltas: 100% (52644/52644), done.
-Checking out files: 100% (6367/6367), done.
-
-USER@COMPUTER MINGW64 ~/projects
-$
-</pre>
-<a name="clone-moose"></a>
-### Clone RAVEN Dependency MOOSE
-RAVEN makes use of Multiphysics Object Oriented Simulation Environment [MOOSE](https://github.com/idaholab/moose), which is implemented as a git submodule.  
-<pre>
-USER@COMPUTER MINGW64 ~/projects
-$ <b>cd raven</b>
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$ <b>git submodule update --init moose</b>
-Submodule 'moose' (https://github.com/idaholab/moose.git) registered for path 'moose'
-Cloning into '/home/USER/projects/test/raven/moose'...
-Submodule path 'moose': checked out '786576deef33a317e654558f39f5f45617c7442b'
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$
-</pre>
-
-<a name="clone-plugins"></a>
-### Clone RAVEN Plugins
-In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
-be functional with RAVEN (as submodule).
-<pre>
-USER@COMPUTER MINGW64 ~/projects
-$ <b>cd raven</b>
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$ <b>git submodule update --init **pluginName**</b>
-Submodule 'moose' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
-Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
-Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$
-</pre>
 
 <a name="compiling-raven"></a>
 ## Compiling RAVEN
