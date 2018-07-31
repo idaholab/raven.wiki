@@ -7,6 +7,7 @@ xcode-select --install
 * install XQuartz 2.7.9 https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.9.dmg
 * install Miniconda (you can install Miniconda from https://conda.io/miniconda.html)
 * install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
+Note that to install libraries, you need to clone the RAVEN repository (see below).
 ```
 cd raven/scripts
 ./establish_conda_env.sh --install
