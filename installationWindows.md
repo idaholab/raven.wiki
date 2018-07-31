@@ -683,7 +683,7 @@ When it works properly, the output looks like the following. When not, try to fi
 USER@COMPUTER MINGW64 ~/projects 
 $ <b>cd raven</b>
 USER@COMPUTER MINGW64 ~/projects/raven
-$ <b>make framework_modules</b>
+$ <b>./build_raven</b>
 /c/Users/user/AppData/Local/Continuum/Miniconda2/Scripts/conda
 running build_ext
 building '_distribution1Dpy2' extension
