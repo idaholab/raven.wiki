@@ -9,7 +9,7 @@ xcode-select --install
 * install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
 ```
 cd raven/scripts
-./establish_conda_env.sh
+./establish_conda_env.sh --install
 ```
 The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
 
