@@ -22,6 +22,9 @@ SSH key has been created, to clone RAVEN the following command should be execute
  git clone git@github.com:idaholab/raven.git
 ```
 
+# Problems?
+Try common solutions to problems found on our [Troubleshooting](https://github.com/idaholab/raven/wiki/Troubleshooting) page.
+
 # Compile docs
 In order to compile the RAVEN docs perform the following:
 ```
