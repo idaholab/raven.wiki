@@ -127,6 +127,9 @@ The matplotlib defaults file for the `raven_libraries` conda environment is usua
 >>> matplotlib.matplotlib_fname()
 '/home/foo/.config/matplotlib/matplotlibrc'
 ```
+Other common paths include `~/miniconda2/envs/raven_libraries/libs/python2.7/site-packages/matplotlib/mpl-data/matplotlibrc`.
 The keyword to change is "backend".
 
 The problems using `QT5Agg` seem not to be present if `matplotlib` is updated to version 2.1.1 or later.  RAVEN will likely move to this library version in a future update.
+
+If RAVEN runs in general are failing with errors regarding `Qt` and `Matplotlib`, this change often resolves the problem.
