@@ -104,7 +104,8 @@ and the modified `old.xml` should appear in the same location as the old one.
  - Before overwriting a file, the script must create a backup of that file by appending a `.bak` extension (for example, `old.xml.bak`).  If that backup already exists, the script should exit without writing, and throw a warning to the user explaining that if they're sure they want to run the script, please remove the `.bak` file (by name). 
 
 ## Python Code Standard
-The Python Coding Standard can be found at [RAVEN Software Coding Standards](https://github.com/idaholab/raven/wiki/RAVEN-Software-Coding-Standard)
+* The Python Coding Standard can be found at [RAVEN Software Coding Standards](https://github.com/idaholab/raven/wiki/RAVEN-Software-Coding-Standard)
+* The Python Commentary Standard can be found at [RAVEN Software Commentary Standards](https://github.com/idaholab/raven/wiki/RAVEN-Commentary-Standard)
 
 ## Internal Parallelization for Internal Object
 Currently, RAVEN supports two distinct methods to perform internal objects/actions (ROMs, External Model, etc.) parallel execution:
