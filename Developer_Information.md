@@ -105,7 +105,7 @@ and the modified `old.xml` should appear in the same location as the old one.
 
 ## Python Code Standard
 * The Python Coding Standard can be found at [RAVEN Software Coding Standards](https://github.com/idaholab/raven/wiki/RAVEN-Software-Coding-Standard)
-* The Python Commentary Standard can be found at [RAVEN Software Commentary Standards](https://github.com/idaholab/raven/wiki/RAVEN-Commentary-Standard)
+* The Python Commentary Standard can be found at [RAVEN Software Commentary Standards](https://github.com/idaholab/raven/wiki/RAVEN-Software-Commentary-Standard)
 
 ## Internal Parallelization for Internal Object
 Currently, RAVEN supports two distinct methods to perform internal objects/actions (ROMs, External Model, etc.) parallel execution:
