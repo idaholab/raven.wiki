@@ -9,7 +9,7 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 
 # People
 
-* Cristian Rabiti (Manager)
+* Cristian Rabiti (Project Manager)
 * [Andrea Alfonsi](http://www.andreaalfonsi.net) (Technical Lead)
 * Joshua Cogliati
 * [Diego Mandelli](http://www.diegomandelli.com)
@@ -23,8 +23,6 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * Alessandro Bandini
 * Ivan Rinaldi
 * Claudia Picoco
-
-![raven team photo](images/ravenTeamPhoto.JPG)
 
 
 # Citing RAVEN
