@@ -8,10 +8,15 @@ Regardless of which update path you choose, the following procedure should be fo
 # Updating RAVEN
 
 To update RAVEN, follow these steps, shown from within the root `raven/` directory, replacing "devel" with the desired RAVEN branch (a tagged version, or "devel", shown using "devel" as an example):
+
+### Download latest changes
 ```bash
 git checkout devel
 git pull
 git submodule update
+```
+### Install latest changes
+```bash
 scripts/establish_conda_env.sh --install
 ./build_raven
 ```
