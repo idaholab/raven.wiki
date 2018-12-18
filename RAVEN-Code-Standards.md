@@ -65,7 +65,7 @@ before any code to simplify porting to python 3.  (Importing unicode_literals ca
 - Functions should have a ​docstring, which is right after the line defining the function and are between triple quotes """.   
 - The triple quotes should be on their own line, and an additional level of indentation should be provided for the documentation comments.  
 - Each input should be listed in the fashion below, starting with `@ In`, then the name of the input, the type of the input, (optional) and a brief description.  
-- For output variables, the line starts with `@ Out`, the name of the output variable, followed by the type of the output, and a brief description of it. 
+- Each output should be listed similarly to the inputs, the line starting with `@ Out`, the name of the output variable, followed by the type of the output, and a brief description of it. The outputs must be listed in the order returned, and can be listed as a single returned tuple or on multiple lines if it can improve clarity. See examples below. 
 In the event the return object is not a named variable [and it is not possible to do so (e.g. the method is very short and an addition of a named variable does not represent an added value for the readability of the code)], the name of the method should be listed instead. 
 - Other comments not at the start of a function, method or class should use the # character to start them.  Lines beginning with a `#` should be indented to match the line(s) of code they refer to.
 
@@ -84,10 +84,20 @@ def sqrWithOptionalArg(x=2.0):
   """
     Returns the square of the argument.
     @ In, x, float, optional, number to be squared
+    @ Out, (x,result), tuple(float,float), original value and square of x
+  """
+  result = x*x #square by multiplying
+  return x,result
+
+def sqrWithMultOut(x=2.0):
+  """
+    Returns the square of the argument.
+    @ In, x, float, optional, number to be squared
+    @ Out, x, float, original value of x
     @ Out, result, float, square of x
   """
   result = x*x #square by multiplying
-  return result
+  return x,result
 
 def printWolf():
   """
