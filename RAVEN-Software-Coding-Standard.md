@@ -2,7 +2,7 @@ RAVEN follows the Chromium coding standard for Python code (see https://www.chro
 ## General coding standards
 * Use 2 spaces for each indent level. 
 * Class names should start with a Capital letter. 
-* Other variables should be camelBack case. 
+* Other variables should be camelBack case. (The test system uses PEP 8 for variable naming.)
 * Private variables start with two underscores: __ 
 * Protected variables should start with one underscore: _ 
 * Function definitions should have at least one line of white-space afterwards. 
