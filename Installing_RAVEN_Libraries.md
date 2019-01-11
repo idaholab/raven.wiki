@@ -52,15 +52,6 @@ sudo bash
 conda install -y numpy hdf5 h5py scipy scikit-learn matplotlib swig
 ```
 
-### OSX Mavericks 10.9
-
-The MOOSE redistributable package (From http://mooseframework.org/getting-started/osx/ ) contains everything needed to run RAVEN.  Alternatively install the raven libraries package [raven_miniconda.dmg](binary/raven_miniconda.dmg)
-
-
-### OSX Yosemite 10.10
-
-Either install the moose package (From http://mooseframework.org/getting-started/osx/ ) , or install the raven libraries package [raven_miniconda.dmg](binary/raven_miniconda.dmg), or use the raven_libs_script.sh
-
 ### Linux
 
 Either use apt-get or yum to install libraries, or use raven_libs_script.sh
