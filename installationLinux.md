@@ -47,7 +47,7 @@ Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c744
 In case the RAVEN libraries have been installed without the ```conda``` installation package, 
 In the event libraries have not been installed through conda (see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries) ), RAVEN needs to be built with the following option:
 ```
-[~/projects/raven]> ./build_raven --no-conda
+[~/projects/raven]> ./build_raven --skip-conda
 ```
 ### Test RAVEN installation
 ```
