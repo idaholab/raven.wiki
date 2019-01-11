@@ -676,7 +676,12 @@ Although only necessary when rebuilding RAVEN, you may wish to add the above com
 ### Starting the Build
 To build RAVEN navigate to the directory where it was downloaded and run 
 ```
-./build_raven
+[~/projects/raven]> ./build_raven 
+```
+In case the RAVEN libraries have been installed without the ```conda``` installation package, 
+In the event libraries have not been installed through conda (see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries) ), RAVEN needs to be built with the following option:
+```
+[~/projects/raven]> ./build_raven --no-conda
 ```
 When it works properly, the output looks like the following. When not, try to find a solution to your problem in the [Troubleshooting](#troubleshooting) section.
 <pre>
