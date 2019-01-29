@@ -7,23 +7,25 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * [RISMC](http://www.energy.gov/ne/downloads/risk-informed-safety-margin-characterization-rismc-advanced-test): Risk Informed Safety Margin Characterization (as part of the Light Water Reactor Sustainability, [LWRS](https://lwrs.inl.gov/SitePages/Home.aspx), program)
 * [NRHES](https://art.inl.gov/hybridenergy/SitePages/Home.aspx): Nuclear-Renewable Hybrid Energy Systems
 
-# People
+# RAVEN core team
 
 * Cristian Rabiti (Project Manager)
 * [Andrea Alfonsi](http://www.andreaalfonsi.net) (Technical Lead)
+* Paul Talbot 
 * Joshua Cogliati
 * [Diego Mandelli](http://www.diegomandelli.com)
 * Congjian Wang 
+
+# Assessors
+* Aaron S. Epiney
+* Carlo Parisi
+
+# Former developers
+
 * Daniel Maljovec 
-* Paul Talbot 
 * Robert Kinoshita 
 * Sonat Sen
-* Jong Suk Kim
 * Jun Chen
-* Alessandro Bandini
-* Ivan Rinaldi
-* Claudia Picoco
-
 
 # Citing RAVEN
 
