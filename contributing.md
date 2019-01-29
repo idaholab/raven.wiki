@@ -34,7 +34,7 @@ It is important to notice that an external development will be accepted if:
 Once the development of a new Code interface is finalized, two requirements need to be satisfied before the contribution can be pushed to RAVEN main repository:
 * User Manual Update
 * Addition of test cases
-* Read, Sign and Return (to [A. Alfonsi](andrea.alfonsi@inl.gov), [C.Rabiti](cristian.rabiti@inl.gov) and [Arthur Baker](arthur.baker2@inl.gov)) the INL Open Source Contributor License Agreement (downloadable here)
+* Read, Sign and Return (to [A. Alfonsi](andrea.alfonsi@inl.gov), [C.Rabiti](cristian.rabiti@inl.gov) and [A. Baker](arthur.baker2@inl.gov)) the INL Open Source Contributor License Agreement (downloadable [here](docs/INL_OCLA_RAVEN.docx))
 
 In the following subsections, these two requirements are further discussed.
 ### User Manual Update
