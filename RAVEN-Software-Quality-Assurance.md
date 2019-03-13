@@ -1,7 +1,7 @@
 # Software Quality Assurance Documents
 
 The SQA documents are maintained both in the RAVEN GITHUB repository (_**doc/sqa**_) and INL EDMS system. 
-RAVEN is currently classified ad NQ1 Level 3 (research tool) software, but soon will be moved and 
+RAVEN is currently classified as NQ1 Level 3 (research tool) software, but soon will be moved and 
 maintained with Level 2 (commercial grade - no safety) standard.
 
 * [RAVEN and RAVEN Plug-ins Software Quality Assurance and Maintenance and Operations Plan PLN-5552](http://inl-edms/pls/inl_docs/doc_3?f_doc=PLN-5552)
