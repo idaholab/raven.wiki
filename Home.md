@@ -18,6 +18,9 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
 ## For developers  
  * [Development guide](Developer_Information)
  * [Advanced installation methods](installationAdvanced)
+
+## SQA
+ * [Software Quality Assurance Page](RAVEN-Software-Quality-Assurance)
   
 ## Documents 
  * [Raven flyer](docs/Pop-up-Backdrop-RiskAnalysisVirtualENviroment-flyer.pdf)
