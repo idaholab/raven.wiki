@@ -20,6 +20,6 @@ maintained with Level 2 (commercial grade - no safety) standard.
 *  [RAVEN Software Requirements Specification and Traceability Matrix SPC-2366](https://inl-edms.inl.gov/pls/inl_docs/doc_3?f_doc=SPC-2366)
    * Contains the RAVEN software requirements and the traceability matrix
 * [RAVEN Enterprise Architect entry](https://itarchitecture.inl.gov/ords/earch1/appreport.init_hist_report?app_id=331229&prevNext=EQ)
-* [RAVEN EA Configuration Items](https://itarchitecture:1081/pls/earch1/sftwr_products.config_item_list?app_id=331229)
+* [RAVEN EA Configuration Items](https://inl-edms.inl.gov/pls/inl_docs/doc_3?f_doc=LST-1136)
 * [Training page (RAVEN Lead)](http://train1.inel.gov/nsandtnew/eqwl/index.cfm?FuseAction=BasicQWL2&Which=21101&App=qwl) 
 * [Training page (RAVEN Core Team)](http://train1.inel.gov/nsandtnew/eqwl/index.cfm?FuseAction=BasicQWL2&Which=5069&App=qwl) 
