@@ -23,8 +23,6 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~]> cd projects
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
-[~/projects/raven]> git submodule init moose
-[~/projects/raven]> git submodule update moose
 ```
 ### Clone RAVEN Plugins
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
