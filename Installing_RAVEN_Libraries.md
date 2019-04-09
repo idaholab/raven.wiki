@@ -38,6 +38,14 @@ python scripts/TestHarness/testers/RavenUtils.py --conda-install --linux
 ```
 replacing "--linux" with "windows" or "macosx" depending on your operating system, which will print to terminal the list of libraries that should be installed for RAVEN to run, along with specific tagged versions.  These libraries will need to be installed through a package manager such as `conda` or `pip`, or via the operating system tools listed below.  Note the library lists in the examples below are not exhaustive, but give an example of how the libraries can be installed.
 
+In order for RAVEN to not use conda, the argument ```--skip-conda``` needs to be passed to the various raven commands including:
+```
+./build_raven --skip-conda
+./run_tests --skip-conda
+../../raven_framework --skip-conda test_output.xml
+```
+
+
 ## OSX 
 
 As described in http://mooseframework.org/getting-started/osx/  First install XQuartz and XCode command line tools.
