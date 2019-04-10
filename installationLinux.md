@@ -4,10 +4,10 @@ The process for installing RAVEN Python libraries is detailed at [Install RAVEN 
 In addition, RAVEN requires `git` and `g++`:
 * apt-get (Ubuntu) or dnf (Fedora)
 ```
-sudo apt-get install libtool git python-dev swig g++
+sudo apt-get install libtool git python3-dev swig g++
 ```
 ```
-dnf install swig libtool gcc-c++ redhat-rpm-config python-devel
+dnf install swig libtool gcc-c++ redhat-rpm-config python3-devel
 ```
 
 Optionally, if you want to be able to edit and rebuild the manual, you can install TEX Live and its related packages:
@@ -61,7 +61,7 @@ At the end, a screen output is generated similar to the one below, although the 
 [~/projects]> cd raven
 [~/projects/raven]> git pull
 [~/projects/raven]> scripts/establish_conda_env.sh
-[~/projects/raven]> make -j2
+[~/projects/raven]> ./build_raven
 [~/projects/raven]> ./run_tests -j2
 ```
 
