@@ -1,13 +1,9 @@
-Python 3 installation is the same as Python 2, except that when installing conda ```--py3``` is used.
+Python 3 installation is the default.  When installing conda ```--py3``` is can be used, but is not needed.
 
 ```
 scripts/establish_conda_env.sh --install --py3
 ```
 
-In order to switch to Python 3 the following environment variables need to be defined:
-```
-export CHECK_PYTHON3=1
-export CROW_USE_PYTHON3=TRUE
-```
+If not using `establish_conda_env.sh` the environmental variable `PYTHON_COMMAND` can be used to specify which python command is used.
 
-After that run_tests and raven_framework should use python3 instead of python2.
+After using `--install` run_tests and raven_framework should use python3 instead of python2.
