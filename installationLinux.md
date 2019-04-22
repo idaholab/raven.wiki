@@ -1,5 +1,7 @@
 ### Installation of RAVEN libraries
-The process for installing RAVEN Python libraries is detailed at [Install RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).  This works on any system that can build `conda`; more details on alternatives are also found there.
+The process for installing RAVEN Python libraries is detailed at the link below.  This works on any system that can build `conda`; more details on alternatives are also found there.
+
+[Install RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries)
 
 ### Installation of other RAVEN dependencies
 In addition, RAVEN requires `git` and `g++`:
