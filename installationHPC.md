@@ -1,13 +1,39 @@
-# For FALCON (INL) users
+# INL HPC Systems
+The High Performance Computing (HPC) machines at INL have similar RAVEN install procedures, outlined below. Note that __AFTER__ loading modules, RAVEN libraries must be installed as per a normal Linux installation (link below).
 
-The two modules need to be loaded:
+The process for any INL HPC system is as follows:
+ - Load modules
+ - Install libraries, giving the location of conda.
+
+Note that a local `conda` installation may be substituted for the module-level one.
+
+## LEMHI
+Lemhi does not yet have a `raven-devel` module, so the following should be loaded:
 ```
-[~]> module load pbs raven-devel MVAPICH2/2.0.1-GCC-4.9.2
+[~]> module load pbs python MVAPICH2
 ```
-Then a regular installation can be done as per [Linux installation instructions](https://github.com/idaholab/raven/wiki/installationLinux).  Note that when installing the Python libraries, the location of `conda.sh` on Falcon is `/apps/local/miniconda2/4.5.4/etc/profile.d/conda.sh`.  Either this can be provided to the `establish_conda_env.sh --install --conda-defs` call, or a local copy of conda can be installed.
+The module `conda` location (as an argument when installing RAVEN libraries)
+```
+--conda-defs /apps/local/anaconda/anaconda3.7/etc/profile.d/conda.sh
+```
+
+## FALCON
+The following module needs to be loaded:
+```
+[~]> module load raven-devel
+```
+The module `conda` location (as an argument when installing RAVEN libraries)
+```
+--conda-defs /apps/local/miniconda2/4.5.4/etc/profile.d/conda.sh
+```
+
+## Continuing Installation
+After the appropriate modules are loaded, continue with normal Linux installation instructions:
+
+[Linux installation instructions](https://github.com/idaholab/raven/wiki/installationLinux).  
 
 
-
+----------
 # General HPC
 
 In general RAVEN needs:
