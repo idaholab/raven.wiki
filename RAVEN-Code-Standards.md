@@ -124,12 +124,14 @@ from aModule import *
 ```
 
 - Rather than editing the system python path to load modules, a hierarchal structure should be used.  For example, instead of
-```
+```python
+  # not like this!
   sys.path.append('/path/to/moduleGroup')
   import myModule
 ```
 an effort should be made to make `moduleGroup` a true module by including a `__init__.py` file, then import by
-```
+```python
+  # this way!
   import moduleGroup.myModule
 ```
 
