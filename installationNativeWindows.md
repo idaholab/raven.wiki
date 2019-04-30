@@ -24,16 +24,16 @@ The `establish_conda_env.sh` process is maintained to provide the best libraries
 ### Clone RAVEN
 Open the Windows Command Line (cmd.exe) and cd into the folder where you want to install RAVEN (e.g., projects)
 ```
-[~]> cd projects
-[~/projects]> git clone https://github.com/idaholab/raven.git
-[~/projects]> cd raven
+C:\projects> cd projects
+C:\projects]> git clone https://github.com/idaholab/raven.git
+C:\projects]> cd raven
 ```
 ### Clone RAVEN Plugins
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
 be functional with RAVEN (as submodule).
 ```
-[~]> cd projects/raven
-[~/projects/raven]> git submodule update --init **pluginName**
+C:\> cd projects\raven
+C:\projects\raven> git submodule update --init **pluginName**
 ```
 The result of the command is as follows:
 ```
@@ -43,16 +43,16 @@ Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c744
 ```
 ### Compiling RAVEN
 ```
-[~\projects\raven]> bash.exe build_raven 
+C:\projects\raven> bash.exe build_raven 
 ```
 In case the RAVEN libraries have been installed without the ```conda``` installation package, 
 In the event libraries have not been installed through conda (see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries) ), RAVEN needs to be built with the following option:
 ```
-[~\projects\raven]> bash.exe build_raven --skip-conda
+C:\projects\raven> bash.exe build_raven --skip-conda
 ```
 ### Test RAVEN installation
 ```
-[~\projects\raven]> bash.exe run_tests -j2
+C:\projects\raven> bash.exe run_tests -j2
 ```
 A large number of tests are run in order to check that the installation step has been successful.
 At the end, a screen output is generated similar to the one below (though the number of tests will not be the same):
@@ -61,10 +61,10 @@ At the end, a screen output is generated similar to the one below (though the nu
 ```
 ### Update RAVEN 
 ```
-[~\projects]> cd raven
-[~\projects\raven]> git pull
-[~\projects\raven]> bash.exe scripts\establish_conda_env.sh
-[~\projects\raven]> bash.exe build_raven
-[~\projects\raven]> bash.exe run_tests -j2
+C:\projects> cd raven
+C:\projects\raven> git pull
+C:\projects\raven> bash.exe scripts\establish_conda_env.sh
+C:\projects\raven> bash.exe build_raven
+C:\projects\raven> bash.exe run_tests -j2
 ```
 
