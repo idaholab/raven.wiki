@@ -12,6 +12,12 @@ scripts/establish_conda_env.sh --install
 ```
 This will install the correct set of libraries for your copy of RAVEN.
 
+Note that if you want to use Python 2 (which is supported until the end of 2019), use:
+```bash
+cd raven
+scripts/establish_conda_env.sh --install --py2
+```
+
 ## Conda Options
 For facilitating a variety of computing environments, there are additional options for installing the Python libraries.
 
@@ -38,13 +44,27 @@ python scripts/TestHarness/testers/RavenUtils.py --conda-install --linux
 ```
 replacing "--linux" with "windows" or "macosx" depending on your operating system, which will print to terminal the list of libraries that should be installed for RAVEN to run, along with specific tagged versions.  These libraries will need to be installed through a package manager such as `conda` or `pip`, or via the operating system tools listed below.  Note the library lists in the examples below are not exhaustive, but give an example of how the libraries can be installed.
 
+Note that a pip install command can be generated with:
+```bash
+cd raven
+python scripts/TestHarness/testers/RavenUtils.py --pip-install --linux
+```
+
+In order for RAVEN to not use conda, the argument ```--skip-conda``` needs to be passed to the various raven commands including:
+```
+./build_raven --skip-conda
+./run_tests --skip-conda
+../../raven_framework --skip-conda test_output.xml
+```
+
+
 ## OSX 
 
-As described in http://mooseframework.org/getting-started/osx/  First install XQuartz and XCode command line tools.
+As described in [MAC installation](installationMAC), first install XQuartz, XCode and the conda command line tools.
 
 ### OSX conda 
 
-The MOOSE redistributable package installs conda, and conda can be used to install the libraries:
+conda can be used to install the libraries:
 
 ```
 sudo bash
@@ -54,14 +74,14 @@ conda install -y numpy hdf5 h5py scipy scikit-learn matplotlib swig
 
 ### Linux
 
-Either use apt-get or yum to install libraries, or use raven_libs_script.sh
+Using conda and the establish_conda_env.sh script is recommend.  pip or apt-get or dnf can be used, but if they get different versions of the raven dependencies than the supported versions, there may be some differences in the results during testing.
 
 #### Fedora (22 or newer):
 
 Library install:
 
 ```
-dnf install swig libtool gcc-c++ python-devel python3-devel \
+dnf install swig libtool gcc-c++ python3-devel \
  numpy h5py scipy python-scikit-learn python-matplotlib-qt4
 ```
 
@@ -77,8 +97,8 @@ dnf install texlive texlive-subfigure texlive-stmaryrd \
 Library install:
 
 ```
-sudo apt-get install libtool python-dev swig g++ python3-dev \
- python-numpy python-sklearn python-h5py
+sudo apt-get install libtool swig g++ python3-dev \
+ python3-numpy python3-sklearn python3-h5py
 ```
 
 Tex install (to rebuild manual):
@@ -90,4 +110,4 @@ sudo apt-get install texlive-latex-base texlive-extra-utils \
 
 #### Installing without root privilages
 
-For this, the raven_libs_script.sh should be used.
+For this, pip with --user or the establish_conda_env.sh script can be used.

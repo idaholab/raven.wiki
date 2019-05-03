@@ -43,7 +43,6 @@ then, get Miniconda, and install the rest of the dependencies from Miniconda.
 git clone https://github.com/idaholab/raven.git
 cd raven
 git checkout devel
-git submodule update --init moose
 ```
 **Note:** _Be sure to have an SSHKey registered in your GITHUB profile (profile/settings/SSH and GPC keys)_
 

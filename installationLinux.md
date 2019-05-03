@@ -1,13 +1,16 @@
 ### Installation of RAVEN libraries
-The process for installing RAVEN Python libraries is detailed at [Install RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).  This works on any system that can build `conda`; more details on alternatives are also found there.
+The process for installing RAVEN Python libraries is detailed at the link below.  This works on any system that can build `conda`; more details on alternatives are also found there.
 
+[Install RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries)
+
+### Installation of other RAVEN dependencies
 In addition, RAVEN requires `git` and `g++`:
 * apt-get (Ubuntu) or dnf (Fedora)
 ```
-sudo apt-get install libtool git python-dev swig g++
+sudo apt-get install libtool git python3-dev swig g++
 ```
 ```
-dnf install swig libtool gcc-c++ redhat-rpm-config python-devel
+dnf install swig libtool gcc-c++ redhat-rpm-config python3-devel
 ```
 
 Optionally, if you want to be able to edit and rebuild the manual, you can install TEX Live and its related packages:
@@ -23,8 +26,6 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~]> cd projects
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
-[~/projects/raven]> git submodule init moose
-[~/projects/raven]> git submodule update moose
 ```
 ### Clone RAVEN Plugins
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
@@ -63,7 +64,7 @@ At the end, a screen output is generated similar to the one below, although the 
 [~/projects]> cd raven
 [~/projects/raven]> git pull
 [~/projects/raven]> scripts/establish_conda_env.sh
-[~/projects/raven]> make -j2
+[~/projects/raven]> ./build_raven
 [~/projects/raven]> ./run_tests -j2
 ```
 

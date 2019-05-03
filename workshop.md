@@ -1,15 +1,16 @@
 # Slide sets
 * [Introduction and overview](https://github.com/idaholab/raven/raw/devel/doc/workshop/ravenIntro/IntroCR.pdf)
-* [Raven framework](https://github.com/idaholab/raven/raw/devel/doc/workshop/inputStructure/RAVEN_framework_intro_entities_and_input_ver2.pdf)
-* [Sampling methods](https://github.com/idaholab/raven/raw/devel/doc/workshop/forwardSampling/ForwSamplCR.pdf)
-* [Reduced order modeling](https://github.com/idaholab/raven/raw/devel/doc/workshop/reducedOrderModeling/ROM.pdf)
-* [Advanced reliability analysis](https://github.com/idaholab/raven/raw/devel/doc/workshop/advancedReliability/reliability_analysis.pdf)
-* [Code coupling](https://github.com/idaholab/raven/raw/devel/doc/workshop/codeCoupling/code_coupling.pdf)
-* [Ensemble models](https://github.com/idaholab/raven/raw/devel/doc/workshop/ensembleModels/ensemble_models.pdf)
-* [Static data analysis](https://github.com/idaholab/raven/raw/devel/doc/workshop/staticDataAnalysis/static_data_analysis.pdf)
-* [Stochastic collocation](https://github.com/idaholab/raven/raw/devel/doc/workshop/stochasticCollocation/StocColl.pdf)
-* [Time dependent data analysis](https://github.com/idaholab/raven/raw/devel/doc/workshop/timeDepDataAnalysis/time_dep_relational_analysis.pdf)
-* [Time dependent data mining](https://github.com/idaholab/raven/raw/devel/doc/workshop/timeDepDataMining/data_analysis.pdf)
+* [Raven framework](https://github.com/idaholab/raven/raw/devel/doc/workshop/inputStructure/RAVEN_framework_intro_entities_and_input_ver3.pptx)
+* [Sampling methods](https://github.com/idaholab/raven/raw/devel/doc/workshop/forwardSampling/ForwardSampling.pptx)
+* [Reduced order modeling](https://github.com/idaholab/raven/raw/devel/doc/workshop/reducedOrderModeling/ROM.pptx)
+* [Advanced reliability analysis](https://github.com/idaholab/raven/raw/devel/doc/workshop/advancedReliability/reliability_analysis.pptx)
+* [Optimization](https://github.com/idaholab/raven/raw/devel/doc/workshop/optimizer/Optimizers.pptx)
+* [Code coupling](https://github.com/idaholab/raven/raw/devel/doc/workshop/codeCoupling/code_coupling.pptx)
+* [Ensemble models](https://github.com/idaholab/raven/raw/devel/doc/workshop/ensembleModels/ensemble_models.pptx)
+* [Static data analysis](https://github.com/idaholab/raven/raw/devel/doc/workshop/staticDataAnalysis/static_data_analysis.pptx)
+* [Stochastic collocation](https://github.com/idaholab/raven/raw/devel/doc/workshop/stochasticCollocation/StocColl.pptx)
+* [Time dependent data analysis](https://github.com/idaholab/raven/raw/devel/doc/workshop/forwardSampling/TimeDepSampling.pptx)
+* [Time dependent data mining](https://github.com/idaholab/raven/raw/devel/doc/workshop/timeDepDataMining/data_analysis.pptx)
 
 # Input files
 

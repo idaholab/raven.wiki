@@ -111,7 +111,14 @@ sh-3.2#
 
 # Missing crow libaries
 
-If there are problems with distribution1D or interpolationND these are problems with the crow libraries.  These can be built with ```make framework_modules``` in the raven directory.
+If there are problems with distribution1D or interpolationND these are problems with the crow libraries.  These can be built with ```./build_raven``` in the raven directory.
+
+Also, sometimes if the build version of python is different from the run version, the libraries cannot be found.  This can generally be fixed by:
+```
+./clean_raven
+./build_raven
+```
+to rebuild the libraries.
 
 # Cannot connect to internet
 

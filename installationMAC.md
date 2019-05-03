@@ -21,8 +21,6 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~]> cd projects
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
-[~/projects/raven]> git submodule init moose
-[~/projects/raven]> git submodule update moose
 ```
 ### Clone RAVEN Plugins
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
@@ -60,7 +58,7 @@ At the end, a screen output is generated similar to the one below (though the nu
 [~/projects]> cd raven
 [~/projects/raven]> git pull
 [~/projects/raven]> scripts/establish_conda_env.sh
-[~/projects/raven]> make -j2
+[~/projects/raven]> ./build_raven
 [~/projects/raven]> ./run_tests -j2
 ```
 

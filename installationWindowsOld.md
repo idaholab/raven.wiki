@@ -14,15 +14,13 @@
     * [Install Python packages needed for RAVEN](#install-python-packages-needed-for-raven)
   * [Download and Build RAVEN](#download-and-build-raven)
     * [Clone RAVEN](#clone-raven)
-    * [Clone RAVEN Dependency MOOSE](#clone-moose)
     * [Clone RAVEN plugins](#clone-plugins)
     * [Compiling RAVEN](#compiling-raven)
       * [Compiler Installation and Configuration](#compiler-installation)
       * [Starting the Build](#starting-the-build)
     * [Test RAVEN Dependencies](#test-raven-dependencies)
     * [Test RAVEN Installation](#test-raven-installation)
-    * [Keeping RAVEN, Crow, and MOOSE Up to Date](#keeping-raven-crow-and-moose-up-to-date)
-* [Limitations](#limitations)
+    * [Keeping RAVEN and Crow Up to Date](#keeping-raven-crow-up-to-date)
 * [Accessing RAVEN Documentation](#accessing-raven-documentation)
   * [Checking to See if Needed LaTeX Commands are in Your PATH](#checking-to-see-if-needed-latex-commands-are-in-your-path)
   * [Adding a New Directory to Your PATH](#adding-a-new-directory-to-your-path) 
@@ -44,7 +42,7 @@ Note: This installation method has been revised since RAVEN became an open sourc
 * At least 9 Gigabytes of available disk space:
   * 0.5 GB for MSYS2, including supporting tools and git source code control
   * 1.5 GB for Python and supporting packages
-  * 1.5 GB for RAVEN and the MOOSE framework
+  * 1.5 GB for RAVEN
   * 5.0 GB for the Visual Studio compiler needed to build RAVEN
   * Also reserve some space for whatever external code(s) RAVEN will be used with and room for files generated during RAVEN runs
 
@@ -364,23 +362,6 @@ Checking out files: 100% (6367/6367), done.
 USER@COMPUTER MINGW64 ~/projects
 $
 </pre>
-<a name="clone-moose"></a>
-### Clone RAVEN Dependency MOOSE
-RAVEN makes use of Multiphysics Object Oriented Simulation Environment [MOOSE](https://github.com/idaholab/moose), which is implemented as a git submodule.  
-<pre>
-USER@COMPUTER MINGW64 ~/projects
-$ <b>cd raven</b>
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$ <b>git submodule update --init moose</b>
-Submodule 'moose' (https://github.com/idaholab/moose.git) registered for path 'moose'
-Cloning into '/home/USER/projects/test/raven/moose'...
-Submodule path 'moose': checked out '786576deef33a317e654558f39f5f45617c7442b'
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$
-</pre>
-
 <a name="clone-plugins"></a>
 ### Clone RAVEN Plugins
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
@@ -391,7 +372,7 @@ $ <b>cd raven</b>
 
 USER@COMPUTER MINGW64 ~/projects/raven
 $ <b>git submodule update --init **pluginName**</b>
-Submodule 'moose' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
+Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
 Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
 Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
 
@@ -735,14 +716,13 @@ $
 
 <a name="test-raven-dependencies"></a>
 ### Test RAVEN Dependencies
-The test script can be used to verify that all necessary Python libraries are present and are of sufficient version for proper operation of RAVEN.  It also reports the current versions of Python, the operating system, the compiler, and the MOOSE, and RAVEN modules.  When reporting problems with RAVEN, the output of _./run_tests --library-report_ will often be useful:
+The test script can be used to verify that all necessary Python libraries are present and are of sufficient version for proper operation of RAVEN.  It also reports the current versions of Python, the operating system, the compiler, and RAVEN modules.  When reporting problems with RAVEN, the output of _./run_tests --library-report_ will often be useful:
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
 $ <b>./run_tests --library-report</b>
 /c/Users/user/AppData/Local/Continuum/Miniconda2/Scripts/conda
 da33097bca6990657c787b32711f5cc9e3c49f9e Tue, 9 May 2017 16:42:29 -0600
 tag_number_22-59-gda33097bc
- 786576deef33a317e654558f39f5f45617c7442b moose (C++03_final-3671-g786576dee)
 PYTHONPATH=C:\msys64\home\USER\projects\raven\framework\contrib;
 PATH=C:\Users\user\AppData\Local\Continuum\Miniconda2\Library\bin;C:\Users\user\AppData\Local\Continuum\Miniconda2\Library\bin;C:\Users\user\AppData\Local\Continuum\Miniconda2\Scripts;C:\Users\user\AppData\Local\Continuum\Miniconda2;C:\msys64\usr\local\bin;C:\msys64\usr\bin;C:\msys64\usr\bin;C:\msys64\opt\bin;C:\Windows\System32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\msys64\usr\bin\site_perl;C:\msys64\usr\bin\vendor_perl;C:\msys64\usr\bin\core_perl
 Python Executable:  C:\Users\user\AppData\Local\Continuum\Miniconda2\python.exe
@@ -834,8 +814,8 @@ $
 
 Please note that this output may not exactly match your result due to tests being changed over time.  However, there should be no failures if things are functioning properly.
 
-<a name="keeping-raven-crow-and-moose-up-to-date"></a>
-### Keeping RAVEN and MOOSE Up to Date
+<a name="keeping-raven-crow-up-to-date"></a>
+### Keeping RAVEN Up to Date
 <pre>
 USER@COMPUTER MINGW64 ~/projects/raven
 $ <b>git pull</b>
@@ -853,10 +833,6 @@ USER@COMPUTER MINGW64 ~/projects/raven
 $ 
 </pre>
 Any time Crow and/or RAVEN is updated from the repository, it should be rebuilt and its tests re-run.
-
-# Limitations
-* Even though RAVEN is based on the [Multiphysic Object Oriented Simulation Environment (MOOSE)](http://mooseframework.org), sampling of other MOOSE-based applications is not available on Windows.  This is because building the MOOSE framework (and it underlying library libmesh) is not supported on the MSYS2 environment.  For such applications using Linux or Mac environments is fully supported.
- 
 
 # Accessing RAVEN Documentation
 The RAVEN distribution includes several documents including user and theory manuals.  These have been created using the [LaTeX document preparation system](https://latex-project.org/intro.html) and therefore need to be built using LaTeX typesetting software.  There are several implementations of such software for all platforms, on Windows we have successfully used [MiKTeX](http://miktex.org/).  To successfully build the documentation, the LaTeX distribution must provide the _pdflatex_ and _biblatex_ commands, and these commands must be in current system PATH.
@@ -984,7 +960,7 @@ A possible solutions is to <b>run MSYS2 with administrator rights </b> for the c
 
 ***
 ### Check `VS90COMNTOOLS` variable
-If `VS90COMNTOOLS` was not exported correctly, you will see the following error message:
+If `VS90COMNTOOLS` was not exported correctly, you will see an error message similar to the following:
 ```
 make[1]: Entering directory '/home/WANGC/projects/raven/moose/framework/contrib/hit'
 cython --cplus hit.pyx
@@ -1012,7 +988,7 @@ drwxr-xr-x 1 WANGC Domain Users    0 Jun  1 10:05 TestHarness
 -rw-r--r-- 1 WANGC Domain Users   91 Jun  1 10:05 testroot
 make: *** [/home/WANGC/projects/raven/raven.mk:12: hit] Error 2
 ```
-The current RAVEN with updated MOOSE does not require CYTHON. When you see this message, you need to check your exported `VS90COMNTOOLS` variable. Please check above to see how to export `VS90COMNTOOLS` variable correctly.
+When you see this message, you need to check your exported `VS90COMNTOOLS` variable. Please check above to see how to export `VS90COMNTOOLS` variable correctly.
 
 ***
 ### Still didn't find vcvarsall.bat

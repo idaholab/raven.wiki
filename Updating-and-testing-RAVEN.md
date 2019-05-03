@@ -36,8 +36,8 @@ git checkout raven_qsub_command.sh
 ```
 After this, I can try the `git checkout` or `git pull` command again.
 
-### `make` fails
-Occasionally, when running `build_raven`, `make` will fail for one of a variety of reasons.  Often this can be solved by running `make cleanall` from the root `raven/` directory, then running `./build_raven` again.
+### `build_raven` fails
+Occasionally, when running `build_raven`, it will fail for one of a variety of reasons.  Often this can be solved by running `./clean_raven` from the root `raven/` directory, then running `./build_raven` again.
 
 # Testing
 

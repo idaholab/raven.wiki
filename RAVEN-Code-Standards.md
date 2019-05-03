@@ -10,10 +10,12 @@ Code standards are important to maintain code readability and a reasonable simil
  - Multiple statements on one line are not allowed.  For example the following is forbidden:
 
 ```python
+# not like this!
 if makeAnimal: self.raiseAMessage("we just increased the MOOSE herd population")
 ```
 and should be changed to:
 ```python
+# this way!
 if makeAnimal: 
   self.raiseAMessage("we just increased the MOOSE herd population")
 ```
@@ -21,10 +23,12 @@ if makeAnimal:
  - Tuple unpacking and packing should only be used when needed.  For example:
 
 ```python
+# not like this!
 a, b = 0, 1
 ```
 should be rewritten to be:
 ```python
+# this way!
 a = 0
 b = 1
 ```
@@ -58,7 +62,7 @@ from __future__ import division, print_function, unicode_literals, absolute_impo
 import warnings
 warnings.simplefilter('default',DeprecationWarning)
 ```
-before any code to simplify porting to python 3.  (Importing unicode_literals can be skipped if it causes problems and this is discussed with other developers.)
+before any code to simplify porting between python 2 and 3.  (Importing unicode_literals can be skipped if it causes problems and this is discussed with other developers.)
 
 ## Function and Class Documentation Strings
 
@@ -120,16 +124,19 @@ def returnSize(x):
 ## Module Importing
 - The so-called "wild importing" approach is FORBIDDEN, i.e. : 
 ```python
+# not like this!
 from aModule import *
 ```
 
 - Rather than editing the system python path to load modules, a hierarchal structure should be used.  For example, instead of
-```
+```python
+  # not like this!
   sys.path.append('/path/to/moduleGroup')
   import myModule
 ```
 an effort should be made to make `moduleGroup` a true module by including a `__init__.py` file, then import by
-```
+```python
+  # this way!
   import moduleGroup.myModule
 ```
 
