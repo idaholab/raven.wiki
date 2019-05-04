@@ -68,3 +68,41 @@ C:\projects\raven> bash.exe build_raven
 C:\projects\raven> bash.exe run_tests -j2
 ```
 
+## Accessing RAVEN Documentation
+The RAVEN distribution includes several documents including user and theory manuals.  These have been created using the [LaTeX document preparation system](https://latex-project.org/intro.html) and therefore need to be built using LaTeX typesetting software.  There are several implementations of such software for all platforms, on Windows we have successfully used [MiKTeX](http://miktex.org/).  To successfully build the documentation, the LaTeX distribution must provide the _pdflatex_ and _biblatex_ commands, and these commands must be in current system PATH.
+
+### Checking to See if Needed LaTeX Commands are in Your PATH
+The _which_ command can be used in CMD shells to see if a command is in the current system PATH.  If a command can be found in the system PATH, the output looks like this:
+<pre>
+C:\projects\raven\doc> <b>which pdflatex</b>
+/c/Users/_you_user_name_/AppData/Local/Programs/MiKTeX 2.9/miktex/bin/x64/pdflatex
+</pre>
+If a command is not found, the output instead looks like this:
+<pre>
+C:\projects\raven\doc> <b>which pdflateks</b>
+which: no pdflateks in (<i>Listing of directories in PATH</i>)
+</pre>
+### Additional LaTeX packages needed to build RAVEN Documentation
+There are several freely available add-on packages for the LaTeX typesetting system that are needed to build the RAVEN documentation:
+
+* appendix, mathtools, bigints, soul, placeins, xcolor, preprint, titlesec, mptopdf, cite, url, stmaryrd, booktabs, txfonts, listings, symbol, subfigure, fancyhdr
+
+These may be installed using the package manager of the installed LaTeX distribution or allowing MiKTeX to automatically download them in case of need (automatic download on the-fly)
+
+### How to Build the RAVEN Manual
+A script _make_docs.sh_ is provided in the _doc_ directory of the RAVEN distribution that will build all available documentation in one step.  The script is needed to properly mark the version of the code in the documents:
+```
+C:\projects> cd raven\doc
+C:\projects\raven\doc> bash.exe make_docs.sh
+```
+If only a specific document needs to be built, navigate to the containing folder and type:
+```
+  bash.exe make_win.sh
+```
+For example:
+```
+C:\projects> cd raven\doc\user_manual
+C:\projects\raven> bash.exe make_win.sh
+```
+### Running
+To run in Windows see the running page [here](https://github.com/idaholab/raven/wiki/runningRAVEN)
