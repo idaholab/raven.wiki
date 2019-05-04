@@ -97,7 +97,7 @@ C:\projects\raven\doc> bash.exe make_docs.sh
 ```
 If only a specific document needs to be built, navigate to the containing folder and type:
 ```
-  **bash.exe make_win.sh**
+  bash.exe make_win.sh
 ```
 For example:
 ```
