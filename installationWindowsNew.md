@@ -6,8 +6,8 @@ For Windows systems perform the following:
     * Manually: Add the Git Bash in your PATH manually:
       ![Image: Add Git SCM Path](images/AddPathManually.png)
 * obtain the Microsoft's Visual Studio Community Edition from [here](https://www.visualstudio.com/downloads/). After downloading and running the Visual Studio installer, it will ask what features to install.  For building RAVEN, "Desktop development with C++" is needed at a minimum.  Installation of other Visual Studio features should be fine.
-* install Miniconda (you can install Miniconda from https://conda.io/miniconda.html)
-The PATH can be updated in two different ways:
+* install Miniconda (you can install Miniconda from https://conda.io/miniconda.html). CONDA must be added
+in the Windows PATH. The PATH can be updated in two different ways:
     * Automatic: Allow the Conda installer to update it for you:
       ![Image: Conda Path](images/CondaAddPATHWin.png)
     * Manually: Add the Git Bash in your PATH manually:
