@@ -104,4 +104,5 @@ For example:
 C:\projects> cd raven\doc\user_manual
 C:\projects\raven> bash.exe make_win.sh
 ```
-
+### Running
+To run in Windows see the running page [here](https://github.com/idaholab/raven/wiki/runningRAVEN)
