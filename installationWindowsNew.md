@@ -93,5 +93,15 @@ These may be installed using the package manager of the installed LaTeX distribu
 A script _make_docs.sh_ is provided in the _doc_ directory of the RAVEN distribution that will build all available documentation in one step.  The script is needed to properly mark the version of the code in the documents:
 ```
 C:\projects> cd raven\doc
-C:\projects\raven> bash.exe make_docs.sh
+C:\projects\raven\doc> bash.exe make_docs.sh
 ```
+If only a specific document needs to be built, navigate to the containing folder and type:
+```
+  **bash.exe make_win.sh**
+```
+For example:
+```
+C:\projects> cd raven\doc\user_manual
+C:\projects\raven> bash.exe make_win.sh
+```
+
