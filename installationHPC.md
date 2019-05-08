@@ -14,7 +14,7 @@ Lemhi does not yet have a `raven-devel` module, so the following should be loade
 ```
 The module `conda` location (as an argument when installing RAVEN libraries)
 ```
---conda-defs /apps/local/anaconda/anaconda3.7/etc/profile.d/conda.sh
+./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/anaconda3.7/etc/profile.d/conda.sh
 ```
 
 ## FALCON
@@ -24,7 +24,7 @@ The following module needs to be loaded:
 ```
 The module `conda` location (as an argument when installing RAVEN libraries)
 ```
---conda-defs /apps/local/miniconda2/4.5.4/etc/profile.d/conda.sh
+./scripts/establish_conda_env.sh --conda-defs /apps/local/miniconda2/4.5.4/etc/profile.d/conda.sh
 ```
 
 ## Continuing Installation
