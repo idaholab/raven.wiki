@@ -3,7 +3,16 @@ The High Performance Computing (HPC) machines at INL have similar RAVEN install 
 
 The process for any INL HPC system is as follows:
  - Load modules
+ - Clone RAVEN
  - Install libraries, giving the location of conda.
+
+Regardless of the HPC environment in which you want to install RAVEN, it should be cloned.
+
+NOTE that sometimes modules need to be loaded before cloning can occur (for example, `git` must be available).
+```bash
+git clone https://github.com/idaholab/raven.git
+cd raven
+```
 
 Note that a local `conda` installation may be substituted for the module-level one.
 
