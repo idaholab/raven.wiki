@@ -411,37 +411,6 @@ python setup.py build_ext build  install --install-platlib=`pwd`/src/contrib
 * tests - The tests for the test harness (run by run_tests)
 * work_in_progress - Extra code or examples that might be useful in the future.
 
-
-# INL Proxy
-
-Downloading software at INL.  You will need to set the proxy variable in the environment:
-
-```
-export http_proxy="http://webbalance.inl.gov:8080"
-export https_proxy=$http_proxy
-```
-
-If a foreign national:
-
-```
-export http_proxy=http://fnwebbalance.fn.inl.gov:8080
-export https_proxy=$http_proxy
-```
-
-Since the proxy requires a username and password, one way to tell the command line download software is to set proxy variables with a username and password: (change USERNAME to your username and PASSWORD to your password):
-
-```
-export http_proxy="http://USERNAME:PASSWORD@webbalance.inl.gov:8080"
-export https_proxy=$http_proxy
-```
-
-If a foreign national:
-
-```
-export http_proxy=http://USERNAME:PASSWORD@fnwebbalance.fn.inl.gov:8080
-export https_proxy=$http_proxy
-```
-
 # Intermittent failures
 
 This is a list of issues for tests that fail randomly sometimes.  If a test fails randomly, it should be listed here.
