@@ -1,6 +1,5 @@
 # Developer Information: 
 
-*  [C++ Code coverage](https://hpcsc/ssl/RAVEN/coverage/) 
 *  [Python Code coverage](https://hpcsc.inl.gov/ssl/RAVEN/python-coverage/) 
 *  [Doxygen](https://hpcsc/ssl/RAVEN/docs/classes.html) 
 *  [Development Mailing List](https://groups.google.com/a/inl.gov/forum/#!forum/raven-devel)
