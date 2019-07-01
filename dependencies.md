@@ -2,30 +2,62 @@ Welcome to the raven wiki!
 
 # Installation Notes:
 
+## Obtaining:
+
+```
+git clone https://github.com/idaholab/raven.git
+cd raven
+git checkout devel
+```
+**Note:** _Be sure to have an SSHKey registered in your GITHUB profile (profile/settings/SSH and GPC keys)_
+
 ## Needed dependencies
 
 There are several ways to get the dependencies:
 
-Ubuntu (16.04 and newer, otherwise conda or pip should be used):
+The supported ways are reported in the [RAVEN installation page](https://github.com/idaholab/raven/wiki/intallationMain).
+
+If other methods are used, a list of dependencies need to be retrieved running the following command in the raven folder (after installing Python):
+```
+python scripts/TestHarness/testers/RavenUtils.py --manual-list
+```
+This command will list the dependencies' versions in a LaTex compatible list. _**For example**_:
+```
+\begin{itemize}
+  \item python-3
+  \item h5py-2.9.0
+  \item numpy-1.16.4
+  \item scipy-1.2.1
+  \item scikit-learn-0.21.2
+  \item pandas-0.24.2
+  \item xarray-0.12.1
+  \item netcdf4-1.4.2
+  \item matplotlib-3.1.0
+  \item statsmodels-0.9.0
+  \item tensorflow-1.13.1
+  \item cloudpickle
+  \item hdf5-1.10.4
+  \item swig
+  \item pylint
+  \item coverage
+  \item lxml
+  \item psutil
+  \item pyside2
+  \item pillow
+\end{itemize}
+```
+### Ubuntu (16.04 and newer, otherwise conda or pip should be used):
 ```
 sudo apt-get install libtool git python-dev swig g++ \
   python3-dev python-numpy python-sklearn python-h5py
 ```
 
-Fedora:
+### Fedora:
 
 ```
 dnf install swig libtool gcc-c++ redhat-rpm-config python-devel \
   python3-devel numpy h5py scipy python-scikit-learn \
   python-matplotlib-qt4
-```
-
-Miniconda (after conda is installed from https://conda.io/miniconda.html )
-
-```
-conda create --name raven_libraries -y numpy=1.11.0 \
-h5py=2.6.0 scipy=0.17.1 scikit-learn=0.17.1 \
-matplotlib=1.5.1 python=2.7 hdf5 swig pylint lxml
 ```
 
 For macOS, first, obtain the Xcode Command Line Tools by running 
@@ -37,14 +69,6 @@ then, get XQuartz 2.7.9 https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.9.d
 
 then, get Miniconda, and install the rest of the dependencies from Miniconda.
 
-## Obtaining:
-
-```
-git clone https://github.com/idaholab/raven.git
-cd raven
-git checkout devel
-```
-**Note:** _Be sure to have an SSHKey registered in your GITHUB profile (profile/settings/SSH and GPC keys)_
 
 ## Compiling and Testing
 
