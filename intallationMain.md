@@ -7,7 +7,7 @@ The streamlined installation process for Microsoft Windows, Apple OSX, and Ubunt
 ## [HPC](installationHPC)
 ## [Virtual Machines](virtualMachinesInstallation)
 ## [Python 3](python3Installation)
-## [Python 2](python2Installation)
+## [Python 2 (deprecated)](python2Installation)
 
 # Note on how to clone RAVEN
 There are 2 ways to clone RAVEN:
