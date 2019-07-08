@@ -44,11 +44,27 @@ Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c744
 
 ## Compile and Build RAVEN
 ### Installing Python libraries
-* open Windows Command Line (cmd.exe) and install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
+* First, find where your `conda` was installed. Open a Windows command line terminal and get the following result:
+```posh
+C:\> which conda
+/c/Users/TALBPW/AppData/Local/Continuum/miniconda3/Scripts/conda
+```
+**Your exact path will be slightly different** depending on how `conda` was installed, and possibly using your user name. The result above is simply **an example**.
+
+Whatever your result is, copy it and modify it as follows:
+* Remove the last two entries (the part after `miniconda`)
+* * Example: `/c/Users/TALBPW/AppData/Local/Continuum/miniconda3/`
+* Add `/etc/profile.d/conda.sh`
+* * Example: `/c/Users/TALBPW/AppData/Local/Continuum/miniconda3/etc/profile.d/conda.sh`
+This is **the location of your `conda` definitions**, used during the next step.
+
+* Then, open Windows Command Line (cmd.exe) and install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
 ```posh
 C:\> cd projects\raven
-C:\projects\raven> bash.exe scripts\establish_conda_env.sh --install
+C:\projects\raven> bash.exe scripts\establish_conda_env.sh --install --conda-defs <yourCondaDefsLocation>
 ```
+Make sure to **replace `<yourCondaDefsLocation>` with your conda defs location** found during the last step above.
+
 The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
 
 ### Compiling RAVEN
