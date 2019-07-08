@@ -1,4 +1,12 @@
-### Installation of RAVEN libraries
+# Installing RAVEN on Windows
+
+Installing RAVEN on Windows is a simple process:
+* Install prerequisites, such as `git`, `conda`, and `c` compilers
+* Clone RAVEN from `GitHub`
+* Compile and build RAVEN
+* Run tests
+
+## Installing Prerequisites
 For Windows systems perform the following:
 * obtain the latest Git SCM for Windows installer from [https://gitforwindows.org/](https://gitforwindows.org/) and install it. Install Git Bash and have the installer add Git Bash to your Windows PATH environment variables. The PATH can be updated in two different ways:
     * Automatic: Allow the Git SCM installer to update it for you:
@@ -13,22 +21,14 @@ in the Windows PATH. The PATH can be updated in two different ways:
     * Manually: Add the Git Bash in your PATH manually:
       ![Image: Add Conda Path](images/AddPathManually.png)
 
-* open Windows Command Line (cmd.exe) and install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
-Note that to install libraries, you need to clone the RAVEN repository (see below).
-```
-cd raven
- bash.exe scripts\establish_conda_env.sh --install
-```
-The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
-
-### Clone RAVEN
+## Clone RAVEN
 Open the Windows Command Line (cmd.exe) and cd into the folder where you want to install RAVEN (e.g., projects)
 ```
 C:\projects> cd projects
 C:\projects]> git clone https://github.com/idaholab/raven.git
 C:\projects]> cd raven
 ```
-### Clone RAVEN Plugins
+### Clone RAVEN Plugins (optional)
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
 be functional with RAVEN (as submodule).
 ```
@@ -41,6 +41,16 @@ Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered f
 Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
 Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
 ```
+
+## Compile and Build RAVEN
+### Installing Python libraries
+* open Windows Command Line (cmd.exe) and install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
+```
+cd raven
+ bash.exe scripts\establish_conda_env.sh --install
+```
+The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
+
 ### Compiling RAVEN
 ```
 C:\projects\raven> bash.exe build_raven 
@@ -50,7 +60,7 @@ In the event libraries have not been installed through conda (see [Installing RA
 ```
 C:\projects\raven> bash.exe build_raven --skip-conda
 ```
-### Test RAVEN installation
+## Test RAVEN installation
 ```
 C:\projects\raven> bash.exe run_tests -j2
 ```
@@ -59,7 +69,17 @@ At the end, a screen output is generated similar to the one below (though the nu
 ```
 383 passed, 19 skipped, 0 pending, 0 failed
 ```
-### Update RAVEN 
+
+# Other Activities
+Once RAVEN has been installed, there are several activities that can be done with it:
+* Running RAVEN
+* Receiving new updates
+* Accessing documentation
+
+## Running RAVEN
+To run in Windows see the running instructions [here](https://github.com/idaholab/raven/wiki/runningRAVEN)
+
+## Updating RAVEN 
 ```
 C:\projects> cd raven
 C:\projects\raven> git pull
@@ -104,5 +124,4 @@ For example:
 C:\projects> cd raven\doc\user_manual
 C:\projects\raven> bash.exe make_win.sh
 ```
-### Running
-To run in Windows see the running page [here](https://github.com/idaholab/raven/wiki/runningRAVEN)
+
