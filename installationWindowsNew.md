@@ -103,7 +103,7 @@ C:\projects> cd raven
 # pull down any new changes
 C:\projects\raven> git pull
 # update libraries
-C:\projects\raven> bash.exe scripts\establish_conda_env.sh
+C:\projects\raven> bash.exe scripts\establish_conda_env.sh --install
 # compile and build
 C:\projects\raven> bash.exe build_raven
 # run tests
