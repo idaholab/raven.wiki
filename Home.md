@@ -20,7 +20,7 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
  * [Advanced installation methods](installationAdvanced)
 
 ## Documents 
- * [Raven flyer](built_docs/Pop-up-Backdrop-RiskAnalysisVirtualENviroment-flyer.pdf) [(release)](docs/Pop-up-Backdrop-RiskAnalysisVirtualENviroment-flyer.pdf)
+ * [Raven flyer](docs/Pop-up-Backdrop-RiskAnalysisVirtualENviroment-flyer.pdf) 
  * [Raven user manual](built_docs/raven_user_manual.pdf) [(release)](docs/raven_user_manual.pdf)
  * [User guide](built_docs/raven_user_guide.pdf) [(release)](docs/raven_user_guide.pdf)
  * [Theory manual](built_docs/raven_theory_manual.pdf) [(release)](docs/raven_theory_manual.pdf)
