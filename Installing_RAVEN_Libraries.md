@@ -111,3 +111,12 @@ sudo apt-get install texlive-latex-base texlive-extra-utils \
 #### Installing without root privilages
 
 For this, pip with --user or the establish_conda_env.sh script can be used.
+
+# Ignoring Library Checks (not advised!)
+In the unlikely event that you want to run RAVEN with an alternative set of libraries, an environment variable can be set on the command line to ignore library checks:
+```bash
+export RAVEN_IGNORE_VERSIONS=1
+```
+Placing this in your `bash` settings (`bashrc` or `bash_profile`) will ensure that libraries are never checked.
+
+We strongly recommend this practice, as it is likely that failures will occur with deviating library versions. Not all of these failure will exhibit as errors or crashes; they may instead result in inaccurate calculations.
