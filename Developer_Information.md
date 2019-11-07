@@ -437,3 +437,10 @@ COUNT=0; while ./run_tests -j11 --re=Sobol; do COUNT=$((COUNT+1)); echo $COUNT; 
 ```
 pylint --disable=all --enable=missing-docstring framework/
 ```
+
+# Adding new Python dependencies
+
+Adding new Python dependencies to RAVEN is done by editing the file `raven/dependencies.ini'. This file uses the "config" file structure, and instructions for how it is used and read are found within that file. The list of dependencies can be shown using calls to `raven/scripts/library_handler.py`; for example,
+```bash
+python library_handler.py conda --action install
+```
