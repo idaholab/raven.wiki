@@ -140,3 +140,40 @@ The keyword to change is "backend".
 The problems using `QT5Agg` seem not to be present if `matplotlib` is updated to version 2.1.1 or later.  RAVEN will likely move to this library version in a future update.
 
 If RAVEN runs in general are failing with errors regarding `Qt` and `Matplotlib`, this change often resolves the problem.
+
+# Conda CondaHTTPError for internal foreigner network:
+
+It seems we have some proxy problem using conda to install raven libraries:
+```
+CondaHTTPError: HTTP 000 CONNECTION FAILED for url <https://repo.anaconda.com/pkgs/main/osx-64/current_repodata.json>
+Elapsed: -
+
+An HTTP error occurred when trying to retrieve this URL.
+HTTP errors are often intermittent, and a simple retry will get you on your way.
+
+If your current network has https://www.anaconda.com blocked, please file
+a support request with your network engineering team.
+
+ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='repo.anaconda.com', port=443): Max retries exceeded with url: /pkgs/main/osx-64/current_repodata.json (Caused by ConnectTimeoutError(<urllib3.connection.VerifiedHTTPSConnection object at 0x10be63d68>, 'Connection to webbalance.inl.gov timed out. (connect timeout=9.15)'))")) 
+```
+I have searched online, and found the following temporary solution:
+```
+conda config --set ssl_verify false
+```
+After this command, you can use conda to install raven libraries, and then using 
+```
+conda config --set ssl_verify true
+```
+Please be careful to use this option, and if you have a better solution, please advise. some link: (https://support.anaconda.com/hc/en-us/articles/360024043753-SSL-Verification-Error-in-Conda)
+
+## Other solution:
+
+1.	Open Chrome, got to any website, click on the lock icon on the left of the URL. Click on Certificate on the dropdown. Select Zeus-Cluster.inl.gov, and click details, go to the bottom of the details and click the URI to download the certificate.
+```
+URI http://certstore.inl.gov/pki/CAINLROOT_CAINLROOT.crt
+```
+2.	Convert this certificate with openssl: openssl x509 -inform der -in ~/Downloads/CAINLROOT_CAINLROOT.crt -out /path/to/converted/certificate.pem
+3.	For a quick check set your shell to acknowledge the certificate: export REQUESTS_CA_BUNDLE=/path/to/converted/certificate.pem
+4.	To set this permanently open your shell profile (.bash_profile) and add this line: export REQUESTS_CA_BUNDLE=/path/to/converted/certificate.pem. Now exit your terminal/shell and reopen. Check again.
+
+
