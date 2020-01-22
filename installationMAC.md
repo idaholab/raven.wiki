@@ -57,7 +57,7 @@ At the end, a screen output is generated similar to the one below (though the nu
 ```
 [~/projects]> cd raven
 [~/projects/raven]> git pull
-[~/projects/raven]> scripts/establish_conda_env.sh --install
+[~/projects/raven]> ./scripts/establish_conda_env.sh --install
 [~/projects/raven]> ./build_raven
 [~/projects/raven]> ./run_tests -j2
 ```
