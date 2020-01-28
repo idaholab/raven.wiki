@@ -33,7 +33,8 @@ The following module needs to be loaded:
 ```
 The module `conda` location (as an argument when installing RAVEN libraries)
 ```
-./scripts/establish_conda_env.sh --install --conda-defs /apps/local/miniconda2/4.5.4/etc/profile.d/conda.sh
+./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/Anaconda3-2019.10/etc/profile.d/conda.sh
+
 ```
 
 ## Continuing Installation
