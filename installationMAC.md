@@ -17,7 +17,7 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
 ```
-### Clone RAVEN Plugins
+### Clone RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
 be functional with RAVEN (as submodule).
 ```
