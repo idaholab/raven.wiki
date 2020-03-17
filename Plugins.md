@@ -17,6 +17,7 @@ The following plugin repositories are officially supported by RAVEN.
  - `CashFlow` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/CashFlow.git, provides economic analysis tools. 
  - `SR2ML` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SR2ML.git, provides safety, risk and reliability analysis tools.
 
+If you want to get access to these Plugins, please [Contact us](contributing).
 ## Registration and Installation
 To register a plugin with RAVEN and make its components accessible, run the script 
 
