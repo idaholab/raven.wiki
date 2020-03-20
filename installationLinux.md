@@ -27,19 +27,9 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
 ```
-### Clone RAVEN Plugins
-In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
-be functional with RAVEN (as submodule).
-```
-[~]> cd projects/raven
-[~/projects/raven]> git submodule update --init **pluginName**
-```
-The result of the command is as follows:
-```
-Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
-Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
-Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
-```
+### Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
+This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing).
+The installation instruction can be found: [RAVEN Plugins](Plugins).
 
 ### Compiling RAVEN
 ```
@@ -67,4 +57,3 @@ At the end, a screen output is generated similar to the one below, although the 
 [~/projects/raven]> ./build_raven
 [~/projects/raven]> ./run_tests -j2
 ```
-
