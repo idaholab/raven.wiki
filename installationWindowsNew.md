@@ -28,7 +28,7 @@ C:\projects> cd projects
 C:\projects]> git clone https://github.com/idaholab/raven.git
 C:\projects]> cd raven
 ```
-### Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
+## Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
 This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing)
 The installation instruction can be found: [RAVEN Plugins](Plugins)
 
