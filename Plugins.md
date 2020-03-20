@@ -43,10 +43,18 @@ At this stage, RAVEN will import all the plugins within that directory and perfo
 ### Alternative Installation (Not Recommend)
 In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
 be functional with RAVEN (as submodule).
+#### MAC or Linux Machine
 ```
 [~]> cd projects/raven
 [~/projects/raven]> git submodule update --init **pluginName**
 ```
+
+#### Windows Machine
+```posh
+C:\> cd projects\raven
+C:\projects\raven> git submodule update --init **pluginName**
+```
+
 The result of the command is as follows:
 ```
 Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
