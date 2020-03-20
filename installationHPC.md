@@ -6,6 +6,7 @@ The process for any INL HPC system is as follows:
  - Clone RAVEN
  - Install libraries, giving the location of conda.
 
+## Clone RAVEN
 Regardless of the HPC environment in which you want to install RAVEN, it should be cloned.
 
 NOTE that sometimes modules need to be loaded before cloning can occur (for example, `git` must be available).
@@ -14,7 +15,9 @@ git clone https://github.com/idaholab/raven.git
 cd raven
 ```
 
-Note that a local `conda` installation may be substituted for the module-level one.
+## Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
+This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing).
+The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ## LEMHI
 Lemhi does not yet have a `raven-devel` module, so the following should be loaded:
@@ -57,5 +60,4 @@ Once these three are available, install RAVEN via the [Linux installation instru
 
 # More Information
 See also [Advanced Installation](Installationadvanced)
-
 
