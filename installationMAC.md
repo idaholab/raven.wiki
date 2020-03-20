@@ -18,6 +18,7 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~/projects]> cd raven
 ```
 ### Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
+This step is optional, and you need to contact the raven developer to obtain the access first. [Contact us](contributing)
 The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ### Install RAVEN libraries
