@@ -28,19 +28,9 @@ C:\projects> cd projects
 C:\projects]> git clone https://github.com/idaholab/raven.git
 C:\projects]> cd raven
 ```
-### Clone RAVEN Plugins (optional)
-In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
-be functional with RAVEN (as submodule).
-```posh
-C:\> cd projects\raven
-C:\projects\raven> git submodule update --init **pluginName**
-```
-The result of the command is as follows:
-```posh
-Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
-Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
-Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
-```
+### Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
+This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing)
+The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ## Compile and Build RAVEN
 ### Installing Python libraries
@@ -146,4 +136,3 @@ For example:
 C:\projects> cd raven\doc\user_manual
 C:\projects\raven\user_manual> bash.exe make_win.sh
 ```
-
