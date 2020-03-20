@@ -40,6 +40,20 @@ To install all officially-supported plugins, the shortcut option `-a` or `--all`
 
 At this stage, RAVEN will import all the plugins within that directory and perform some error checking.
 
+### Alternative Installation (Not Recommend)
+In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
+be functional with RAVEN (as submodule).
+```
+[~]> cd projects/raven
+[~/projects/raven]> git submodule update --init **pluginName**
+```
+The result of the command is as follows:
+```
+Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
+Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
+Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
+```
+
 ## Using the plugin in RAVEN
 Once registered, new external models can be used in RAVEN by using the model subtype defined by your plugin name.  For example, if your external model class is named "myPluginModel", you can access an external model in the RAVEN input as
 ```xml
