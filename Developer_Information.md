@@ -11,6 +11,7 @@
 *  [InputData file format specification and reading](input-data)
 *  [Avoid Using Model State when in Parallel Execution Context](Avoid-Using-Model-State-when-in-Parallel-Execution-Context)
 *  [Python Optimization](Python-Optimization)
+*  [Lazy loading modules](Lazy-loading)
 *  [Adding Tests](https://github.com/idaholab/raven/wiki/Developing-Regression-Tests)
 
 # Development workflow
