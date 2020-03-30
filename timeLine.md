@@ -4,19 +4,19 @@ Features:
 * []
 * []
 
-## 20XX-XX: RAVEN version 1.0
+## Month 20XX: RAVEN version 1.0
 
 Features:
 * []
 * []
 
-## 20XX-XX: RAVEN Beta version
+## Month 20XX: RAVEN Beta version
 
 Features:
 * []
 * []
 
-## 20XX-XX: RAVEN Alpha version
+## Month 20XX: RAVEN Alpha version
 
 Features:
 * []
