@@ -1,44 +1,15 @@
-<link rel="stylesheet" href="css/timeliner.css" type="text/css" media="screen">
+## 1997-06: ECMAScript 1
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-<script type="text/javascript" src="js/timeliner.min.js"></script>
+First edition.
 
-<script>
-        $(document).ready(function() {
-                $.timeliner({});
-        });
-</script>
+## 1998-06: ECMAScript 2
 
-<div id="timeline" class="timeline-container">
-        <div class="timeline-wrapper">
-                <h2 class="timeline-time">1976</h2>
+Editorial changes to keep the specification fully aligned with ISO/IEC 16262 international standard.
 
-                <dl class="timeline-series">
+## 1999-12: ECMAScript 3
 
-                        <dt class="timeline-event" id="event01"><a>Event</a></dt>
-                        <dd class="timeline-event-content" id="event01EX">
-                                <p>Content about the event goes here.</p>
-                        </dd>
+Added regular expressions, better string handling, new control statements, try/catch exception handling, tighter definition of errors, formatting for numeric output and other enhancements.
 
-                        <dt class="timeline-event" id="event02"><a>Another Event</a></dt>
-                        <dd class="timeline-event-content" id="event02EX">
-                                <p>Content about the other event.</p>
-                        </dd>
+## 2000-01--2007-10-23: [Abandoned] ECMAScript 4
 
-                </dl>
-        </div>
-        <div class="timeline-wrapper">
-                <h2 class="timeline-time">1984</h2>
-
-                <dl class="timeline-series">
-
-                        <dt class="timeline-event" id="event03"><a>Yet Another Event</a></dt>
-                        <dd class="timeline-event-content" id="event03EX">
-                                <p>Content about the event goes here.</p>
-                        </dd>
-
-                </dl>
-        </div>
-    <br class="clear">
-</div>
-</link>
+Fourth Edition was abandoned, due to political differences concerning language complexity. Many features proposed for the Fourth Edition have been completely dropped; some were incorporated into the sixth edition.
