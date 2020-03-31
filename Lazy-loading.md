@@ -8,6 +8,14 @@ Various RAVEN features can use different libraries.  Some of these libraries can
 
 The lazyImporterUtils can be used to do lazy imports.  First the module is imported.  It will be imported the first time that any attributes of the module are used.
 
+Before (non lazy):
+```
+import tensorflow as tf
+...
+self.availLayer['dense'] = tf.keras.layers.Dense
+```
+
+After (lazy):
 ```
 import utils.lazyImporterUtils
 tf =  utils.lazyImporterUtils.import_module_lazy_renamed("tf", globals(), "tensorflow")
@@ -17,6 +25,12 @@ self.availLayer['dense'] = tf.keras.layers.Dense
 
 If renaming the module is not desired then the shorter form can be used:
 
+Before (non-lazy):
+```
+import tensorflow
+```
+
+After (lazy):
 ```
 import utils.lazyImporterUtils
 tensorflow =  utils.lazyImporterUtils.import_module_lazy("tensorflow", globals())
@@ -26,6 +40,15 @@ tensorflow =  utils.lazyImporterUtils.import_module_lazy("tensorflow", globals()
 
 If the module is only used in one function, then the module can just be loaded that function.
 
+Before (non-lazy):
+```
+import sklearn.neighbors
+
+def someFunc():
+  nr =  sklearn.neighbors.KNeighborsRegressor(...)
+```
+
+After (lazy):
 ```
 def someFunc():
   import sklearn.neighbors
