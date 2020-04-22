@@ -50,6 +50,7 @@ Features (not exhaustive):
 * Time dependent post-processors (Statistics, etc.)
 * Data mining in time-dependent
 * Hybrid modeling
+* Optimization Entity in RAVEN (Gradient-based optimizers)
 * Documentation: User manual, User guide, Theory manual
 
 Addressed Defects:
