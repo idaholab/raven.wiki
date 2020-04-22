@@ -52,6 +52,9 @@ Features (not exhaustive):
 * Hybrid modeling
 * Documentation: User manual, User guide, Theory manual
 
+Addressed Defects:
+- #986, #982, #925, #874, #843, #822, #792, #780, #773, #761, #739, #722, #717, #704, #699, #696, #695, #693, #690, #683, #673, #659, #589
+
 ## March 2016: RAVEN Beta version
 
 Features (not exhaustive):
