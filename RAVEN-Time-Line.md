@@ -43,6 +43,9 @@ Features:
        -  Improved operations
 * New code interfaces: COBRA TF, SAPHIRE, SCALE, PHISICS, MELCOR, RAVEN (RAVEN able to drive a RAVEN inner analysis)
 
+Addressed Defects:
+- #986, #982, #925, #874, #843, #822, #792, #780, #773, #761, #739, #722, #717, #704, #699, #696, #695, #693, #690, #683, #673, #659, #589
+
 ## May 2018: RAVEN version 1.0
 
 Features (not exhaustive):
@@ -52,9 +55,6 @@ Features (not exhaustive):
 * Hybrid modeling
 * Optimization Entity in RAVEN (Gradient-based optimizers)
 * Documentation: User manual, User guide, Theory manual
-
-Addressed Defects:
-- #986, #982, #925, #874, #843, #822, #792, #780, #773, #761, #739, #722, #717, #704, #699, #696, #695, #693, #690, #683, #673, #659, #589
 
 ## March 2016: RAVEN Beta version
 
