@@ -14,7 +14,7 @@ Features:
 Features:
 
 * RAVEN SQA:
-      - Full Software Quality Assurance documentation (NQ1 Lev. 2)
+      - Full Software Quality Assurance documentation (NQ1 Level 3 but of Level 2 "pedigree")
 * Python 3 compatibility:
        -  Default Installation and usage is now in Python 3.x 
 * New Windows installation procedure:
