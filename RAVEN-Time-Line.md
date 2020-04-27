@@ -1,7 +1,6 @@
 ## Current development
-
-* []
-* []
+The current development (main features and addressed defects) will be tracked in issue:
+* [#1225](https://github.com/idaholab/raven/issues/1225)
 
 ## April 2020: RAVEN version 2.0
 
