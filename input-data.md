@@ -16,7 +16,7 @@ method createClass.
 Example:
 ```python
 DistributionClass.createClass("DistributionClass",
-                              contentType=InputData.StringType)
+                              contentType=InputTypes.StringType)
 ```
 
 Alternatively, InputData.parameterInputFactory can be used to both
@@ -25,7 +25,7 @@ subclass ParameterInput and to call createClass.
 Example:
 ```python
 DistributionClass = InputData.parameterInputFactory("DistributionClass",
-                                            contentType=InputData.String)
+                                            contentType=InputTypes.StringType)
 ```
 
 After that the subclasses of ParameterInput can have subnodes and parameters
@@ -35,32 +35,39 @@ Parameters are added with the addParam that takes the name and the type.
 
 Example:
 ```python
-DistributionClass.addParam("distribution_name", InputData.StringType)
+DistributionClass.addParam("distribution_name", InputTypes.StringType)
 ```
 
-The content type and the parameter type are subclasses of InputData.InputType.
+The content type and the parameter type are subclasses of InputTypes.InputType.
 
-There are several predefined types including InputData.StringType and
-InputData.IntegerType and InputData.FloatType.
+There are several predefined types including InputTypes.StringType and
+InputTypes.IntegerType and InputTypes.FloatType.
 
 There is an enum type maker that can be used to create types that only
 allow from a list of strings.
 
 Example:
 ```python
-YesOrNoType = InputData.makeEnumType("YesOrNo","YesOrNoType",["yes","no"])
+YesOrNoType = InputTypes.makeEnumType("YesOrNo","YesOrNoType",["yes","no"])
 ```
 
 To create a subnode, first create it, and then add it to the parent node with 
-adSub
+addSub
 
 Example:
 ```python
-metricInput = InputData.parameterInputFactory("Metric", contentType=InputData.StringType)
-metricInput.addParam("class", InputData.StringType, True)
-metricInput.addParam("type", InputData.StringType, True)
+metricInput = InputData.parameterInputFactory("Metric", contentType=InputTypes.StringType)
+metricInput.addParam("class", InputTypes.StringType, True)
+metricInput.addParam("type", InputTypes.StringType, True)
 inputSpecification.addSub(metricInput)
 ```
+
+Note that addSub can take a quantity:
+```
+inputSpecification.addSub(metricInput, InputData.Quantity.one)
+```
+
+where the possibilities are Quantity.zero_to_one, Quantity.zero_to_infinity (default), Quantity.one, Quantity.one_to_infinity.
 
 
 Where to put code:
@@ -81,7 +88,7 @@ class Something(SomeBase):
         specifying input of cls.
     """
     inputSpecification = InputData.parameterInputFactory(cls.__name__, ordered=False, baseNode=InputData.RavenBase)
-    inputSpecification.addParam("name", InputData.StringType, True)
+    inputSpecification.addParam("name", InputTypes.StringType, True)
     return inputSpecification
 ```
 
@@ -93,7 +100,7 @@ Example:
   @classmethod
   def getInputSpecification(cls):
     inputSpecification = super(ComparisonStatistics, cls).getInputSpecification()
-    inputSpecification.addParam("something", InputData.IntegerType)
+    inputSpecification.addParam("something", InputTypes.IntegerType)
     return inputSpecification
 ```
 
