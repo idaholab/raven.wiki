@@ -38,4 +38,6 @@ If the software presents some deviations from the PLN-5552 plan (e.g. Coding Sta
 - Deviations Document
     - Document for reporting all the deviations with respect to the PLN-5552 plan
 
+
+In the following, a dashboard of the required documentation is reported
 [[images/sqa_plugin_dashboard.png]]
