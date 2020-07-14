@@ -10,36 +10,64 @@ Table of Contents
 ## Introduction
 RAVEN users commonly develop sophisticated workflows with complex physics models while doing their analyses. While RAVEN doesn't provide storage for workflows and physics, these can be associated to RAVEN by the use of plugins.  Official plugins are supported through RAVEN regression testing.
 
+- For particular information on creating new plugins and interfacing with existing plugins, compile the RAVEN plugin manual at `raven/docs`.
+
 ## Official Plugins
 The following plugin repositories are officially supported by RAVEN.
- - `CashFlow` module: https://hpcgitlab.inl.gov/epinas/CashFlow Provides economic analysis tools. 
+ - `CashFlow` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/CashFlow.git, provides economic analysis tools. 
+ - `SR2ML` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SR2ML.git, provides safety, risk and reliability analysis tools.
+ - `LOGOS` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/LOGOS.git, provides computational capabilities to optimize plant resources such as maintenance optimization and optimal component replacement schedule by using state-of-the-art discrete optimization methods.
 
-## Creating a New Plugin
-This section provides an outline on creating a new RAVEN plugin.  For more information, see the RAVEN user manual.
+If you want to get access to these Plugins, please [Contact us](contributing).
+## Registration and Installation
+To register a plugin with RAVEN and make its components accessible, run the script 
 
-### Getting Started
-Creating a plugin requires no changes to the RAVEN repository itself.  Instead, a plugin is created and located
-in RAVEN under `raven/plugins`.
-
-The structure for a plugin includes a `README.md` file as well as three directories.  The README is for any explanation of process or performance for your plugin.  The three directories to include are `doc`, where LaTeX documentation can be included; `src`, where the plugin objects reside; and `tests`, where RAVEN's automated regression system can find regression tests for the plugin.
-
-External models are added to a plugin by creating class modules and object definitions in the plugin folder.  For more details on the methods RAVEN uses to interface with your external models, see the user manual description of adding external model plugins.
-
-### Registration and Installation
-To register the plugin with RAVEN and make its components accessible, run the script 
 ```bash
-  raven/scripts/install_plugins.py -s /abs/path/to/myPlugin -f
+  raven/scripts/install_plugins.py -s /abs/path/to/pluginName
 ```
-replacing `myPlugin` with the path to your plugin and the name of the directory, such as `/user/projects/raven/plugins/myNewPlugin`.  Use the absolute path to your new plugin to avoid any navigation problems.  It might not be necessary to include the `-f` flag, but in general this assures installation overwrites any previous files in the plugin install directory.
+replacing `pluginName` with the path to your plugin and the name of the directory, such as `/user/projects/raven/plugins/pluginName`.  Use the absolute path to your new plugin to avoid any navigation problems. 
+
+If installing an officially-supported plugin that you do not plan on modifying, the following command can be run (using CashFlow as the example plugin):
+```bash
+  raven/scripts/install_plugins.py -s CashFlow
+```
+Note the path was eliminated. This will initialize (or update) the official plugin in `raven/plugins` with the official submoduled version.
+
+To install all officially-supported plugins, the shortcut option `-a` or `--all` can be used:
+```bash
+  raven/scripts/install_plugins.py -a
+```
 
 At this stage, RAVEN will import all the plugins within that directory and perform some error checking.
 
-### Using the plugin in RAVEN
+### Alternative Installation (Not Recommend)
+In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
+be functional with RAVEN (as submodule).
+#### MAC or Linux Machine
+```
+[~]> cd projects/raven
+[~/projects/raven]> git submodule update --init **pluginName**
+```
+
+#### Windows Machine
+```posh
+C:\> cd projects\raven
+C:\projects\raven> git submodule update --init **pluginName**
+```
+
+The result of the command is as follows:
+```
+Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
+Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
+Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
+```
+
+## Using the plugin in RAVEN
 Once registered, new external models can be used in RAVEN by using the model subtype defined by your plugin name.  For example, if your external model class is named "myPluginModel", you can access an external model in the RAVEN input as
 ```xml
 <Models>
   ...
-  <ExternalModel name='myName' subType='myPluginModel'>
+  <ExternalModel name='myName' subType='pluginName.pluginModel'>
     ...
   </ExternalModel>
   ...

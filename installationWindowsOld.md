@@ -364,21 +364,9 @@ $
 </pre>
 <a name="clone-plugins"></a>
 ### Clone RAVEN Plugins
-In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
-be functional with RAVEN (as submodule).
-<pre>
-USER@COMPUTER MINGW64 ~/projects
-$ <b>cd raven</b>
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$ <b>git submodule update --init **pluginName**</b>
-Submodule 'pluginName' (https://github.com/idaholab/pluginName.git) registered for path 'pluginName'
-Cloning into '/home/USER/projects/test/raven/plugins/pluginName'...
-Submodule path 'pluginName': checked out '786576deef33a317e654558f39f5f45617c7442b'
-
-USER@COMPUTER MINGW64 ~/projects/raven
-$
-</pre>
+(**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
+This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing).
+The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 <a name="install-python-packages-needed-for-raven"></a>
 ##### 5. Install Python packages needed for RAVEN

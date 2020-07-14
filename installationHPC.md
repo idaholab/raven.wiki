@@ -3,9 +3,21 @@ The High Performance Computing (HPC) machines at INL have similar RAVEN install 
 
 The process for any INL HPC system is as follows:
  - Load modules
+ - Clone RAVEN
  - Install libraries, giving the location of conda.
 
-Note that a local `conda` installation may be substituted for the module-level one.
+## Clone RAVEN
+Regardless of the HPC environment in which you want to install RAVEN, it should be cloned.
+
+NOTE that sometimes modules need to be loaded before cloning can occur (for example, `git` must be available).
+```bash
+git clone https://github.com/idaholab/raven.git
+cd raven
+```
+
+## Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
+This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing).
+The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ## LEMHI
 Lemhi does not yet have a `raven-devel` module, so the following should be loaded:
@@ -14,7 +26,7 @@ Lemhi does not yet have a `raven-devel` module, so the following should be loade
 ```
 The module `conda` location (as an argument when installing RAVEN libraries)
 ```
---conda-defs /apps/local/anaconda/anaconda3.7/etc/profile.d/conda.sh
+./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/anaconda3.7/etc/profile.d/conda.sh
 ```
 
 ## FALCON
@@ -24,7 +36,8 @@ The following module needs to be loaded:
 ```
 The module `conda` location (as an argument when installing RAVEN libraries)
 ```
---conda-defs /apps/local/miniconda2/4.5.4/etc/profile.d/conda.sh
+./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/Anaconda3-2019.10/etc/profile.d/conda.sh
+
 ```
 
 ## Continuing Installation
@@ -47,5 +60,4 @@ Once these three are available, install RAVEN via the [Linux installation instru
 
 # More Information
 See also [Advanced Installation](Installationadvanced)
-
 

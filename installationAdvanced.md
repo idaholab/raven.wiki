@@ -1,4 +1,4 @@
-This page is for when the recommended methods of installation do not work.  Miniconda or PIP can be used to install the raven libraries and hints for using them are below.  [Easybuild](http://hpcugent.github.io/easybuild/) has also been used, but is only recommended if you are already using Easybuild for other software.
+This page is for when the recommended methods of installation do not work.  Note that these are not regularly tested, so they probably will require some modification for the current version of RAVEN. Miniconda or PIP can be used to install the raven libraries and hints for using them are below.  [Easybuild](http://hpcugent.github.io/easybuild/) has also been used, but is only recommended if you are already using Easybuild for other software.
 
 # Miniconda
 Miniconda can be directly installed using the instructions at the [Miniconda website](http://conda.pydata.org/miniconda.html).  Conda may need to be told about web proxies.  For INL users, how to do this is explained at [INL-proxy](Developer_Information).
@@ -79,6 +79,35 @@ VE_DIR="$BASE_DIR/ve"
 export PATH="$INSTALL_DIR/bin:$PATH"
 source "$VE_DIR/bin/activate"
 ```
+## Download remotely with PIP
+If the machine raven is being installed on can't get pip to install from the internet, pip can download the files on one machine and then install them on another.  The below example is to install lazy-import.
+```
+mkdir pip_download
+cd pip_download
+pip download lazy-import 
+```
+
+Then copy the files that pip downloads in to the pip_download directory:
+```
+cp -a  orig_pip_download new_pip_download  #or scp or whatever it takes to get them to the correct place
+and then go to the raven_libraries environment and run:
+conda activate raven_libraries
+cd new_pip_download
+pip install *
+```
+
+If you need a complete pip install, than run:
+```
+python scripts/library_handler.py pip --action install
+```
+to find out which libraries are needed, and then run something like (substitute in the libraries from library_handler.py)
+```
+mkdir pip_download
+cd pip_download
+pip download h5py==2.9.0 numpy==1.18.1 scipy==1.2.1 scikit-learn==0.21.2 pandas==0.24.2 xarray==0.12.1 netcdf4==1.4.2 matplotlib==3.1.1 statsmodels==0.9.0 cloudpickle==1.1.1 tensorflow==1.13.1 pylint coverage lxml psutil importlib_metadata pyside2 lazy-impor
+```
+Then do copy the files in the pip_download directory to the other computer, and use pip install on them.
+
 
 # Example complete compile
 

@@ -10,8 +10,6 @@ RAVEN follows the Chromium coding standard for Python code (see https://www.chro
 * In order to be compatible with Python 3.x releases, any Python 2.x code, must have:
 ```python
 from __future__ import division, print_function, absolute_import
-import warnings
-warnings.simplefilter('default',DeprecationWarning)
 ```
 before any code.  (Importing unicode_literals is allowed as part of the import, but only should be used if it is useful.)
 * The so-called "wild importing" approach is FORBIDDEN, i.e. : 

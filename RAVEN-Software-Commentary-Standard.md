@@ -1,4 +1,4 @@
-RAVEN follows the Chromium commentary standard for Python code (see https://www.chromium.org/chromium-os/python-style-guidelines). Among the several rules, RAVEN strictly enforces the following:
+RAVEN follows the Chromium commentary standard for Python code (see https://chromium.googlesource.com/chromiumos/docs/+/master/styleguide/python.md). Among the several rules, RAVEN strictly enforces the following:
 ## Commentary standards
 * Functions must have a ​docstring, which is right after the line defining the function and are between triple quotes """.   * The triple quotes must be on their own line, and an additional level of indentation should be provided for the documentation comments.  
 * Each input should be listed in the fashion below, starting with `@In`, then the name of the input, the type of the input, (optional) and a brief description.  

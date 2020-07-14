@@ -1,17 +1,17 @@
 # Developer Information: 
 
-*  [C++ Code coverage](https://hpcsc/ssl/RAVEN/coverage/) 
-*  [Python Code coverage](https://hpcsc.inl.gov/ssl/RAVEN/python-coverage/) 
-*  [Doxygen](https://hpcsc/ssl/RAVEN/docs/classes.html) 
+*  [Python Code coverage](https://hpcsc.inl.gov/ssl/RAVEN/python-coverage/) **(FOR INL EMPLOYEE ONLY)**
+*  [Doxygen](https://hpcsc.inl.gov/ssl/RAVEN/doxygen/index.html) **(FOR INL EMPLOYEE ONLY)**
 *  [Development Mailing List](https://groups.google.com/a/inl.gov/forum/#!forum/raven-devel)
 *  [User Mailing List](https://groups.google.com/forum/#!forum/inl-raven-users)
 *  [Install Test Results](install-testing-results)
-*  [Quality Assurance Page](qa-page)
+*  [SQA: How to be compliant with RAVEN SQA documentation for External Applications](external-plugin-SQA-requirements)
 *  [RAVEN Review Checklists](development-checklists)
 *  [Advanced Git Tips and Tricks](git-tricks)
 *  [InputData file format specification and reading](input-data)
 *  [Avoid Using Model State when in Parallel Execution Context](Avoid-Using-Model-State-when-in-Parallel-Execution-Context)
 *  [Python Optimization](Python-Optimization)
+*  [Lazy loading modules](Lazy-loading)
 *  [Adding Tests](https://github.com/idaholab/raven/wiki/Developing-Regression-Tests)
 
 # Development workflow
@@ -411,37 +411,6 @@ python setup.py build_ext build  install --install-platlib=`pwd`/src/contrib
 * tests - The tests for the test harness (run by run_tests)
 * work_in_progress - Extra code or examples that might be useful in the future.
 
-
-# INL Proxy
-
-Downloading software at INL.  You will need to set the proxy variable in the environment:
-
-```
-export http_proxy="http://webbalance.inl.gov:8080"
-export https_proxy=$http_proxy
-```
-
-If a foreign national:
-
-```
-export http_proxy=http://fnwebbalance.fn.inl.gov:8080
-export https_proxy=$http_proxy
-```
-
-Since the proxy requires a username and password, one way to tell the command line download software is to set proxy variables with a username and password: (change USERNAME to your username and PASSWORD to your password):
-
-```
-export http_proxy="http://USERNAME:PASSWORD@webbalance.inl.gov:8080"
-export https_proxy=$http_proxy
-```
-
-If a foreign national:
-
-```
-export http_proxy=http://USERNAME:PASSWORD@fnwebbalance.fn.inl.gov:8080
-export https_proxy=$http_proxy
-```
-
 # Intermittent failures
 
 This is a list of issues for tests that fail randomly sometimes.  If a test fails randomly, it should be listed here.
@@ -468,4 +437,11 @@ COUNT=0; while ./run_tests -j11 --re=Sobol; do COUNT=$((COUNT+1)); echo $COUNT; 
 
 ```
 pylint --disable=all --enable=missing-docstring framework/
+```
+
+# Adding new Python dependencies
+
+Adding new Python dependencies to RAVEN is done by editing the file `raven/dependencies.ini'. This file uses the "config" file structure, and instructions for how it is used and read are found within that file. The list of dependencies can be shown using calls to `raven/scripts/library_handler.py`; for example,
+```bash
+python library_handler.py conda --action install
 ```
