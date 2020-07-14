@@ -33,4 +33,8 @@ In addition to the reference to the above plan, A RAVEN-based plugin must produc
     - User Manual (minimum requirement)
     - Other optional user documentation (e.g. Theory manual, etc.)
 
+If the software presents some deviations from the PLN-5552 plan (e.g. Coding Standards, etc.), those MUST be documented in a separate document:
+
+- Deviations Document"
+    - Document for reporting all the deviations with respect to the PLN-5552 plan
 
