@@ -5,7 +5,7 @@
 *  [Development Mailing List](https://groups.google.com/a/inl.gov/forum/#!forum/raven-devel)
 *  [User Mailing List](https://groups.google.com/forum/#!forum/inl-raven-users)
 *  [Install Test Results](install-testing-results)
-*  [Quality Assurance Page](qa-page)
+*  [Quality Assurance Page](external-plugin-SQA-requirements)
 *  [RAVEN Review Checklists](development-checklists)
 *  [Advanced Git Tips and Tricks](git-tricks)
 *  [InputData file format specification and reading](input-data)
