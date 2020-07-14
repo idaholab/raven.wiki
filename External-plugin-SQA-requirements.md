@@ -35,6 +35,6 @@ In addition to the reference to the above plan, A RAVEN-based plugin must produc
 
 If the software presents some deviations from the PLN-5552 plan (e.g. Coding Standards, etc.), those MUST be documented in a separate document:
 
-- Deviations Document"
+- Deviations Document
     - Document for reporting all the deviations with respect to the PLN-5552 plan
 
