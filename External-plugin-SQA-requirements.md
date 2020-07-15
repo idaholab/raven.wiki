@@ -17,6 +17,7 @@ The RAVEN SQA Plan is condensed in the following document:
    - Software Test Plan (STP)
    - IT Asset Maintenance Plan
    - Verification and Validation Plan (V&V) 
+
 In addition to the reference to the above plan, A RAVEN-based plugin must produce the following minimum documentation:
 - Base Documents/Digital Entries
     - SSD, Safety Software Determination  
