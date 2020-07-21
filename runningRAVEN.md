@@ -10,11 +10,15 @@ Use:
 ```
 [~/projects/raven]> ./raven_framework inputfile.xml
 ```
+replacing `inputfile.xml` with the RAVEN input file you want to run.
+
 ### Windows systems
 * **From PowerShell or CMD**, Use:
 ```
 [~/projects/raven]> bash.exe raven_framework inputfile.xml
 ``` 
+replacing `inputfile.xml` with the RAVEN input file you want to run;
+
 or
 * **BATCH file**, Use:
 
