@@ -6,6 +6,8 @@ The process for any INL HPC system is as follows:
  - Clone RAVEN
  - Install libraries, giving the location of conda.
 
+(Note, if you have not used the Linux command line before, it might be useful to read a tutorial on using it first: https://ubuntu.com/tutorials/command-line-for-beginners   Learning about the ```ssh``` and the ```git``` commands will also be useful.)
+
 ## Clone RAVEN
 Regardless of the HPC environment in which you want to install RAVEN, it should be cloned.
 
