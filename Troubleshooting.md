@@ -124,6 +124,8 @@ to rebuild the libraries.
 
 If some of the data can not be retrieved from the internet (or git clone or update commands fail) possibly the proxy is not being used.  See [INL proxy](Developer_Information#inl-proxy)
 
+INL cluster compute nodes cannot access the internet, so ssh to the login node and run them from the login node.
+
 # QT Related Errors (such as AttributeError: 'figure()' is not a Qt property or a signal)
 
 On some systems (for example Ubuntu 16 and Windows 7) the default backend for matplotlib is set to `Qt5Agg`, which may not be properly set up after installing libraries through conda.  A simple fix is to change the default backend to something more generic, for example `TkAgg`.
