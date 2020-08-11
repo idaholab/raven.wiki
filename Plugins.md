@@ -14,7 +14,7 @@ RAVEN users commonly develop sophisticated workflows with complex physics models
 
 ## Official Plugins
 The following plugin repositories are officially supported by RAVEN.
- - `CashFlow` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/CashFlow.git, provides economic analysis tools. 
+ - `TEAL` module: https://github.com/idaholab/TEAL, provides economic analysis tools. 
  - `SR2ML` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SR2ML.git, provides safety, risk and reliability analysis tools.
  - `LOGOS` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/LOGOS.git, provides computational capabilities to optimize plant resources such as maintenance optimization and optimal component replacement schedule by using state-of-the-art discrete optimization methods.
  - `HERON` module: https://www.github.com/idaholab/heron, provides workflow generation and dispatching models for performing stochastic technoeconomic analysis of systems of components interconnected by the resources they produce and consume.
