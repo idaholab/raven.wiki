@@ -13,13 +13,17 @@ RAVEN users commonly develop sophisticated workflows with complex physics models
 - For particular information on creating new plugins and interfacing with existing plugins, compile the RAVEN plugin manual at `raven/docs`.
 
 ## Official Plugins
-The following plugin repositories are officially supported by RAVEN.
+The following plugin repositories are officially supported by RAVEN. Some are openly available, and others are only available on the INL HPCGitlab repository.
+### Openly Available
+These plugin repositories are available without restriction to RAVEN users:
  - `TEAL` module: https://github.com/idaholab/TEAL, provides economic analysis tools. 
+ - `HERON` module: https://www.github.com/idaholab/HERON, provides workflow generation and dispatching models for performing stochastic technoeconomic analysis of systems of components interconnected by the resources they produce and consume.
+### On INL HPCGitlab
+Access to these plugin repositories requires an open connection to HPCGitlab; if you want to get access to these Plugins, please [Contact us](contributing).
  - `SR2ML` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SR2ML.git, provides safety, risk and reliability analysis tools.
  - `LOGOS` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/LOGOS.git, provides computational capabilities to optimize plant resources such as maintenance optimization and optimal component replacement schedule by using state-of-the-art discrete optimization methods.
- - `HERON` module: https://www.github.com/idaholab/heron, provides workflow generation and dispatching models for performing stochastic technoeconomic analysis of systems of components interconnected by the resources they produce and consume.
 
-If you want to get access to these Plugins, please [Contact us](contributing).
+
 ## Registration and Installation
 To register a plugin with RAVEN and make its components accessible, run the script 
 
