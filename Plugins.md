@@ -4,7 +4,8 @@ Plugins in RAVEN are an option to associate a workflow or set of RAVEN external 
 Table of Contents
 1. [Introduction](#introduction)
 1. [Official Plugins](#official-plugins)
-1. [Creating a New Plugin](#creating-a-new-plugin)
+1. [Installation](#registration-and-installation)
+1. [Usage](#using-the-plugin-in-raven)
 1. [Plugin Testing](#plugin-testing)
 
 ## Introduction
