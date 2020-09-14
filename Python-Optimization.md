@@ -18,7 +18,60 @@ In general, python is quite efficient and it is seldom worth spending significan
  - A line of code could be evaluated millions of times per RAVEN run,
  - A line of code is in the serial portions of a RAVEN run, instead of the parallel portion.
 
-In these cases, it may be worth trying to improve the speed of the code.
+In these cases, it may be worth trying to improve the speed of the code. For finding bottlenecks in the code, see Line Profiling below.
+
+## Line Profiling
+As of PR #1318, line profiling through the RAVEN command line has been automated. By running `raven_framework` with the flag `--profile`, a printout will be provided at the end of the RAVEN run showing several useful pieces of information about select methods.
+
+NOTE: To use this feature, the RAVEN-optional library `line_profiler` needs to be installed via the RAVEN library installation tools.
+
+To enable timings and printouts for a method in the code, import `Decorators` in the module containing the method, and decorate the desired method with `@Decorators.timingProfile`. Both module-level and class-level methods can be decorated. For example, in `Simulation.py`:
+```python
+import Decorators
+
+[...]
+
+  @Decorators.timingProfile
+  def setInputFiles(self,inputFiles):
+    """
+      Method that can be used to set the input files that the program received.
+      These are currently used for cluster running where the program
+      needs to be restarted on a different node.
+      @ In, inputFiles, list, input files list
+      @ Out, None
+    """
+    self.runInfoDict['SimulationFiles'   ] = inputFiles
+```
+Then, running any given input with the `--profile` flag will give line-by-line information about all tagged methods, such as:
+```bash
+$ cd ~/projects/raven/tests/framework/Samplers/Restart
+$ ~/projects/raven/raven_framework --profile test_restart_MC.xml
+```
+provides the following printout:
+```
+Wrote profile results to Driver.py.lprof
+Timer unit: 1e-06 s
+
+Total time: 8e-06 s
+File: /Users/talbpw/projects/raven/framework/Simulation.py
+Function: setInputFiles at line 348
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+   348                                             @Decorators.timingProfile
+   349                                             def setInputFiles(self,inputFiles):
+   350                                               """
+   351                                                 Method that can be used to set the input files that the program received.
+   352                                                 These are currently used for cluster running where the program
+   353                                                 needs to be restarted on a different node.
+   354                                                 @ In, inputFiles, list, input files list
+   355                                                 @ Out, None
+   356                                               """
+   357         1          8.0      8.0    100.0      self.runInfoDict['SimulationFiles'   ] = inputFiles
+```
+Note in particular the columns, which show the line number in the module, the number of calls to each line during the run, the total time (in microseconds) spent on each line, the time-per-call, and the percentage time _in that method_ spent on each line. In this uninspiring example, there is only one line of actionable code, so 100% of the time is spent on that line.
+
+Once a bottleneck is discovered, the developer can add the decorator to bottleneck methods in the hierarchy until improvements, if any, are found.
 
 ## `for` loops
 In general, loops in Python are quite slow, and most optimization techniques revolve around avoiding them.  Any time operations can be done in vectors or without looping they should be.  Here are some ways to mitigate looping.
