@@ -1,5 +1,5 @@
 # Slide sets
-* [Introduction and overview](https://github.com/idaholab/raven/raw/devel/doc/workshop/ravenIntro/IntroCR.pdf)
+* [Introduction and overview](https://github.com/idaholab/raven/raw/devel/doc/workshop/ravenIntro/RAVEN_introduction_2019.pptx)
 * [Raven framework](https://github.com/idaholab/raven/raw/devel/doc/workshop/inputStructure/RAVEN_framework_intro_entities_and_input_ver3.pptx)
 * [Sampling methods](https://github.com/idaholab/raven/raw/devel/doc/workshop/forwardSampling/ForwardSampling.pptx)
 * [Reduced order modeling](https://github.com/idaholab/raven/raw/devel/doc/workshop/reducedOrderModeling/ROM.pptx)
