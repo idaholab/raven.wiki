@@ -25,7 +25,7 @@
    * Contains the documented software design of RAVEN
 *  [RAVEN Software Requirements Specification and Traceability Matrix SPC-2366](https://inl-edms.inl.gov/pls/inl_docs/doc_3?f_doc=SPC-2366)
    * Contains the RAVEN software requirements and the traceability matrix
-* [RAVEN CTM entry](https://ctm.inl.gov/ng/ctm/tabs/B3D94358-2BC6-46E8-8A7A-9367770A748C/E3232AB1-CF1E-4EF8-BC56-EFE1C1BE6526/portfolios/Application/portfolio/25DBB805-E811-4D71-99AC-7EE2BB0E1B7E/PORTMGR-Application/(visual/Application/PORTMGR-Application/7973/grid/PORTMGR-Application//bottom-view:external/instance/21FEC9D0-71B9-49B1-B464-E446D374CF81/9642)
+* [RAVEN CTM entry](https://ctm.inl.gov/ng/ctm/tabs/B3D94358-2BC6-46E8-8A7A-9367770A748C/E3232AB1-CF1E-4EF8-BC56-EFE1C1BE6526/portfolios/Application/portfolio/25DBB805-E811-4D71-99AC-7EE2BB0E1B7E/PORTMGR-Application/(visual/Application/PORTMGR-Application/7973/grid/PORTMGR-Application//bottom-view:external/instance/21FEC9D0-71B9-49B1-B464-E446D374CF81/9642))
 * [RAVEN EA Configuration Items](https://inl-edms.inl.gov/pls/inl_docs/doc_3?f_doc=LST-1136)
 * [Training page (RAVEN Lead)](http://train1.inel.gov/nsandtnew/eqwl/index.cfm?FuseAction=BasicQWL2&Which=21101&App=qwl) 
 * [Training page (RAVEN Core Team)](http://train1.inel.gov/nsandtnew/eqwl/index.cfm?FuseAction=BasicQWL2&Which=5069&App=qwl) 
