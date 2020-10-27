@@ -2,8 +2,7 @@ The streamlined installation process for Microsoft Windows, Apple OSX, and Ubunt
 
 ## [MAC](installationMAC)
 ## [Linux](installationLinux)
-## [Windows (New)](installationWindowsNew)
-## [Windows (Old)](installationWindowsOld)
+## [Windows](installationWindowsNew)
 ## [HPC](installationHPC)
 ## [Virtual Machines](virtualMachinesInstallation)
 ## [Python 3](python3Installation)
