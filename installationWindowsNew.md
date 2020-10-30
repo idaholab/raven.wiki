@@ -22,11 +22,11 @@ in the Windows PATH. The PATH can be updated in two different ways:
       ![Image: Add Conda Path](images/AddPathManually.png)
 
 ## Clone RAVEN
-Open the Windows Command Line (cmd.exe) and cd into the folder where you want to install RAVEN (e.g., projects)
+Open the ```GitBash``` (or Windows PowerShell) and cd into the folder where you want to install RAVEN (e.g., projects)
 ```posh
 C:\projects> cd projects
-C:\projects]> git clone https://github.com/idaholab/raven.git
-C:\projects]> cd raven
+C:\projects> git clone https://github.com/idaholab/raven.git
+C:\projects> cd raven
 ```
 ## Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
 This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing)
@@ -50,8 +50,9 @@ This is **the location of your `conda` definitions**, used during the next step.
 
 * Then, open Windows Command Line (cmd.exe) and install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
 ```posh
-C:\> cd projects\raven
-C:\projects\raven> bash.exe scripts\establish_conda_env.sh --install --conda-defs <yourCondaDefsLocation>
+C:\> cd projects
+C:\> cd raven
+C:\projects\raven> ./scripts/establish_conda_env.sh --install --conda-defs <yourCondaDefsLocation>
 ```
 Make sure to **replace `<yourCondaDefsLocation>` with your conda defs location** found during the last step above.
 
@@ -59,17 +60,17 @@ The `establish_conda_env.sh` process is maintained to provide the best libraries
 
 ### Compiling RAVEN
 ```posh
-C:\projects\raven> bash.exe build_raven 
+C:\projects\raven> ./build_raven 
 ```
 In case the RAVEN libraries have been installed without the ```conda``` installation package, 
 In the event libraries have not been installed through conda (see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries) ), RAVEN needs to be built with the following option:
 ```posh
 # USE ONLY if not using conda (non-standard install)
-C:\projects\raven> bash.exe build_raven --skip-conda
+C:\projects\raven> ./build_raven --skip-conda
 ```
 ## Test RAVEN installation
 ```posh
-C:\projects\raven> bash.exe run_tests -j2
+C:\projects\raven> ./run_tests -j2
 ```
 A large number of tests are run in order to check that the installation step has been successful.
 At the end, a screen output is generated similar to the one below (though the number of tests will not be the same):
@@ -93,11 +94,11 @@ C:\projects> cd raven
 # pull down any new changes
 C:\projects\raven> git pull
 # update libraries
-C:\projects\raven> bash.exe scripts\establish_conda_env.sh --install
+C:\projects\raven> ./scripts/establish_conda_env.sh --install
 # compile and build
-C:\projects\raven> bash.exe build_raven
+C:\projects\raven> ./build_raven
 # run tests
-C:\projects\raven> bash.exe run_tests -j2
+C:\projects\raven> ./run_tests -j2
 ```
 
 ## Accessing RAVEN Documentation
@@ -125,14 +126,14 @@ These may be installed using the package manager of the installed LaTeX distribu
 A script _make_docs.sh_ is provided in the _doc_ directory of the RAVEN distribution that will build all available documentation in one step.  The script is needed to properly mark the version of the code in the documents:
 ```posh
 C:\projects> cd raven\doc
-C:\projects\raven\doc> bash.exe make_docs.sh
+C:\projects\raven\doc> ./make_docs.sh
 ```
 If only a specific document needs to be built, navigate to the containing folder and type:
 ```posh
-  bash.exe make_win.sh
+  ./make_win.sh
 ```
 For example:
 ```posh
 C:\projects> cd raven\doc\user_manual
-C:\projects\raven\user_manual> bash.exe make_win.sh
+C:\projects\raven\user_manual> ./make_win.sh
 ```
