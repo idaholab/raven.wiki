@@ -16,6 +16,8 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~]> cd projects
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
+
+
 ```
 ### Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
 This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing)
@@ -55,3 +57,5 @@ At the end, a screen output is generated similar to the one below (though the nu
 [~/projects/raven]> ./build_raven
 [~/projects/raven]> ./run_tests -j2
 ```
+
+See also the [[Troubleshooting]] page if you have problems.
