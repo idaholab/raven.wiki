@@ -179,3 +179,6 @@ URI http://certstore.inl.gov/pki/CAINLROOT_CAINLROOT.crt
 4.	To set this permanently open your shell profile (.bash_profile) and add this line: export REQUESTS_CA_BUNDLE=/path/to/converted/certificate.pem. Now exit your terminal/shell and reopen. Check again.
 
 
+# Library issues on MacOS
+
+Depending on security settings, the python binary libraries might need to be signed on MacOS. If this is the problem, the .so files are created, but they cannot be loaded. A self signed certificate can be created by following instructions in https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html and then the name of it can be added to the .ravenrc file (for example: ```RAVEN_SIGNATURE = John Doe``` )  Then when build_raven is run it will sign the compiled binary files.
