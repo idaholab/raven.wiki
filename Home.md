@@ -5,7 +5,7 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
 [[images/logo.jpg]]
 
 ## For users 
- * [Installing RAVEN](intallationMain)
+ * [Installing RAVEN](installationMain)
  * [Updating and testing RAVEN](https://github.com/idaholab/raven/wiki/Updating-and-testing-RAVEN)
  * [Running RAVEN](runningRAVEN)
  * [RAVEN Plugins](Plugins)
