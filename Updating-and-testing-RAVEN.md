@@ -47,7 +47,7 @@ To test a RAVEN installation, navigate to the root `raven/` directory and run
 ```
 replacing `2` with the number of desired parallel tests to run simultaneously.  We strongly recommend against using all your cores, since some tests also run parallel sampling and overloading cores can greatly slow down the testing process.
 
-If it is need to test RAVEN against the heavy tests, the following command will run the heavy test exclusively:
+If it is need to test RAVEN against the heavy tests, the following command will run the heavy tests exclusively:
 ```bash
 ./run_tests --heavy
 ```
