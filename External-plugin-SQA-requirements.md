@@ -39,6 +39,15 @@ If the software presents some deviations from the PLN-5552 plan (e.g. Coding Sta
 - Deviations Document
     - Document for reporting all the deviations with respect to the PLN-5552 plan
 
-
 In the following, a dashboard of the required documentation is reported
 [[images/sqa_plugin_dashboard.png]]
+
+## INL internal procedure for these minimum required documentations: 
+
+- Contact angela.perkins@inl.gov and Stella McKarty for the QLD and SSD forms (or ask them for the right point of contact)
+- Request a document number at the following address: https://dcr.inl.gov/DocNumber (Click Button "Create New Document Number). Look for the different document types (SDD, LST, SPC, RTM)
+- Create a CTM entry for the application (https://ctm.inl.gov/), this is for INL Enterprise Architecture Entry
+- Once you created the IDs for all the documents, you can go to the eCR system (https://ecr.inl.gov/pls/ecr/drf_100.empty_drf)
+    - Type of action: Create
+    - In the section "Document ID" search for the previously generated ID (e.g. LST-XXXX, SDD, SPC, RTM) and complete the form
+    - At this point, the review process begins.
