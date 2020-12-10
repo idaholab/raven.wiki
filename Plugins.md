@@ -19,11 +19,12 @@ The following plugin repositories are officially supported by RAVEN. Some are op
 These plugin repositories are available without restriction to RAVEN users:
  - `TEAL` module: https://github.com/idaholab/TEAL, provides economic analysis tools. 
  - `HERON` module: https://www.github.com/idaholab/HERON, provides workflow generation and dispatching models for performing stochastic technoeconomic analysis of systems of components interconnected by the resources they produce and consume.
+ - `SR2ML` module: https://github.com/idaholab/SR2ML, provides safety, risk and reliability analysis tools.
+ - `LOGOS` module: https://github.com/idaholab/LOGOS, provides computational capabilities to optimize plant resources such as maintenance optimization and optimal component replacement schedule by using state-of-the-art discrete optimization methods.
 ### On INL HPCGitlab
 Access to these plugin repositories requires an open connection to HPCGitlab; if you want to get access to these Plugins, please [Contact us](contributing).
- - `SR2ML` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SR2ML.git, provides safety, risk and reliability analysis tools.
- - `LOGOS` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/LOGOS.git, provides computational capabilities to optimize plant resources such as maintenance optimization and optimal component replacement schedule by using state-of-the-art discrete optimization methods.
-
+ - `SRAW` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SRAW.git, System Risk Analysis Workflows.
+ - `BayesianCalibration` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/BayesianCalibration.git, Bayesian Calibration tools. 
 
 ## Registration and Installation
 To register a plugin with RAVEN and make its components accessible, run the script 
@@ -33,9 +34,9 @@ To register a plugin with RAVEN and make its components accessible, run the scri
 ```
 replacing `pluginName` with the path to your plugin and the name of the directory, such as `/user/projects/raven/plugins/pluginName`.  Use the absolute path to your new plugin to avoid any navigation problems. 
 
-If installing an officially-supported plugin that you do not plan on modifying, the following command can be run (using CashFlow as the example plugin):
+If installing an officially-supported plugin that you do not plan on modifying, the following command can be run (using TEAL as the example plugin):
 ```bash
-  raven/scripts/install_plugins.py -s CashFlow
+  raven/scripts/install_plugins.py -s TEAL
 ```
 Note the path was eliminated. This will initialize (or update) the official plugin in `raven/plugins` with the official submoduled version.
 
@@ -47,7 +48,7 @@ To install all officially-supported plugins, the shortcut option `-a` or `--all`
 At this stage, RAVEN will import all the plugins within that directory and perform some error checking.
 
 ### Alternative Installation (Not Recommend)
-In case you have access to any RAVEN plugins' repository (e.g. CashFlow), you can clone that repository to
+In case you have access to any RAVEN plugins' repository (e.g. TEAL), you can clone that repository to
 be functional with RAVEN (as submodule).
 #### MAC or Linux Machine
 ```
