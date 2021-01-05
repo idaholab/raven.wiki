@@ -48,30 +48,58 @@ Whatever your result is, copy it and modify it as follows:
 * * Example: `/c/Users/TALBPW/AppData/Local/Continuum/miniconda3/etc/profile.d/conda.sh`
 This is **the location of your `conda` definitions**, used during the next step.
 
-* Then, open Windows Command Line (cmd.exe) and install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
+* Then, open ```GitBash``` (or Windows PowerShell) and install raven libraries ([release branch](https://github.com/idaholab/raven/releases/tag/RAVENv1.0))
+
+_In GitBash_:
 ```posh
 C:\> cd projects
 C:\> cd raven
 C:\projects\raven> ./scripts/establish_conda_env.sh --install --conda-defs <yourCondaDefsLocation>
+```
+_In PowerShell_:
+```posh
+C:\> cd projects
+C:\> cd raven
+C:\projects\raven> bash.exe ./scripts/establish_conda_env.sh --install --conda-defs <yourCondaDefsLocation>
 ```
 Make sure to **replace `<yourCondaDefsLocation>` with your conda defs location** found during the last step above.
 
 The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
 
 ### Compiling RAVEN
+Open ```GitBash``` (or Windows PowerShell) and compile RAVEN.
+
+_In GitBash_:
 ```posh
 C:\projects\raven> ./build_raven 
 ```
+_In PowerShell_:
+```posh
+C:\projects\raven> bash.exe ./build_raven 
+```
 In case the RAVEN libraries have been installed without the ```conda``` installation package, 
 In the event libraries have not been installed through conda (see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries) ), RAVEN needs to be built with the following option:
+
+_In GitBash_:
 ```posh
 # USE ONLY if not using conda (non-standard install)
 C:\projects\raven> ./build_raven --skip-conda
 ```
+_In PowerShell_:
+```posh
+# USE ONLY if not using conda (non-standard install)
+C:\projects\raven> bash.exe ./build_raven --skip-conda 
+```
 ## Test RAVEN installation
+_In GitBash_:
 ```posh
 C:\projects\raven> ./run_tests -j2
 ```
+_In PowerShell_:
+```posh
+C:\projects\raven> bash.exe ./run_tests -j2
+```
+
 A large number of tests are run in order to check that the installation step has been successful.
 At the end, a screen output is generated similar to the one below (though the number of tests will not be the same):
 ```posh
@@ -94,13 +122,20 @@ C:\projects> cd raven
 # pull down any new changes
 C:\projects\raven> git pull
 # update libraries
+###### in GitBash:
 C:\projects\raven> ./scripts/establish_conda_env.sh --install
+###### or in PowerShell:
+C:\projects\raven> bash.exe ./scripts/establish_conda_env.sh --install
 # compile and build
+###### in GitBash:
 C:\projects\raven> ./build_raven
 # run tests
 C:\projects\raven> ./run_tests -j2
+###### or in PowerShell:
+C:\projects\raven> bash.exe ./build_raven
+# run tests
+C:\projects\raven> bash.exe ./run_tests -j2
 ```
-
 ## Accessing RAVEN Documentation
 The RAVEN distribution includes several documents including user and theory manuals.  These have been created using the [LaTeX document preparation system](https://latex-project.org/intro.html) and therefore need to be built using LaTeX typesetting software.  There are several implementations of such software for all platforms, on Windows we have successfully used [MiKTeX](http://miktex.org/).  To successfully build the documentation, the LaTeX distribution must provide the _pdflatex_ and _biblatex_ commands, and these commands must be in current system PATH.
 
@@ -124,16 +159,31 @@ These may be installed using the package manager of the installed LaTeX distribu
 
 ### How to Build the RAVEN Manual
 A script _make_docs.sh_ is provided in the _doc_ directory of the RAVEN distribution that will build all available documentation in one step.  The script is needed to properly mark the version of the code in the documents:
+
+_In GitBash_:
 ```posh
 C:\projects> cd raven\doc
 C:\projects\raven\doc> ./make_docs.sh
 ```
+_In PowerShell_:
+```posh
+C:\projects> cd raven\doc
+C:\projects\raven\doc> bash.exe ./make_docs.sh
+```
+
 If only a specific document needs to be built, navigate to the containing folder and type:
+
+_In GitBash_:
 ```posh
   ./make_win.sh
 ```
+_In PowerShell_:
+```posh
+  bash.exe ./make_win.sh
+```
+
 For example:
 ```posh
 C:\projects> cd raven\doc\user_manual
-C:\projects\raven\user_manual> ./make_win.sh
+C:\projects\raven\user_manual> ./make_win.sh (_In GitBash_) or bash.exe make_win.sh (_In PowerShell_)
 ```
