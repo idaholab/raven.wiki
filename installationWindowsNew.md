@@ -185,5 +185,5 @@ _In PowerShell_:
 For example:
 ```posh
 C:\projects> cd raven\doc\user_manual
-C:\projects\raven\user_manual> ./make_win.sh (_In GitBash_) or bash.exe make_win.sh (_In PowerShell_)
+C:\projects\raven\user_manual> ./make_win.sh (In GitBash) or bash.exe make_win.sh (In PowerShell)
 ```
