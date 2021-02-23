@@ -21,6 +21,7 @@ These plugin repositories are available without restriction to RAVEN users:
  - `HERON` module: https://www.github.com/idaholab/HERON, provides workflow generation and dispatching models for performing stochastic technoeconomic analysis of systems of components interconnected by the resources they produce and consume.
  - `SR2ML` module: https://github.com/idaholab/SR2ML, provides safety, risk and reliability analysis tools.
  - `LOGOS` module: https://github.com/idaholab/LOGOS, provides computational capabilities to optimize plant resources such as maintenance optimization and optimal component replacement schedule by using state-of-the-art discrete optimization methods.
+ - `FARM` module: https://github.com/Argonne-National-Laboratory/FARM, is designed to solve the supervisory control problem in Integrated Energy System (IES) project. FARM utilizes the linear state-space representation (A,B,C matrices) of a model to predict the system state and output in the future time steps, and adjust the actuation variable to avoid the violation of implicit thermal mechanical constraints.
 ### On INL HPCGitlab
 Access to these plugin repositories requires an open connection to HPCGitlab; if you want to get access to these Plugins, please [Contact us](contributing).
  - `SRAW` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SRAW.git, System Risk Analysis Workflows.
