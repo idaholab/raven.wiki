@@ -441,7 +441,11 @@ pylint --disable=all --enable=missing-docstring framework/
 
 # Adding new Python dependencies
 
-Adding new Python dependencies to RAVEN is done by editing the file `raven/dependencies.ini'. This file uses the "config" file structure, and instructions for how it is used and read are found within that file. The list of dependencies can be shown using calls to `raven/scripts/library_handler.py`; for example,
+Adding new Python dependencies to RAVEN is done by editing the file `raven/dependencies.xml'. This file uses the "XML" file structure, and instructions for how it is used and read are found within that file. The list of dependencies can be shown using calls to `raven/scripts/library_handler.py`; for example,
 ```bash
 python library_handler.py conda --action install
 ```
+
+## Conflict of Dependencies License
+
+- GPLv3 software cannot be included in Apache projects. The licenses are incompatible in one direction only, and it is a result of ASF's licensing philosophy and the GPLv3 authors' interpretation of copyright law. (More details can be found: https://www.apache.org/licenses/GPL-compatibility.html)
