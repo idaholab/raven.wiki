@@ -182,3 +182,96 @@ URI http://certstore.inl.gov/pki/CAINLROOT_CAINLROOT.crt
 # Library issues on MacOS
 
 Depending on security settings, the python binary libraries might need to be signed on MacOS. If this is the problem, the .so files are created, but they cannot be loaded. A self signed certificate can be created by following instructions in https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html and then the name of it can be added to the .ravenrc file (for example: ```RAVEN_SIGNATURE = John Doe``` ) (The .ravenrc file is created in the raven directory when ```scripts/establish_conda_env.sh --install``` is run)  Then when build_raven is run it will sign the compiled binary files.
+
+# SSL Issues
+
+## Network errors and diagnosis
+
+If you get a network error like:
+```
+$ conda install numpy
+Collecting package metadata (current_repodata.json): failed
+
+CondaHTTPError: HTTP 000 CONNECTION FAILED for url <https://repo.anaconda.com/pkgs/main/osx-64/current_repodata.json>
+Elapsed: -
+
+An HTTP error occurred when trying to retrieve this URL.
+HTTP errors are often intermittent, and a simple retry will get you on your way.
+
+If your current network has https://www.anaconda.com blocked, please file
+a support request with your network engineering team.
+
+'https://repo.anaconda.com/pkgs/main/osx-64'
+```
+
+try running it with -v:
+```
+$ conda install -v numpy
+Collecting package metadata (current_repodata.json): ...working... Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1123)'))': /pkgs/r/osx-64/current_repodata.json
+```
+(and the output will go on for a while).
+
+Or if you get an error like this when running git:
+```
+$ git clone https://github.com/idaholab/raven.git
+Cloning into 'raven'...
+fatal: unable to access 'https://github.com/idaholab/raven.git/': SSL certificate problem: self signed certificate in certificate chain
+```
+
+This can be caused by a corporate network or a virus scanner imposing it self between your computer and github or conda servers.  This can also be caused by someone trying to hack your computer, so make sure you figure out which it is.
+
+The certificate used can be found by using a command like:
+```
+openssl s_client -connect github.com:443
+```
+or
+```
+openssl s_client -connect repo.anaconda.com:443
+```
+
+## Getting certificate
+
+In order to remove these errors, the first thing you need to do is get the certificate to use.  The corporate IT department or the virus scanner vendor should provide this to you.
+
+If it is provided as a .crt file (for example CARoot.crt), it can be converted to a .pem file with the command like:
+```
+openssl x509 -inform der -in CARoot.crt -out CARoot.pem
+```
+
+Alternatively, the ```openssl s_client -connect``` command can be used to get the root certificate, but if someone is trying to hack your computer, this will work as well.
+
+## Using the certificate
+
+For conda, export the ```REQUESTS_CA_BUNDLE`` pointing to the pem file (example):
+```
+export REQUESTS_CA_BUNDLE=/home/fred/CARoot.pem
+```
+
+For git, set the sslCAInfo variable (example):
+```
+git config --global http.sslCAInfo /home/fred/CARoot.pem
+```
+
+(If you ever need to remove this, this will work:
+```
+git config --global --unset http.sslcainfo
+```
+)
+
+## How to make it easy to let people hack your computer by disabling SSL checking
+
+This removes SSL checking which will stop ssl checking errors from happening.
+
+These commands make it easy for anyone that can control the network you connect to to hack your computer, by disabling the ssl checking:
+
+```
+conda config --set ssl_verify false
+git config --global http.sslVerify false
+```
+
+To reenable ssl checking:
+
+```
+conda config --set ssl_verify true
+git config --global --unset http.sslVerify
+```
