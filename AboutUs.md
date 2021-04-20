@@ -15,6 +15,7 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * Joshua Cogliati
 * [Diego Mandelli](http://www.diegomandelli.com)
 * Congjian Wang 
+* Mohammad Abdo
 
 # Assessors
 * Aaron S. Epiney
