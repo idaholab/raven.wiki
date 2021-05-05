@@ -3,15 +3,11 @@ RAVEN follows the Chromium coding standard for Python code (see https://www.chro
 * Use 2 spaces for each indent level. 
 * Class names should start with a Capital letter. 
 * Other variables should be camelBack case. (The test system uses PEP 8 for variable naming.)
-* Private variables start with two underscores: __ 
-* Protected variables should start with one underscore: _ 
+* Private variables start with two underscores: `__` 
+* Protected variables should start with one underscore: `_` 
 * Function definitions should have at least one line of white-space afterwards. 
 * `except:` with no exception must never be used
-* In order to be compatible with Python 3.x releases, any Python 2.x code, must have:
-```python
-from __future__ import division, print_function, absolute_import
-```
-before any code.  (Importing unicode_literals is allowed as part of the import, but only should be used if it is useful.)
+
 * The so-called "wild importing" approach is FORBIDDEN, i.e. : 
 ```python
 from aModule import *
