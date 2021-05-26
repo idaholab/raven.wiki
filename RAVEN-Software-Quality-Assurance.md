@@ -11,7 +11,7 @@ and run (in your terminal) the building bash script:
 * _**./make_docs.sh**_ (prepend _bash.exe_ in Windows)
 
 
-All the following SQA documents are going to be generate and collected in a new folder called "_**sqa_built_documents**_" :
+All the following SQA documents are going to be generated and collected in a new folder called "_**sqa_built_documents**_" :
 
 * RAVEN and RAVEN Plug-ins Software Quality Assurance and Maintenance and Operations Plan PLN-5552
    * Project planning information
