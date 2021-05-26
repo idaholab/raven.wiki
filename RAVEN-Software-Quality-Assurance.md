@@ -8,7 +8,7 @@ In order to retrieve the RAVEN SQA documentation, navigate to the **raven** **sq
 * _**./raven/doc/sqa/**_
 and run (in your terminal) the building bash script:
 
-* _**./make_docs.sh**_ (prepend _bash.exe_ in Windwos)
+* _**./make_docs.sh**_ (prepend _bash.exe_ in Windows)
 
 
 All the following SQA documents are going to be generate and collected in a new folder called "_**sqa_built_documents**_" :
