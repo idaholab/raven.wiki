@@ -8,13 +8,10 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * [NRHES](https://art.inl.gov/hybridenergy/SitePages/Home.aspx): Nuclear-Renewable Hybrid Energy Systems
 
 # RAVEN core team
-
-* Cristian Rabiti (Project Manager)
-* [Andrea Alfonsi](http://www.andreaalfonsi.net) (Technical Lead)
+* [Diego Mandelli](http://www.diegomandelli.com) (Deputy Project Manager)
 * Congjian Wang (Deputy Technical Lead)
 * Paul Talbot 
 * Joshua Cogliati
-* [Diego Mandelli](http://www.diegomandelli.com)
 * Mohammad Abdo
 
 # Assessors
@@ -22,7 +19,8 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * Carlo Parisi
 
 # Former developers
-
+* Cristian Rabiti (Project Manager)
+* [Andrea Alfonsi](http://www.andreaalfonsi.net) (Technical Lead)
 * Daniel Maljovec 
 * Robert Kinoshita 
 * Sonat Sen
