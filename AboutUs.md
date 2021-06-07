@@ -13,6 +13,7 @@ The RAVEN development started in 2012 at the Idaho National Laboratory (INL). Th
 * Paul Talbot 
 * Joshua Cogliati
 * Mohammad Abdo
+* [Dylan McDowell](https://www.github.com/dylanjm)
 
 # Former leaders (2012-2021)
 * Cristian Rabiti (Project Manager)
