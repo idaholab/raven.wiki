@@ -1,5 +1,6 @@
 # Developer Information: 
 
+*  [Setting Up IDEs](https://github.com/idaholab/raven/wiki/RAVEN-Development-IDE-Setup)
 *  [Python Code coverage](https://hpcsc.inl.gov/ssl/RAVEN/python-coverage/) **(FOR INL EMPLOYEE ONLY)**
 *  [Doxygen](https://hpcsc.inl.gov/ssl/RAVEN/doxygen/index.html) **(FOR INL EMPLOYEE ONLY)**
 *  [Development Mailing List](https://groups.google.com/a/inl.gov/forum/#!forum/raven-devel)
