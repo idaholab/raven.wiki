@@ -17,6 +17,7 @@ Particular extensions vary from user to user, but the following are commonly use
 - Edit csv, by janisdd, for in-VS easy CSV viewing and editing
 
 ## Settings (json)
+You can edit the underlying settings.json file by using the Open Settings (JSON) command from the Command Palette (⇧⌘P)
 The following settings are commonly used, and can be added directly to the `settings.json` file either globally or for the RAVEN workspace:
 ```
     // RAVEN settings
