@@ -21,6 +21,30 @@ cd raven
 This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing).
 The installation instruction can be found: [RAVEN Plugins](Plugins)
 
+## SAWTOOTH
+Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
+```
+[~]> module load raven/2.0
+[~]> raven_framework raven_input.xml
+```
+If you want to install the latest raven devel branch, try to load raven/2.0 first: 
+```
+[~]> module load raven/2.0
+```
+Then try to set your own raven library name (FYI, you can not use raven_libraries since it is already used by module raven/2.0)
+```
+[~]> export RAVEN_LIBS_NAME=raven_libs
+```
+You can choose a different name to replace 'raven_libs', but you can not use 'raven_libraries' on sawtooth which is reserved for
+module raven/2.0. Now you can use establish_conda_env.sh script to install raven libraries, i.e., 
+```
+[~]> ./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/3.7/etc/profile.d/conda.sh
+```
+When the libraries got installed, you can build raven:
+```
+[~]> ./build_raven
+```
+
 ## LEMHI
 Lemhi does not yet have a `raven-devel` module, so the following should be loaded:
 ```
