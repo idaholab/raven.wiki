@@ -31,7 +31,7 @@ If you want to install the latest raven devel branch, try to load raven/2.0 firs
 ```
 [~]> module load raven/2.0
 ```
-Then try to set your own raven library name (FYI, you can not use raven_libraries since it is already used by module raven/2.0)
+Then try to set your own raven library name (FYI, you can not use "raven_libraries" as the library name since it is already used by module raven/2.0)
 ```
 [~]> export RAVEN_LIBS_NAME=raven_libs
 ```
