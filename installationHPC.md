@@ -22,12 +22,12 @@ This step is optional, and you need to contact the raven developers to obtain th
 The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ## SAWTOOTH
-Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
+### Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
 ```
 [~]> module load raven/2.0
 [~]> raven_framework raven_input.xml
 ```
-If you want to install the latest raven devel branch, try to load raven/2.0 first: 
+### If you want to install the latest raven devel branch, try to load raven/2.0 first: 
 ```
 [~]> module load raven/2.0
 ```
