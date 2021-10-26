@@ -14,12 +14,12 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
  * [Reporting an issue](contributing) 
 
 ## For external developers  
- * [Development guide](Developer_Information)
+ * [Development guide](https://github.com/idaholab/raven/wiki/Developer_Information)
  * [External Contribution](contributing)
  *  [SQA: How to be compliant with RAVEN SQA documentation for External Applications](external-plugin-SQA-requirements)
 
 ## For developers  
- * [Development guide](Developer_Information)
+ * [Development guide](../Developer_Information)
  * [Advanced installation methods](installationAdvanced)
 
 ## Documents 
