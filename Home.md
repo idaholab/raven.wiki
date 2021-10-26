@@ -19,7 +19,7 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
  *  [SQA: How to be compliant with RAVEN SQA documentation for External Applications](external-plugin-SQA-requirements)
 
 ## For developers  
- * [Development guide](../Developer_Information)
+ * [Development guide](Developer_Information)
  * [Advanced installation methods](installationAdvanced)
 
 ## Documents 
