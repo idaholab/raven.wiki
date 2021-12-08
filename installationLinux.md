@@ -7,7 +7,7 @@ The process for installing RAVEN Python libraries is detailed at the link below.
 In addition, RAVEN requires `git` and `g++`:
 * apt-get (Ubuntu) or dnf (Fedora)
 ```
-sudo apt-get install libtool git python3-dev swig g++
+sudo apt-get install libtool git python3-dev swig g++ virtualenv
 ```
 ```
 dnf install swig libtool gcc-c++ redhat-rpm-config python3-devel
