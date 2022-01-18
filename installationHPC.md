@@ -22,27 +22,36 @@ This step is optional, and you need to contact the raven developers to obtain th
 The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ## SAWTOOTH
-### Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
+
+### If you want to install the latest raven devel branch, try to load the following modules first: 
 ```
-[~]> module load raven/2.0
-[~]> raven_framework raven_input.xml
+[~]> module load python/3.7-anaconda-2019.10
+[~]> module load gcc/9.3.0-gcc-4.8.5-twls
 ```
-### If you want to install the latest raven devel branch, try to load raven/2.0 first: 
+Now you can use establish_conda_env.sh script to install raven libraries, i.e., 
 ```
-[~]> module load raven/2.0
-```
-Then try to set your own raven library name (FYI, you can not use "raven_libraries" as the library name since it is already used by module raven/2.0)
-```
-[~]> export RAVEN_LIBS_NAME=raven_libs
-```
-You can choose a different name to replace 'raven_libs', but you can not use 'raven_libraries' on sawtooth which is reserved for
-module raven/2.0. Now you can use establish_conda_env.sh script to install raven libraries, i.e., 
-```
-[~]> ./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/3.7/etc/profile.d/conda.sh
+[~]> ./scripts/establish_conda_env.sh --install
 ```
 When the libraries got installed, you can build raven:
 ```
 [~]> ./build_raven
+```
+
+### If you want to run qsub test on INL SAWTOOTH, please try to add the following lines in the <RunInfo> of your RAVEN XML input file:
+```
+  <RunInfo>
+    <NodeParameter>--hostfile</NodeParameter>
+    <clusterParameters>-P moose</clusterParameters>
+    <RemoteRunCommand>raven_ec_qsub_command.sh</RemoteRunCommand>
+  </RunInfo>
+```
+Also, please try to update the <clusterParameters> to your related PBS project name (http://hpcweb.inl.gov/home/pbs).
+
+### In addition, if you do not want to install latest RAVEN, you can try to load the RAVEN modules that are available on SAWTOOTH.
+Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
+```
+[~]> module load raven/2.0
+[~]> raven_framework raven_input.xml
 ```
 
 ## LEMHI
