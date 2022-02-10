@@ -9,8 +9,8 @@ See [Updating RAVEN](https://github.com/idaholab/raven/wiki/Updating-and-testing
 ### HPC Cluster 
 
 * If you want to run qsub test on HPC cluster, first you need to make sure RAVEN is installed correctly on the cluster, then
-you need to specify values for parameter ```<NodeParameter>``` and ```<RemoteRunCommand>``` inside <RunInfo> block. 
-Take INL SAWTOOTH for example, the <RunInfo> of your RAVEN XML input file will include the following specific information:
+you need to specify values for parameter ```<NodeParameter>``` and ```<RemoteRunCommand>``` inside ```<RunInfo>``` block. 
+Take INL SAWTOOTH for example, the ```<RunInfo>``` of your RAVEN XML input file will include the following specific information:
 ```
   <RunInfo>
     <NodeParameter>--hostfile</NodeParameter>
@@ -18,7 +18,7 @@ Take INL SAWTOOTH for example, the <RunInfo> of your RAVEN XML input file will i
     <RemoteRunCommand>raven_ec_qsub_command.sh</RemoteRunCommand>
   </RunInfo>
 ```
-Also, please try to update the <clusterParameters> to your related PBS project name (http://hpcweb.inl.gov/home/pbs).
+Also, please try to update the ```<clusterParameters>``` to your related PBS project name (http://hpcweb.inl.gov/home/pbs).
 The following is the example for raven_ec_qsub_command.sh that RAVEN is used for SAWTOOTH cluster
 ```
 #!/bin/bash
@@ -41,7 +41,7 @@ echo $COMMAND
 $COMMAND
 ```
 
-* If you have different libraries required by your applications, you can either update raven_ec_qsub_command.sh to load your libraries or create your own qsub command shell script and include it in the <RunInfo> block.
+* If you have different libraries required by your applications, you can either update raven_ec_qsub_command.sh to load your libraries or create your own qsub command shell script and include it in the ```<RunInfo>``` block.
 
 
 ### Any unix-based systems (e.g. Macintosh, MSYS, Linux)
