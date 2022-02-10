@@ -37,16 +37,6 @@ When the libraries got installed, you can build raven:
 [~]> ./build_raven
 ```
 
-### If you want to run qsub test on INL SAWTOOTH, please try to add the following lines in the <RunInfo> of your RAVEN XML input file:
-```
-  <RunInfo>
-    <NodeParameter>--hostfile</NodeParameter>
-    <clusterParameters>-P moose</clusterParameters>
-    <RemoteRunCommand>raven_ec_qsub_command.sh</RemoteRunCommand>
-  </RunInfo>
-```
-Also, please try to update the <clusterParameters> to your related PBS project name (http://hpcweb.inl.gov/home/pbs).
-
 ### In addition, if you do not want to install latest RAVEN, you can try to load the RAVEN modules that are available on SAWTOOTH.
 Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
 ```
