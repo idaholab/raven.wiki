@@ -5,6 +5,45 @@ See [Installation](https://github.com/idaholab/raven/wiki/intallationMain) for f
 See [Updating RAVEN](https://github.com/idaholab/raven/wiki/Updating-and-testing-RAVEN) for updating and testing RAVEN.
 
 ## Running
+
+### HPC Cluster 
+
+* If you want to run qsub test on HPC cluster, first you need to make sure RAVEN is installed correctly on the cluster, then
+you need to specify values for parameter ```<NodeParameter>``` and ```<RemoteRunCommand>``` inside <RunInfo> block. 
+Take INL SAWTOOTH for example, the <RunInfo> of your RAVEN XML input file will include the following specific information:
+```
+  <RunInfo>
+    <NodeParameter>--hostfile</NodeParameter>
+    <clusterParameters>-P moose</clusterParameters>
+    <RemoteRunCommand>raven_ec_qsub_command.sh</RemoteRunCommand>
+  </RunInfo>
+```
+Also, please try to update the <clusterParameters> to your related PBS project name (http://hpcweb.inl.gov/home/pbs).
+The following is the example for raven_ec_qsub_command.sh that RAVEN is used for SAWTOOTH cluster
+```
+#!/bin/bash
+
+
+if test -n "$PBS_O_WORKDIR"; then
+    echo Moving to working dir: ${PBS_O_WORKDIR}
+    cd $PBS_O_WORKDIR
+fi
+
+source /etc/profile.d/modules.sh
+echo RAVEN_FRAMEWORK_DIR $RAVEN_FRAMEWORK_DIR
+source $RAVEN_FRAMEWORK_DIR/../scripts/establish_conda_env.sh --load
+module load pbs openmpi
+
+which python
+which mpiexec
+echo ''
+echo $COMMAND
+$COMMAND
+```
+
+* If you have different libraries required by your applications, you can either update raven_ec_qsub_command.sh to load your libraries or create your own qsub command shell script and include it in the <RunInfo> block.
+
+
 ### Any unix-based systems (e.g. Macintosh, MSYS, Linux)
 Use:
 ```
