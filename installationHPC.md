@@ -54,17 +54,6 @@ The module `conda` location (as an argument when installing RAVEN libraries)
 ./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/anaconda3.7/etc/profile.d/conda.sh
 ```
 
-## FALCON
-The following module needs to be loaded:
-```
-[~]> module load raven-devel
-```
-The module `conda` location (as an argument when installing RAVEN libraries)
-```
-./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/Anaconda3-2019.10/etc/profile.d/conda.sh
-
-```
-
 ## Continuing Installation
 After the appropriate modules are loaded, continue with normal Linux installation instructions:
 
