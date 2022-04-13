@@ -68,7 +68,7 @@ Add the following to the global or workspace `launch.json` file under `configura
       "type": "python",
       "request": "launch",
       "python": "${command:python.interpreterPath}",
-      "program": "/Users/talbpw/projects/raven/framework/Driver.py",
+      "program": "/Users/talbpw/projects/raven/raven_framework.py",
 
       "cwd": "/Users/talbpw/projects/raven/tests/framework/ROM/TimeSeries/SyntheticHistory",
       "args": ["fourier.xml"],
