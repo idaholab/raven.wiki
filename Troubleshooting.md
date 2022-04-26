@@ -8,6 +8,11 @@ This will print to terminal a command that includes a listing of all the librari
 
 If library versions other than the specific tagged versions are installed, RAVEN will exit when run and complain of improper libraries for the version of RAVEN you are trying to run.
 
+# Not using bash
+
+Note that the RAVEN scripts are tested in bash, so if you are using zsh or tsch shells you will probably get strange errors.
+ 
+
 # Missing libraries
 
 If there are missing libraries, (for example if you get errors like ```ImportError: No module named sklearn```) then the [Installing RAVEN Libraries](Installing_RAVEN_Libraries) page should be used to try and fix the problem.
@@ -18,6 +23,7 @@ In the raven directory, the command:
 ./run_tests --library_report
 ```
 can be used to see which libraries are being used and which are missing.
+
 
 ## Missing sklearn in Mavericks
 
