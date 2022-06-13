@@ -26,7 +26,6 @@ The installation instruction can be found: [RAVEN Plugins](Plugins)
 ### If you want to install the latest raven devel branch, try to load the following modules first: 
 ```
 [~]> module load python/3.7-anaconda-2019.10
-[~]> module load gcc/9.3.0-gcc-4.8.5-twls
 ```
 Now you can use establish_conda_env.sh script to install raven libraries, i.e., 
 ```
@@ -47,11 +46,11 @@ Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and ra
 ## LEMHI
 Lemhi does not yet have a `raven-devel` module, so the following should be loaded:
 ```
-[~]> module load pbs python MVAPICH2
+[~]> module load openmpi python/3.7-mambaforge-2021-12-02
 ```
 The module `conda` location (as an argument when installing RAVEN libraries)
 ```
-./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/anaconda3.7/etc/profile.d/conda.sh
+./scripts/establish_conda_env.sh --install --conda-defs /apps/local/conda/mambaforge/etc/profile.d/conda.sh
 ```
 
 ## Continuing Installation
