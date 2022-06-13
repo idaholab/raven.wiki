@@ -32,7 +32,7 @@ fi
 source /etc/profile.d/modules.sh
 echo RAVEN_FRAMEWORK_DIR $RAVEN_FRAMEWORK_DIR
 source $RAVEN_FRAMEWORK_DIR/../scripts/establish_conda_env.sh --load
-module load pbs openmpi
+module load openmpi
 
 which python
 which mpiexec
