@@ -12,6 +12,7 @@ RAVEN (https://raven.inl.gov) is a flexible and multi-purpose uncertainty quanti
  * [Getting started](gettingStarted)
  * [CHANGE LOG - Releases](https://github.com/idaholab/raven/wiki/RAVEN-Time-Line)
  * [Reporting an issue](contributing) 
+ * [Trouble shooting](Troubleshooting)
 
 ## For external developers  
  * [Development guide](https://github.com/idaholab/raven/wiki/Developer_Information)
