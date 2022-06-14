@@ -1,3 +1,6 @@
+## October 2021: RAVEN Version 2.1 (https://github.com/idaholab/raven/releases)
+
+
 ## Current development
 The current development (main features and addressed defects) will be tracked in issue:
 * [#1225](https://github.com/idaholab/raven/issues/1225)
