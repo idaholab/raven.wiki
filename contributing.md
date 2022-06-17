@@ -1,3 +1,6 @@
+# Follow RAVEN Code Standards
+*  [RAVEN Code Standards](RAVEN-Code-Standards)
+
 # Bug and Development Reporting
 
 If you are a user and:
