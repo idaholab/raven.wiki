@@ -10,13 +10,17 @@ In addition, RAVEN requires `git` and `g++`:
 sudo apt-get install libtool git python3-dev swig g++ virtualenv
 ```
 ```
-dnf install swig libtool gcc-c++ redhat-rpm-config python3-devel
+dnf install swig libtool gcc-c++ redhat-rpm-config python3-devel git
 ```
 
 Optionally, if you want to be able to edit and rebuild the manual, you can install TEX Live and its related packages:
 ```
-[~/projects]> sudo apt-get install texlive-latex-base \
+sudo apt-get install texlive-latex-base \
 texlive-extra-utils texlive-latex-extra texlive-math-extra
+```
+or
+```
+dnf install texlive-scheme-full 
 ```
 
 ### Clone RAVEN
