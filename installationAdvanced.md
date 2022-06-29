@@ -1,6 +1,6 @@
 This page is for when the recommended methods of installation do not work.  Note that these are not regularly tested, so they probably will require some modification for the current version of RAVEN. Miniconda or PIP can be used to install the raven libraries and hints for using them are below.  [Easybuild](http://hpcugent.github.io/easybuild/) has also been used, but is only recommended if you are already using Easybuild for other software.
 
-#standard pip install
+# Standard PIP Install
 
 This is the standard changes needed for using a pip only install.
 
@@ -18,7 +18,7 @@ Add --skip-conda when running tests and with raven_framework
 ```
 
 
-#Finding commands for installation
+# Finding commands for installation
 
 RAVEN includes a script (that is used by establish_conda_env.sh) to find the commands needed for installati.n
 
@@ -48,7 +48,7 @@ A setup.cfg file can be created by running:
 python3 ./scripts/library_handler.py pip --action=setup.cfg > setup.cfg
 ```
 
-#Weakening or changing dependencies
+# Weakening or changing dependencies
 
 The dependencies are stored in the file dependencies.xml This can be modified to change the dependencies used (however, this may result in failures in RAVEN.
 
@@ -61,7 +61,7 @@ could be changed to:
 <scipy/>
 ```
 
-#installing without access to the internet
+# Installing without access to the internet
 
 The pip commands can be gotten from scripts/library_handler.py, and changed to just download on an internet connected computer, and then on the non-internet connected computer, the downloaded pip packages can be installed.
 
