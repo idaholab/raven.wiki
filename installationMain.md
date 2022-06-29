@@ -12,6 +12,7 @@ The streamlined installation process for Microsoft Windows, Apple OSX, and Ubunt
 There are 2 ways to clone RAVEN:
 * HTTPS procedure
 * SSH procedure
+
 The HTTP cloning procedure does require to execute the following command:
 ```
  git clone https://github.com/idaholab/raven.git
