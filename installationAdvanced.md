@@ -43,9 +43,13 @@ with example output:
 pip3 install  h5py==2.10.* numpy==1.18.* scipy==1.2.* scikit-learn==0.24.* pandas==1.1.* xarray==0.16.* netcdf4==1.5.* matplotlib==3.2.* statsmodels cloudpickle==1.6.* tensorflow==2.0.* pylint coverage lxml psutil importlib_metadata pyside2 ray[default]==1.9.* imageio==2.9.* xmlschema setuptools numpy-financial dill pyomo pyutilib
 ```
 
-A setup.cfg file can be created by running:
+Note that creating pip wheels is experimental.  A setup.cfg file can be created by running:
 ```
 python3 ./scripts/library_handler.py pip --action=setup.cfg > setup.cfg
+```
+After that a pip wheel can be created:
+```
+pip3 --verbose wheel .
 ```
 
 # Weakening or changing dependencies
