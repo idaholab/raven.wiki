@@ -78,7 +78,7 @@ _In PowerShell_:
 C:\projects\raven> bash.exe ./build_raven 
 ```
 In case the RAVEN libraries have been installed without the ```conda``` installation package, 
-In the event libraries have not been installed through conda (see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries) ), RAVEN needs to be built with the following option:
+(see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries) ), RAVEN needs to be built with the following option:
 
 _In GitBash_:
 ```posh
