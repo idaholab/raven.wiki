@@ -13,7 +13,7 @@ There are 2 ways to clone RAVEN:
 * HTTPS procedure
 * SSH procedure
 
-The HTTP cloning procedure does require to execute the following command:
+The HTTP cloning procedure uses the following clone command:
 ```
  git clone https://github.com/idaholab/raven.git
 ```
