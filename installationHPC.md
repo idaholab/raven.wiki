@@ -11,7 +11,7 @@ The process for any INL HPC system is as follows:
 ## Clone RAVEN
 Regardless of the HPC environment in which you want to install RAVEN, it should be cloned.
 
-NOTE that sometimes modules need to be loaded before cloning can occur (for example, `git` must be available).  Also note that git can only be used on the login node (such as lemhi1 or falcon1), not on the cluster compute nodes (if you are using hpc ondemand, you may need to ssh to the login node to run git commands that access github.)
+NOTE that sometimes modules need to be loaded before cloning can occur (for example, `git` must be available).  Also note that git can only be used on the login node (such as lemhi1 or sawtooth1), not on the cluster compute nodes (if you are using hpc ondemand, you may need to ssh to the login node to run git commands that access github.)
 ```bash
 git clone https://github.com/idaholab/raven.git
 cd raven
