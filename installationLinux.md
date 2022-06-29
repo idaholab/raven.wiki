@@ -32,8 +32,16 @@ Open a terminal window and cd into the folder where you want to install RAVEN (e
 [~/projects]> cd raven
 ```
 ### Install RAVEN Plugins (**ONLY IF YOU HAVE ACCESS TO PLUGINS**)
-This step is optional, and you need to contact the raven developers to obtain the access first. [Contact us](contributing).
+This step is optional, and you need to contact the raven developers to obtain the access first if you need non-open source plugins. [Contact us](contributing).
 The installation instruction can be found: [RAVEN Plugins](Plugins).
+
+### Install RAVEN libraries
+```
+cd raven
+./scripts/establish_conda_env.sh --install
+```
+The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
+
 
 ### Compiling RAVEN
 ```
