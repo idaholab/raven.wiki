@@ -25,8 +25,8 @@ Installation instructions: [RAVEN Plugins](Plugins)
 
 ### Install RAVEN libraries
 ```
-cd raven/scripts
-./establish_conda_env.sh --install
+cd raven
+./scripts/establish_conda_env.sh --install
 ```
 The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
 
