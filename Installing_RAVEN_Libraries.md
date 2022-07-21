@@ -81,8 +81,8 @@ Using conda and the establish_conda_env.sh script is recommend.  pip or apt-get 
 Library install:
 
 ```
-dnf install swig libtool gcc-c++ python3-devel \
- numpy h5py scipy python-scikit-learn python-matplotlib-qt4
+dnf install swig libtool gcc-c++ python3-devel conda \
+ numpy python3-h5py python3-scipy python-scikit-learn python3-matplotlib
 ```
 
 Tex install (to rebuild manual):
@@ -92,7 +92,16 @@ dnf install texlive texlive-subfigure texlive-stmaryrd \
   texlive-titlesec texlive-preprint texlive-placeins
 ```
 
+Add --conda-defs /etc/profile.d/conda.sh to the establish conda install. Example:
+```
+./scripts/establish_conda_env.sh --install --conda-defs /etc/profile.d/conda.sh
+```
+
+
+
 #### Ubuntu (14.4 or newer):
+
+Install miniconda from: https://docs.conda.io/en/latest/miniconda.html
 
 Library install:
 
