@@ -10,7 +10,7 @@ In addition, RAVEN requires `git` and `g++`:
 sudo apt-get install libtool git python3-dev swig g++ virtualenv
 ```
 ```
-dnf install swig libtool gcc-c++ redhat-rpm-config python3-devel git
+dnf install swig libtool gcc-c++ redhat-rpm-config python3-devel git conda
 ```
 
 Optionally, if you want to be able to edit and rebuild the manual, you can install TEX Live and its related packages:
