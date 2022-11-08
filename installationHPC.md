@@ -29,7 +29,7 @@ The installation instruction can be found: [RAVEN Plugins](Plugins)
 ```
 Now you can use establish_conda_env.sh script to install raven libraries, i.e., 
 ```
-[~]> ./scripts/establish_conda_env.sh --install
+[~]> ./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/3.7/etc/profile.d/conda.sh
 ```
 When the libraries got installed, you can build raven:
 ```
