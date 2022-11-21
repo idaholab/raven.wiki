@@ -154,6 +154,10 @@ If RAVEN runs in general are failing with errors regarding `Qt` and `Matplotlib`
 
 Depending on security settings, the python binary libraries might need to be signed on MacOS. If this is the problem, the .so files are created, but they cannot be loaded. A self signed certificate can be created by following instructions in https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html and then the name of it can be added to the .ravenrc file (for example: ```RAVEN_SIGNATURE = John Doe``` ) (The .ravenrc file is created in the raven directory when ```scripts/establish_conda_env.sh --install``` is run)  Then when build_raven is run it will sign the compiled binary files.
 
+# Conda version
+
+Currently (2022-Nov-21) our regression machines are running conda versions 4.8 to 4.12, other versions are not being tested with.
+
 # SSL Issues
 
 ## Network errors and diagnosis
