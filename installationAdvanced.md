@@ -17,6 +17,18 @@ Add --skip-conda when running tests and with raven_framework
 /run_tests --skip-conda
 ```
 
+# PIP release install
+
+On supported Python versions, RAVEN can experimentally be installed with pip:
+
+```
+pip install raven-framework
+```
+
+Also the plugins HERON and TEAL (as heron-ravenframework and teal-ravenframework) are available.
+
+Which version are supported can be seen by checking https://pypi.org/project/raven-framework/#files to see which we have provided files for.
+
 
 # Finding commands for installation
 
