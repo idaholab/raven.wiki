@@ -84,3 +84,50 @@ Once registered, new external models can be used in RAVEN by using the model sub
 
 ## Plugin Testing
 RAVEN supports some official plugins on a case-by-case basis for regression testing nightly against new RAVEN developments.  If you are interested in maintaining your plugin as an official RAVEN plugin, please contact us.
+
+## PIP plugins
+
+Some of the plugins are available via pip, including TEAL and HERON.  To make a plugin support pip installation, it must be able to be run without any PYTHONPATH manipulation. (That is, imports should be like `import TEAL.src.Amortization` or `from . import Amortization`)
+
+Also, a way to build the pip package should be provided.  Here are the TEAL files:
+
+setup.cfg
+```
+[metadata]
+name = teal-ravenframework
+version = 0.3
+description = TEAL plugin for RAVEN framework
+long_description = file: TEAL/README.md
+license_files = TEAL/LICENSE.txt TEAL/NOTICE.txt
+url = https://github.com/idaholab/TEAL
+
+[options]
+packages =
+    TEAL
+    TEAL/src
+python_requires = >=3.7
+
+install_requires =
+   raven_framework >=2.2rc1,<2.3
+   numpy-financial
+```
+
+pyproject.toml
+```
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+```
+
+MANIFEST.in
+```
+include TEAL/LICENSE.txt
+include TEAL/NOTICE.txt
+include TEAL/README.md
+```
+
+which can be used to build a TEAL package:
+```
+python3 -m pip install --upgrade build
+python3 -m build
+```
