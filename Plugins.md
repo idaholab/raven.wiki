@@ -126,7 +126,7 @@ include TEAL/NOTICE.txt
 include TEAL/README.md
 ```
 
-which can be used to build a TEAL package:
+which can be used to build a TEAL package (note that the TEAL repository needs to be in a subdirectory):
 ```
 python3 -m pip install --upgrade build
 python3 -m build
