@@ -40,17 +40,22 @@ This name will be stored to the file `raven/.ravenrc` and referred to each time 
 In the event `conda` cannot be used, some suggestions for operating systems are listed below.  To get the full list of libraries RAVEN needs to install, along with their specific versions, run the commands:
 ```bash
 cd raven
-python scripts/TestHarness/testers/RavenUtils.py --conda-install --linux
+python3 scripts/library_handler.py  --os linux conda
 ```
-replacing "--linux" with "windows" or "macosx" depending on your operating system, which will print to terminal the list of libraries that should be installed for RAVEN to run, along with specific tagged versions.  These libraries will need to be installed through a package manager such as `conda` or `pip`, or via the operating system tools listed below.  Note the library lists in the examples below are not exhaustive, but give an example of how the libraries can be installed.
+replacing "--linux" with "windows" or "macosx" depending on your operating system, which will print to terminal the list of libraries that should be installed for RAVEN to run, along with specific tagged versions.  In windows, use python instead of python3. These libraries will need to be installed through a package manager such as `conda` or `pip`, or via the operating system tools listed below.  Note the library lists in the examples below are not exhaustive, but give an example of how the libraries can be installed.
+
+Note that for a conda install, there are some libraries that need to be installed with pip, which can be generated with:
+```
+python3 scripts/library_handler.py  --os mac conda --action install --subset pip
+```
 
 Note that a pip install command can be generated with:
 ```bash
 cd raven
-python scripts/TestHarness/testers/RavenUtils.py --pip-install --linux
+python3 scripts/library_handler.py  --os linux pip
 ```
 
-In order for RAVEN to not use conda, the argument ```--skip-conda``` needs to be passed to the various raven commands including:
+In order for RAVEN to not use conda, the argument ```--skip-conda``` can be passed to the various raven commands including:
 ```
 ./build_raven --skip-conda
 ./run_tests --skip-conda
