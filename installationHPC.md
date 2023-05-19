@@ -35,6 +35,15 @@ When the libraries got installed, you can build raven:
 ```
 [~]> ./build_raven
 ```
+**Experimental Features:**
+- Use Mamba to install RAVEN which can accelerate the installation process:
+                            **./scripts/establish_conda_env.sh --mamba --conda-defs /apps/local/anaconda/3.7/etc/profile.d/conda.sh** 
+
+- Use “pip” to install RAVEN (https://pypi.org/project/raven-framework/) 
+                                    **pip install raven-framework**
+These should work on Linux, Mac OS and Windows.  After installation, the raven_framework command can be used to run raven.
+
+
 
 ### In addition, if you do not want to install latest RAVEN, you can try to load the RAVEN modules that are available on SAWTOOTH.
 Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
