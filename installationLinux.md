@@ -42,6 +42,13 @@ cd raven
 ```
 The `establish_conda_env.sh` process is maintained to provide the best libraries for each commit of RAVEN.  In the event libraries cannot be installed through conda, see [Installing RAVEN Libraries](https://github.com/idaholab/raven/wiki/Installing_RAVEN_Libraries).
 
+**Experimental Features:**
+- Use Mamba to install RAVEN which can accelerate the installation process:
+                            **./scripts/establish_conda_env.sh --mamba** 
+
+- Use “pip” to install RAVEN (https://pypi.org/project/raven-framework/) 
+                                    **pip install raven-framework**
+These should work on Linux, Mac OS and Windows.  After installation, the raven_framework command can be used to run raven.
 
 ### Compiling RAVEN
 ```
