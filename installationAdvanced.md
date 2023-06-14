@@ -2,7 +2,7 @@ This page is for when the recommended methods of installation do not work.  Note
 
 # Standard PIP Install
 
-This is the standard changes needed for using a pip only install.
+This is the standard changes needed for using a pip only install.  (Note that swig needs to be installed (either from a package manager or from https://www.swig.org/ )
 
 Changed the establish_conda_env.sh install command
 ```
@@ -32,7 +32,7 @@ Which version are supported can be seen by checking https://pypi.org/project/rav
 
 # Finding commands for installation
 
-RAVEN includes a script (that is used by establish_conda_env.sh) to find the commands needed for installati.n
+RAVEN includes a script (that is used by establish_conda_env.sh) to find the commands needed for installation.
 
 For example, to find the commands for conda, the following can be used:
 ```
