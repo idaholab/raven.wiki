@@ -14,6 +14,7 @@ For Windows systems perform the following:
     * Manually: Add the Git Bash in your PATH manually:
       ![Image: Add Git SCM Path](images/AddPathManually.png)
 * obtain the Microsoft's Build Tools for Visual Studio 2022 (in Tools for Visual Studio) from [here](https://www.visualstudio.com/downloads/). After downloading and running the Visual Studio installer, it will ask what features to install.  For building RAVEN, "Desktop development with C++" is needed at a minimum.  Installation of other Visual Studio features should be fine.
+     * ![build_tools_visual_studio](https://github.com/idaholab/raven/assets/7118148/c7006a81-f70e-4b58-b00e-e8b5fd4a8801)
 * install Miniconda (you can install Miniconda from https://conda.io/miniconda.html). CONDA must be added
 in the Windows PATH. The PATH can be updated in two different ways:
     * Automatic: Allow the Conda installer to update it for you:
