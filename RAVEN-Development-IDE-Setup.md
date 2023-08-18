@@ -28,9 +28,6 @@ The following settings are commonly used, and can be added directly to the `sett
     "editor.rulers": [100, 120],
     // navigation within code
     "breadcrumbs.enabled": true,
-    // set up python path -> FIXME change to your conda libs install location!
-    "python.pythonPath": "/Users/talbpw/anaconda3/envs/raven_libraries/bin/",
-    "python.defaultInterpreterPath": "/Users/talbpw/anaconda3/envs/raven_libraries/bin/",
     // python linting (automatic checking) to be compatible with RAVEN
     // C0103: naming conventions in RAVEN are different than PEP8 standard, so disable this
     // C0301: line too long, while we have suggestions we don't enforce this rule, so disable this
@@ -39,15 +36,13 @@ The following settings are commonly used, and can be added directly to the `sett
     // R0914: too many local variables, we don't enforce this
     // E0401: path unresolved, generally this is handled by the importing structure of RAVEN
     // see more at e.g. http://pylint-messages.wikidot.com/all-codes
-    "python.linting.pylintEnabled": true,
-    "python.linting.lintOnSave": true,
-    "python.linting.pylintArgs": [
+    "pylint.args": [
         "--disable=C0103,C0301,W0511,R0902,R0914,E0401",
-        "--indent-string='  '"
+        "--indent-string='  '",
+        "--indent-after-paren=2"
     ],
     "python.languageServer": "Pylance",
     "editor.tabSize": 2,
-    "python.linting.pylintUseMinimalCheckers": false,
     // associate XML and XSD as HTML files for the coloring and features
     "files.associations": {
         "*.xml": "html",
@@ -57,7 +52,6 @@ The following settings are commonly used, and can be added directly to the `sett
     "files.trimTrailingWhitespace": true,
     "files.insertFinalNewline": true,
 ```
-- NOTE: The user paths must be changed from `/Users/talbpw` to the corresponding path on your machine!
 
 ## Launch (json)
 VS Code allows launching python and using debugging tools. This allows us to set up launch configurations particularly for running RAVEN. 
