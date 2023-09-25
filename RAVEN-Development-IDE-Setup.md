@@ -63,10 +63,10 @@ Add the following to the global or workspace `launch.json` file under `configura
       "request": "launch",
       "python": "${command:python.interpreterPath}",
       "program": "/Users/talbpw/projects/raven/raven_framework.py",
-
-      "cwd": "/Users/talbpw/projects/raven/tests/framework/ROM/TimeSeries/SyntheticHistory",
-      "args": ["fourier.xml"],
-
+      // "cwd": "/Users/talbpw/projects/raven/tests/framework/ROM/TimeSeries/SyntheticHistory",
+      // "args": ["fourier.xml"],
+      "justMyCode": false,
+      "args": ["${file}"]
     },
 ```
 Then, by changing the `cwd` and `args` entries, different RAVEN inputs can be executed.
