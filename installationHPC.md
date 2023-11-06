@@ -53,14 +53,20 @@ Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and ra
 ```
 
 ## LEMHI
-Lemhi does not yet have a `raven-devel` module, so the following should be loaded:
+Lemhi now has a `raven` module that can be loaded into your HPC environment. **NOTE:** This may not be a cutting-edge version of RAVEN.
 ```
-[~]> module load openmpi python/3.7-mambaforge-2021-12-02
+[~]> module load raven
 ```
-The module `conda` location (as an argument when installing RAVEN libraries)
+This module also comes with RAVEN plugins: `HERON` and `TEAL`.
+
+Now to run raven on an input file, you will type the command:
+
 ```
-./scripts/establish_conda_env.sh --install --conda-defs /apps/local/conda/mambaforge/etc/profile.d/conda.sh
+[~]> raven_framework <raven_input.xml>
 ```
+
+**NOTE:** Ensure you do not already have a local conda environment called `raven_libraries` this will conflict with the module environment of the same name. 
+
 
 ## Continuing Installation
 After the appropriate modules are loaded, continue with normal Linux installation instructions:
