@@ -25,11 +25,11 @@ The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ### If you want to install the latest raven devel branch, try to load the following modules first: 
 ```
-[~]> module load python/3.7-anaconda-2019.10
+[~]> module load python/3.10-mambaforge-2023-10-21
 ```
 Now you can use establish_conda_env.sh script to install raven libraries, i.e., 
 ```
-[~]> ./scripts/establish_conda_env.sh --install --conda-defs /apps/local/anaconda/3.7/etc/profile.d/conda.sh
+[~]> ./scripts/establish_conda_env.sh --install --conda-defs /apps/local/mambaforge/etc/profile.d/conda.sh
 ```
 When the libraries got installed, you can build raven:
 ```
@@ -37,20 +37,13 @@ When the libraries got installed, you can build raven:
 ```
 **Experimental Features:**
 - Use Mamba to install RAVEN which can accelerate the installation process:
-                            **./scripts/establish_conda_env.sh --mamba --conda-defs /apps/local/anaconda/3.7/etc/profile.d/conda.sh** 
+                            **./scripts/establish_conda_env.sh --mamba --conda-defs /apps/local/mambaforge/etc/profile.d/conda.sh** 
 
 - Use “pip” to install RAVEN (https://pypi.org/project/raven-framework/) 
                                     **pip install raven-framework**
 These should work on Linux, Mac OS and Windows.  After installation, the raven_framework command can be used to run raven.
 
 
-
-### In addition, if you do not want to install latest RAVEN, you can try to load the RAVEN modules that are available on SAWTOOTH.
-Two tagged versions of RAVEN have been installed on sawtooth, i.e., raven and raven/2.0, the users can directly load these raven modules:
-```
-[~]> module load raven/2.0
-[~]> raven_framework raven_input.xml
-```
 
 ## LEMHI
 Lemhi now has a `raven` module that can be loaded into your HPC environment. **NOTE:** This may not be a cutting-edge version of RAVEN.
