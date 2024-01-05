@@ -72,3 +72,30 @@ Add the following to the global or workspace `launch.json` file under `configura
 Then, by changing the `cwd` and `args` entries, different RAVEN inputs can be executed.
 
 - NOTE: The user paths must be changed from `/Users/talbpw` to the corresponding path on your machine!
+
+## Remote-SSH to INL HPC on VS Code
+
+You can set up your local VS Code to ssh into Sawtooth HPC (or other clusters) and have access to files + create new terminals.
+
+1. Download the `Remote-SSH` extension from Microsoft in the VS Code Extensions Marketplace (`CTRL`+`SHIFT`+`X`).
+2. In your *local* PC (not HPC), find your `C:/Users/<your_user_name/.ssh` directory (or somewhere equivalent on MAC/Linux)
+3. Open or create a `config.sh` file in that folder
+4. Copy and Paste the following block into that file (I found these instructions in [the INL MOOSE docs](https://mooseframework.inl.gov/releases/moose/2021-05-18/help/inl/hpc_remote.html#ssh-config)) :
+   ```bash
+    ## HPC Entry Point
+    Host hpclogin hpclogin.inl.gov
+      Hostname hpclogin.inl.gov
+      DynamicForward 5555
+
+    ## Forwarding
+    Host sawtooth1 sawtooth2 lemhi1 lemhi2 rod hoodoo1 viz1
+      ProxyJump hpclogin
+   ```
+5. Now open a new remote-ssh session on VS Code:
+   -  `CTRL`+`SHIFT`+`P`
+   -  Type and click on `Remote-SSH:Connect to Host`
+   -  Type in `<your_user_name_lowercase>@sawtooth1` (it'll ask for your INL HPC password) (this could also be some other cluster such as lemhi1)
+   -  Might ask for platform (it should be `Linux`)
+6. A new VS Code Window should open up connected to Sawtooth!
+   -  You can open a folder within your Sawtooth HPC directory, may ask for password again
+   -  You can also open new Terminal nodes from VS Code now
