@@ -158,6 +158,22 @@ Depending on security settings, the python binary libraries might need to be sig
 
 Currently (2022-Nov-21) our regression machines are running conda versions 4.8 to 4.12, other versions are not being tested with.
 
+# Library issues with Conda on Linux
+
+If there is an error like:
+
+ImportError: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.29' not found (required by /home/fred/miniconda3/envs/raven_libraries/lib/python3.10/site-packages/pandas/_libs/window/aggregations.cpython-310-x86_64-linux-gnu.so)
+
+
+this is caused by libraries installed by conda not finding the correct conda installed libraries.  In Linux this can be fixed by setting the `LD_LIBRARY_PATH` variable.  Example (adjust the directory to match your system):
+```
+export LD_LIBRARY_PATH=/home/fred/miniconda3/envs/raven_libraries/lib/
+```
+or if the LD_LIBRARY_PATH is already defined:
+```
+LD_LIBRARY_PATH="/home/fred/miniconda3/envs/raven_libraries/lib/:$LD_LIBRARY_PATH"
+```
+
 # SSL Issues
 
 ## Network errors and diagnosis
