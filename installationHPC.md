@@ -68,6 +68,21 @@ After the appropriate modules are loaded, continue with normal Linux installatio
 
 
 ----------
+# Installing RAVEN as an administrator
+
+Note, that if you are installing RAVEN as an administrator, do not use the default raven libraries name (this will complicate other people using the default name).
+
+Either set the name with an environment variable before running establish_conda_env.sh:
+```
+export RAVEN_LIBS_NAME=raven_libraries_hpc_raven_2_1
+```
+or edit the .ravenrc file (note that will require establish_conda_evn.sh to be rerun:
+```
+RAVEN_LIBS_NAME = raven_libraries_hpc_raven_2_1
+```
+
+(This technique can also be used if multiple versions of RAVEN need to be installed.)
+
 # General HPC
 
 In general RAVEN needs:
