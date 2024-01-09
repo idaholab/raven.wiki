@@ -1,4 +1,4 @@
-This page is for when the recommended methods of installation do not work.  Note that these are not regularly tested, so they probably will require some modification for the current version of RAVEN. Miniconda or PIP can be used to install the raven libraries and hints for using them are below.  [Easybuild](http://hpcugent.github.io/easybuild/) has also been used, but is only recommended if you are already using Easybuild for other software.
+This page is for when the recommended methods of installation do not work.  Also see [[Troubleshooting]]. Note that these are not regularly tested, so they probably will require some modification for the current version of RAVEN. Miniconda or PIP can be used to install the raven libraries and hints for using them are below.  [Easybuild](http://hpcugent.github.io/easybuild/) has also been used, but is only recommended if you are already using Easybuild for other software.
 
 # Standard PIP Install
 
