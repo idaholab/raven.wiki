@@ -266,3 +266,9 @@ To reenable ssl checking:
 conda config --set ssl_verify true
 git config --global --unset http.sslVerify
 ```
+
+To temporarily disable ssl checking for pip, use:
+```
+pip install --trusted-host pypi.org
+```
+followed by the rest of the pip install command.
