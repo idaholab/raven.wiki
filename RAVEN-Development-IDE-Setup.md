@@ -28,6 +28,9 @@ The following settings are commonly used, and can be added directly to the `sett
     "editor.rulers": [100, 120],
     // navigation within code
     "breadcrumbs.enabled": true,
+    // set the python path
+    "python.pythonPath": "/Users/wangc/miniconda3/envs/raven_libraries/bin/",
+    "python.defaultInterpreterPath": "/Users/wangc/miniconda3/envs/raven_libraries/bin/",
     // python linting (automatic checking) to be compatible with RAVEN
     // C0103: naming conventions in RAVEN are different than PEP8 standard, so disable this
     // C0301: line too long, while we have suggestions we don't enforce this rule, so disable this
