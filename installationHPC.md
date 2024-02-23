@@ -35,7 +35,28 @@ When the libraries got installed, you can build raven:
 ```
 [~]> ./build_raven
 ```
-**Experimental Features:**
+
+### ImportError for libstdc++.so.6
+
+```
+ImportError: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.29' not found
+```
+
+Users can try:
+
+```
+export  LD_LIBRARY_PATH=/path/to/miniconda3/envs/raven_libraries/lib
+```
+
+Note, if you have a LD_LIBRARY_PATH already defined, then you probably would instead need to use:
+
+```
+export LD_LIBRARY_PATH="/path/to/miniconda3/envs/raven_libraries/lib:$LD_LIBRARY_PATH"
+```
+
+so that it inserts the path instead of creating it.
+
+### **Experimental Features:**
 - Use Mamba to install RAVEN which can accelerate the installation process:
                             **./scripts/establish_conda_env.sh --mamba --conda-defs /apps/local/mambaforge/etc/profile.d/conda.sh** 
 
