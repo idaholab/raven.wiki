@@ -22,10 +22,12 @@ These plugin repositories are available without restriction to RAVEN users:
  - `SR2ML` module: https://github.com/idaholab/SR2ML, provides safety, risk and reliability analysis tools.
  - `LOGOS` module: https://github.com/idaholab/LOGOS, provides computational capabilities to optimize plant resources such as maintenance optimization and optimal component replacement schedule by using state-of-the-art discrete optimization methods.
  - `FARM` module: https://github.com/Argonne-National-Laboratory/FARM, is designed to solve the supervisory control problem in Integrated Energy System (IES) project. FARM utilizes the linear state-space representation (A,B,C matrices) of a model to predict the system state and output in the future time steps, and adjust the actuation variable to avoid the violation of implicit thermal mechanical constraints.
+ - `BayCal` module: https://github.com/idaholab/BayCal, is arming at inversely quantifying the uncertainties associated with simulation model parameters based on available experiment data. BayCal trys to resolve two critical issues existing in the Bayesian inference: 1) high-dimensional experimental data (such as time series observations at multiple locations), 2) expensive computational simulations. These issues have been studied and resolved in literature, but there is not yet a complete toolkit to resolve these issues in an efficient and automatic way. BayCal automatizes the process by coupling with RAVEN, utilizes artificial intelligence algorithms to automatically construct surrogate models for the expensive computational simulations and dimensionality reduction techniques to significantly reduce the number of simulations for convergence.
+
 ### On INL HPCGitlab
 Access to these plugin repositories requires an open connection to HPCGitlab; if you want to get access to these Plugins, please [Contact us](contributing).
  - `SRAW` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/SRAW.git, System Risk Analysis Workflows.
- - `BayesianCalibration` module: https://hpcgitlab.hpc.inl.gov/RAVEN_PLUGINS/BayesianCalibration.git, Bayesian Calibration tools. 
+ 
 
 ## Registration and Installation
 To register a plugin with RAVEN and make its components accessible, run the script 
