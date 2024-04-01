@@ -138,3 +138,12 @@ for child in paramInput.subparts:
     metricType = child.parameterValues['type']
     metricText = child.value
 ```
+
+## LaTeX descr
+
+For some of the classes, the descr parameter is used to automatically generate LaTeX documentation.  See `ravenframework/Optimizers/acquisitionFunctions/ProbabilityOfImprovement.py` for example.  Note that `doc/user_manual/generate_docs.sh` needs to be manually run to do this. Also note that `_` are automatically escaped, but if the `_` is followed by a `{` it is not escaped (example `l_{2}` can be used to get a subscript).
+
+```python
+    specs.addSub(InputData.parameterInputFactory('epsilon', contentType=InputTypes.FloatType,
+                                                 descr=r"""$\epsilon_{0} is the minimum value""")
+```
