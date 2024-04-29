@@ -7,6 +7,7 @@ Table of Contents
 1. [Installation](#registration-and-installation)
 1. [Usage](#using-the-plugin-in-raven)
 1. [Plugin Testing](#plugin-testing)
+1. [PIP plugins](#pip-plugins)
 
 ## Introduction
 RAVEN users commonly develop sophisticated workflows with complex physics models while doing their analyses. While RAVEN doesn't provide storage for workflows and physics, these can be associated to RAVEN by the use of plugins.  Official plugins are supported through RAVEN regression testing.
