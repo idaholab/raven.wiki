@@ -145,3 +145,22 @@ console_scripts =
 ```
 
 This would create a script named `heron` that calls the `main` function in `HERON/src/main.py`
+
+### Upload the distribution archives (https://packaging.python.org/en/latest/tutorials/packaging-projects/)
+
+```
+python3 -m pip install --upgrade twine
+python3 -m twine upload --repository testpypi dist/*
+```
+
+### Installing and testing your newly uploaded package
+
+```
+pip install --extra-index-url  https://test.pypi.org/simple/ teal-ravenframework==0.3
+```
+
+### Upload the distribution to PYPI
+
+```
+python3 -m twine upload dist/*
+```
