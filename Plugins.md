@@ -133,3 +133,15 @@ which can be used to build a TEAL package (note that the TEAL repository needs t
 python3 -m pip install --upgrade build
 python3 -m build
 ```
+
+### Pip Plugins with a command
+
+Note that if you want to have pip install a command, something like the following can be added to the setup.cfg:
+
+```
+[options.entry_points]
+console_scripts =
+   heron = HERON.src.main:main
+```
+
+This would create a script named `heron` that calls the `main` function in `HERON/src/main.py`
