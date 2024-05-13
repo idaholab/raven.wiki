@@ -475,11 +475,14 @@ You can put the target excel file in any folders. For example, under ~/projects/
 ```
 
 ## Step 3: Add one line to the config file under .git folder:
+```
 [diff "exceldiff"]
    command = Python ~/projects/raven/scripts/Excel_diff.py
+```
 
 ## Step 4: Add the “.gitattributes” files in the testing folder that include the following information.
 
+```
 *.xla diff=exceldiff
 *.xlam diff=exceldiff
 *.xls diff=exceldiff
@@ -489,6 +492,7 @@ You can put the target excel file in any folders. For example, under ~/projects/
 *.xlt diff=exceldiff
 *.xltm diff=exceldiff
 *.xltx diff=exceldiff
+```
 
 ## Step 5: Version control of your excel files
 
