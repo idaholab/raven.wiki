@@ -452,13 +452,13 @@ python library_handler.py conda --action install
 
 - GPLv3 software cannot be included in Apache projects. The licenses are incompatible in one direction only, and it is a result of ASF's licensing philosophy and the GPLv3 authors' interpretation of copyright law. (More details can be found: https://www.apache.org/licenses/GPL-compatibility.html)
 
-# Custom Diff and Version Control for an Excel File
+# Custom Diff and Version Control for an Excel Tool
 
 In ~/projects/raven/scripts, there is a file named "Excel_diff.py" that can compare the two different excel files for version control. To execute this python file and perform diff for different versions of the excel, please follow the instruction below after you have installed Raven successfully:
 
 ## Step 1: Install Xlwings inside the python package
 
-[~]> pip install Xlwings 
+[~]> pip install xlwings 
 
 ## Step 2: Put the target excel file under your local repository
 
