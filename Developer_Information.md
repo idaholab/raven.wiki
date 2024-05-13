@@ -468,7 +468,7 @@ You can put the target excel file in any folders. For example, under ~/projects/
 [~]> cd projects/
 ```
 ```
-[~/projects]> mkdir Name_of_your_folder
+[~/projects]> mkdir <Name_of_your_folder>
 ```
 ```
 [~/projects/Name_of_your_folder]> git init 
@@ -512,11 +512,19 @@ Check the status of the git and make sure there are changes to the file
 Run diff for your excel file
 
 ```
-[~/projects/Name_of_your_folder]> git diff Name_of_your_excel_file
+[~/projects/Name_of_your_folder]> git diff <Name_of_your_excel_file>
 ```
 
-Check the "Diff_Results.txt" in the same folder
+Check the "Diff_Results.txt" in the same folder. The outputs (Diff_Results.txt) show the difference between the two different versions of the excel if you made some changes. You will need to review the changes row by row and see if you agree. If yes, you would need to perform the following actions.
 
+```
+[~/projects/Name_of_your_folder]>git add <Name_of_your_excel_file>
+[~/projects/Name_of_your_folder]>git git commit -m "adding text over here"
+```
+The committed text would be saved in the log file under git repository. If you do not agree with the changes, you would need to do the following actions to remove the changes and back to the original version.
+```
+[~/projects/Name_of_your_folder]>git restore <Name_of_your_excel_file>
+```
 [2] In the different branches
 
 Create a new branch
@@ -530,8 +538,19 @@ Switch to the "new" branch from "master" branch
 Open an excel to make changes. Then save and close the file.
 git add and commit the changes
 ```
-[~/projects/Name_of_your_folder]>git add "Name_of_your_excel_file"
-[~/projects/Name_of_your_folder]>git git commit -m "adding text over here"
+[~/projects/Name_of_your_folder]>git add <Name_of_your_excel_file>
+[~/projects/Name_of_your_folder]>git commit -m "adding text over here"
 ```
 Diff the excels in different branches
+```
 [~/projects/Name_of_your_folder] git diff master…HEAD
+```
+Check the "Diff_Results.txt" in the current branch. The outputs (Diff_Results.txt) show the difference between the two different versions of the excel if you made some changes. You will need to review the changes row by row and see if you agree. If yes, you would need to perform the following actions to merge the branches
+```
+[~/projects/Name_of_your_folder]>git checkout master
+[~/projects/Name_of_your_folder]>git merge new
+```
+If you do not agree with the changes, you can remove the new branch.
+```
+[~/projects/Name_of_your_folder]>git branch --delete new
+```
