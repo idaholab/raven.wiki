@@ -454,7 +454,7 @@ python library_handler.py conda --action install
 
 # Diff Two Different Excel Files
 
-In ~/projects/raven/scripts, there is a file named "Excel_diff.py" that can compare the two different excel files for version control. To execute this python file and perform diff for different versions of the excel. Please follow the instruction below after you have installed Raven successfully:
+In ~/projects/raven/scripts, there is a file named "Excel_diff.py" that can compare the two different excel files for version control. To execute this python file and perform diff for different versions of the excel, please follow the instruction below after you have installed Raven successfully:
 
 ## Step 1: Install Xlwings inside the python package
 
