@@ -451,3 +451,83 @@ python library_handler.py conda --action install
 ## Conflict of Dependencies License
 
 - GPLv3 software cannot be included in Apache projects. The licenses are incompatible in one direction only, and it is a result of ASF's licensing philosophy and the GPLv3 authors' interpretation of copyright law. (More details can be found: https://www.apache.org/licenses/GPL-compatibility.html)
+
+# Diff Two Different Excel Files
+
+In ~/projects/raven/scripts, there is a file named "Excel_diff.py" that can compare the two different excel files for version control. To execute this python file and perform diff for different versions of the excel. Please follow the instruction below after you have installed Raven successfully:
+
+## Step 1: Install Xlwings inside the python package
+
+[~]> pip install Xlwings 
+
+## Step 2: Put the target excel file under your local repository
+
+You can put the target excel file in any folders. For example, under ~/projects/Name_of_your_folder
+
+```
+[~]> cd projects/
+```
+```
+[~/projects]> mkdir Name_of_your_folder
+```
+```
+[~/projects/Name_of_your_folder]> git init 
+```
+
+## Step 3: Add one line to the config file under .git folder:
+[diff "exceldiff"]
+   command = Python ~/projects/raven/scripts/Excel_diff.py
+
+## Step 4: Add the “.gitattributes” files in the testing folder that include the following information.
+
+*.xla diff=exceldiff
+*.xlam diff=exceldiff
+*.xls diff=exceldiff
+*.xlsb diff=exceldiff
+*.xlsm diff=exceldiff
+*.xlsx diff=exceldiff
+*.xlt diff=exceldiff
+*.xltm diff=exceldiff
+*.xltx diff=exceldiff
+
+## Step 5: Version control of your excel files
+
+You must close the excel file before executing the "git diff"
+   
+There are two ways for the version control. The first is to compare the excel files in the same branch [1] while the other condition is to compare the excel files in the different branches [2]. Please follow the instructions bellow to diff the two excel files: 
+
+[1] In the same branch
+
+Make changes, save and close the target excel file
+
+Check the status of the git and make sure there are changes to the file
+
+```
+[~/projects/Name_of_your_folder]> git status 
+```
+Run diff for your excel file
+
+```
+[~/projects/Name_of_your_folder]> git diff Name_of_your_excel_file
+```
+
+Check the "Diff_Results.txt" in the same folder
+
+[2] In the different branches
+
+Create a new branch
+```
+[~/projects/Name_of_your_folder]> git branch new
+```
+Switch to the "new" branch from "master" branch
+```
+[~/projects/Name_of_your_folder]>git checkout new
+```
+Open an excel to make changes. Then save and close the file.
+git add and commit the changes
+```
+[~/projects/Name_of_your_folder]>git add "Name_of_your_excel_file"
+[~/projects/Name_of_your_folder]>git git commit -m "adding text over here"
+```
+Diff the excels in different branches
+[~/projects/Name_of_your_folder] git diff master…HEAD
