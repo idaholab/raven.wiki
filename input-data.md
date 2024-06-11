@@ -147,3 +147,13 @@ For some of the classes, the descr parameter is used to automatically generate L
     specs.addSub(InputData.parameterInputFactory('epsilon', contentType=InputTypes.FloatType,
                                                  descr=r"""$\epsilon_{0} is the minimum value""")
 ```
+
+## Custom Arbitrary Input
+
+It is possible to allow a ParameterInput instance to collect undefined inputs; that is, input whose contents and structure is not known before run time. To do this, set the `strictMode` parameter when defining the spec to `False`.
+
+When a ParameterInput node has `strictMode` set to False, any hierarchal input that is not defined specifically in the spec will be saved as a list of input tree elements (specifically, `raven.utils.TreeStructure.InputNode` instances). Each of these may have an arbitrary number of sub-elements, attributes, text, and so on. When read in, these are stored on the ParameterInput in an attribute called `additionalInput`, which is a list of the InputNode instances.
+
+By default, the spec does not take any action on the `additionalInput` entries. The developer can pass these instances to custom code, parse information from them, etc.
+
+For example, see within the unit test for the InputSpec, located at `raven/tests/framework/unit_tests/testInputData.py`. In that example, node `<B>` has strict mode disabled, and so stores each of the subnodes of `<B>` as InputNode instances in the `B.additionalInput` list.
