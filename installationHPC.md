@@ -25,15 +25,15 @@ The installation instruction can be found: [RAVEN Plugins](Plugins)
 
 ### If you want to install the latest raven devel branch, try to load the following modules first: 
 ```
-[~]> module load python/3.10-mambaforge-2023-10-21
+module load python/3.10-mambaforge-2023-10-21
 ```
 Now you can use establish_conda_env.sh script to install raven libraries, i.e., 
 ```
-[~]> ./scripts/establish_conda_env.sh --install --conda-defs /apps/local/mambaforge/etc/profile.d/conda.sh
+./scripts/establish_conda_env.sh --install --conda-defs /apps/local/mambaforge/etc/profile.d/conda.sh
 ```
 When the libraries got installed, you can build raven:
 ```
-[~]> ./build_raven
+./build_raven
 ```
 
 ### ImportError for libstdc++.so.6
@@ -69,14 +69,14 @@ These should work on Linux, Mac OS and Windows.  After installation, the raven_f
 ## LEMHI
 Lemhi now has a `raven` module that can be loaded into your HPC environment. **NOTE:** This may not be a cutting-edge version of RAVEN.
 ```
-[~]> module load raven
+module load raven
 ```
 This module also comes with RAVEN plugins: `HERON` and `TEAL`.
 
 Now to run raven on an input file, you will type the command:
 
 ```
-[~]> raven_framework <raven_input.xml>
+raven_framework <raven_input.xml>
 ```
 
 **NOTE:** Ensure you do not already have a local conda environment called `raven_libraries` this will conflict with the module environment of the same name. 
