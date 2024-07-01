@@ -272,3 +272,7 @@ To temporarily disable ssl checking for pip, use:
 pip install --trusted-host pypi.org
 ```
 followed by the rest of the pip install command.
+
+## SSL issues at INL
+
+If you encounter SSL certificate issues at INL, see https://servicenow.inl.gov/ess?id=kb_article_view&sys_kb_id=382baf5593de8a10c36eb7986cba1080
