@@ -28,6 +28,8 @@ SSH key has been created, to clone RAVEN the following command should be execute
 # Problems?
 Try common solutions to problems found on our [Troubleshooting](https://github.com/idaholab/raven/wiki/Troubleshooting) page.
 
+Note that INL users with SSL problems should see: https://servicenow.inl.gov/ess?id=kb_article_view&sys_kb_id=382baf5593de8a10c36eb7986cba1080
+
 # Compile docs
 In order to compile the RAVEN docs perform the following:
 ```
