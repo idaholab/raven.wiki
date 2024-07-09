@@ -31,8 +31,8 @@ in the Windows PATH. The PATH can be updated in two different ways:
 
 ```posh
 C:\projects> export REQUESTS_CA_BUNDLE=C:\\path\\to\\CAINLROOT_B64.crt 
-C:\projects> export SSL_CERT_FILE=/path/to/CAINLROOT_B64.crt
-C:\projects> git config --global http.sslcainfo /path/to/CAINLROOT_B64.crt
+C:\projects> export SSL_CERT_FILE=C:\\path\\to\\CAINLROOT_B64.crt 
+C:\projects> git config --global http.sslcainfo C:\\path\\to\\CAINLROOT_B64.crt  
 ``` 
 
 ## Clone RAVEN
