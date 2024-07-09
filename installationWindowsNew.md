@@ -24,6 +24,17 @@ in the Windows PATH. The PATH can be updated in two different ways:
     * Manually: Add the Git Bash in your PATH manually:
       ![Image: Add Conda Path](images/AddPathManually.png)
 
+## Resolve SSL errors caused by INL Zscaler before install RAVEN (Only for INL machines) 
+
+* Download https://certstore.inl.gov/pki/CAINLROOT_B64.crt 
+* Configure `conda` and `git` to trust INL's certificate authority. Open the ```GitBash``` (or Windows PowerShell) and cd into the folder where you want to install RAVEN (e.g., projects)
+
+```posh
+C:\projects> export REQUESTS_CA_BUNDLE=C:\\path\\to\\CAINLROOT_B64.crt 
+C:\projects> export SSL_CERT_FILE=/path/to/CAINLROOT_B64.crt
+C:\projects> git config --global http.sslcainfo /path/to/CAINLROOT_B64.crt
+``` 
+
 ## Clone RAVEN
 Open the ```GitBash``` (or Windows PowerShell) and cd into the folder where you want to install RAVEN (e.g., projects)
 ```posh
@@ -31,9 +42,32 @@ C:\projects> cd projects
 C:\projects> git clone https://github.com/idaholab/raven.git
 C:\projects> cd raven
 ```
-## Install RAVEN Plugins (**ONLY IF YOU NEED ACCESS TO PLUGINS**)
+## (Optional) Install RAVEN Plugins (**ONLY IF YOU NEED ACCESS TO PLUGINS**)
 This step is optional, and you need to contact the raven developers to obtain the access first if you need any non-open source plugins. [Contact us](contributing)
 The installation instruction can be found: [RAVEN Plugins](Plugins)
+
+---------
+# __Method 1__: Install RAVEN package (release version) through pip
+
+This is the simplest way to install RAVEN.
+
+```posh
+C:\projects> conda create -n raven_libraries python=3.10
+C:\projects> conda activate raven_libraries
+C:\projects> pip install raven-framework
+``` 
+
+Once installed, `raven_framework` will be available in your system path, and you can run any raven tests under folder `raven/tests/framework/`, for example:
+
+```posh
+C:\projects> raven_framework  raven/tests/framework/test_LHS_Sampler.xml
+```  
+
+---------
+# __Method 2__: Install RAVEN from source through conda
+
+If you would like to make contributions to RAVEN or you would like to get the latest RAVEN updates, you can using the
+following steps to compile and build RAVEN from source:  
 
 ## Compile and Build RAVEN
 ### Installing Python libraries
