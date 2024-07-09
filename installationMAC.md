@@ -24,19 +24,44 @@ Replace `/path/to/` to the actual path where `CAINLROOT_B64.crt` locates.
 
 ### Clone RAVEN
 Open a terminal window and cd into the folder where you want to install RAVEN (e.g., projects)
-```
+
+```posh
 [~]> mkdir projects
 [~]> cd projects
 [~/projects]> git clone https://github.com/idaholab/raven.git
 [~/projects]> cd raven
-
-
 ```
-### Install RAVEN Plugins
+
+### (Optional) Install RAVEN Plugins
 This step is optional, and you may need to contact plugin developers to obtain the access first to non-open source plugins. [Contact us](contributing)
 Installation instructions: [RAVEN Plugins](Plugins)
 
-### Install RAVEN libraries
+# Install RAVEN
+
+---------
+## __Method 1__: Install RAVEN package (release version) through pip
+
+This is the simplest way to install RAVEN.
+
+```posh
+[~/projects]> conda create -n raven_libraries python=3.10
+[~/projects]> conda activate raven_libraries
+[~/projects]> pip install raven-framework
+``` 
+
+Once installed, `raven_framework` will be available in your system path, and you can run any raven tests under folder `raven/tests/framework/`, for example:
+
+```posh
+[~/projects]> raven_framework  /path/to/raven/tests/framework/test_LHS_Sampler.xml
+```  
+
+Replace `/path/to/` to the actual path to `raven` folder.
+
+
+---------
+## __Method 2__: Install RAVEN from source through conda
+
+### install raven libraries
 ```
 cd raven
 ./scripts/establish_conda_env.sh --install
@@ -46,10 +71,6 @@ The `establish_conda_env.sh` process is maintained to provide the best libraries
 **Experimental Features:**
 - Use Mamba to install RAVEN which can accelerate the installation process:
                             **./scripts/establish_conda_env.sh --mamba** 
-
-- Use “pip” to install RAVEN (https://pypi.org/project/raven-framework/) 
-                                    **pip install raven-framework**
-These should work on Linux, Mac OS and Windows.  After installation, the raven_framework command can be used to run raven.
 
 ### Compiling RAVEN
 ```
