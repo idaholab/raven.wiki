@@ -27,13 +27,28 @@ in the Windows PATH. The PATH can be updated in two different ways:
 ## Resolve SSL errors caused by INL Zscaler before install RAVEN (Only for INL machines) 
 
 * Download https://certstore.inl.gov/pki/CAINLROOT_B64.crt 
-* Configure `conda` and `git` to trust INL's certificate authority. Open the ```GitBash``` (or Windows PowerShell) and cd into the folder where you want to install RAVEN (e.g., projects)
+*  __Method 1__: Configure `conda` and `git` to trust INL's certificate authority. Open the ```GitBash``` (or Windows PowerShell) and cd into the folder where you want to install RAVEN (e.g., projects)
 
 ```posh
 C:\projects> export REQUESTS_CA_BUNDLE=C:\\path\\to\\CAINLROOT_B64.crt 
 C:\projects> export SSL_CERT_FILE=C:\\path\\to\\CAINLROOT_B64.crt 
+C:\projects> export CURL_CA_BUNDLE=C:\\path\\to\\CAINLROOT_B64.crt 
 C:\projects> git config --global http.sslcainfo C:\\path\\to\\CAINLROOT_B64.crt  
 ``` 
+
+* __Method 2__: Configure `conda` to trust INL's certificate authority. Manually place the certificates in the environmental folder. `Windows search bar -> edit environment variables for your account -> New -> Variable name is name of certificate, value is location of certificate, etc..`
+
+![1](https://github.com/idaholab/raven/assets/7321071/0ab890da-00e4-49bf-b240-73973c2692ef)
+
+![2](https://github.com/idaholab/raven/assets/7321071/1233b9ae-3a15-49c4-8a7b-2dcfe7031beb)
+
+![3](https://github.com/idaholab/raven/assets/7321071/ca2eb837-6998-4582-a55f-c992710e3ea3)
+
+![4](https://github.com/idaholab/raven/assets/7321071/87b82477-6748-4aaa-a920-29a2d56ca9e5)
+
+![5](https://github.com/idaholab/raven/assets/7321071/93e0a714-2d48-4de0-ad12-6474f1103326)
+
+
 
 ## Clone RAVEN
 Open the ```GitBash``` (or Windows PowerShell) and cd into the folder where you want to install RAVEN (e.g., projects)
