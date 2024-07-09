@@ -36,7 +36,7 @@ C:\projects> export CURL_CA_BUNDLE=C:\\path\\to\\CAINLROOT_B64.crt
 C:\projects> git config --global http.sslcainfo C:\\path\\to\\CAINLROOT_B64.crt  
 ``` 
 
-* __Method 2__: Configure `conda` to trust INL's certificate authority. Manually place the certificates in the environmental folder. `Windows search bar -> edit environment variables for your account -> New -> Variable name is name of certificate, value is location of certificate, etc..`
+* __Method 2__: Configure `conda` to trust INL's certificate authority. Manually place the certificates in the environmental folder. `Windows search bar -> edit environment variables for your account -> New -> Variable name is name of certificate, value is location of certificate, etc..` You can following these steps to set up environment variables for `REQUESTS_CA_BUNDLE`, `SSL_CERT_FILE`, and `CURL_CA_BUNDLE`.
 
 ![1](https://github.com/idaholab/raven/assets/7321071/0ab890da-00e4-49bf-b240-73973c2692ef)
 
