@@ -12,7 +12,7 @@ Note that to install libraries, you need to clone the RAVEN repository (see belo
 ### Resolve SSL errors caused by INL Zscaler before install RAVEN (Only for INL machines) 
 
 * Download https://certstore.inl.gov/pki/CAINLROOT_B64.crt 
-* Configure `conda` and `git` to trust INL's certificate authority. Open the ```GitBash``` (or Windows PowerShell) and cd into the folder where you want to install RAVEN (e.g., projects)
+* Configure `conda` and `git` to trust INL's certificate authority. Open the ```terminal``` and cd into the folder where you want to install RAVEN (e.g., projects)
 
 ```posh
 [~/projects]> export REQUESTS_CA_BUNDLE=/path/to/CAINLROOT_B64.crt
