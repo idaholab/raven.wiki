@@ -1,7 +1,7 @@
 # Installing RAVEN on Windows
 
 Installing RAVEN on Windows is a simple process:
-* Install prerequisites, such as `git`, `conda`, and `c` compilers
+* Install prerequisites, such as `git`, `conda`, and `c` compilers (note that `c` compiler is not needed for a pip install)
 * Clone RAVEN from `GitHub`
 * Compile and build RAVEN
 * Run tests
@@ -13,7 +13,7 @@ For Windows systems perform the following:
       ![Image: Git SCM Path](images/GitForWinAddPath.png)
     * Manually: Add the Git Bash in your PATH manually:
       ![Image: Add Git SCM Path](images/AddPathManually.png)
-* obtain the Microsoft's Build Tools for Visual Studio 2022 (in Tools for Visual Studio) from [here](https://www.visualstudio.com/downloads/). After downloading and running the Visual Studio installer, it will ask what features to install.  For building RAVEN, "Desktop development with C++" is needed at a minimum.  Installation of other Visual Studio features should be fine.
+* obtain the Microsoft's Build Tools for Visual Studio 2022 (in Tools for Visual Studio) from [here](https://www.visualstudio.com/downloads/). Note that if using a pip install, this is not required. After downloading and running the Visual Studio installer, it will ask what features to install.  For building RAVEN, "Desktop development with C++" is needed at a minimum.  Installation of other Visual Studio features should be fine.
      * ![build_tools_visual_studio](https://github.com/idaholab/raven/assets/7118148/c7006a81-f70e-4b58-b00e-e8b5fd4a8801)
      * ![desktop_development_visual_studio](https://github.com/idaholab/raven/assets/7118148/bcbcd029-98c8-462d-99c6-b0846822e3d9)
 
