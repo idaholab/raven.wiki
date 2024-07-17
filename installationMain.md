@@ -1,5 +1,6 @@
 The streamlined installation process for Microsoft Windows, Apple OSX, and Ubuntu are included and maintained in the RAVEN user manual.  This documentation is intended to mirror the user manual, and offer some additional alternatives and troubleshooting.
 
+
 ## [MAC](installationMAC)
 ## [Linux](installationLinux)
 ## [Windows](installationWindowsNew)
@@ -35,4 +36,21 @@ In order to compile the RAVEN docs perform the following:
 ```
 [~/projects/raven]> cd doc  
 [~/projects/raven/doc]> ./make_docs.sh 
+```
+
+# PIP install 
+
+RAVEN can be installed with PIP in Python 3.9 and 3.10.
+
+To install a Python 3.10 environment with conda use:
+
+```
+conda create -n raven_environment python=3.10
+conda activate raven_environment
+```
+
+To install with PIP:
+
+```
+pip install raven-framework
 ```
