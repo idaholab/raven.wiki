@@ -42,11 +42,11 @@ In order to compile the RAVEN docs perform the following:
 
 RAVEN can be installed with PIP in Python 3.9 and 3.10.
 
-To install a Python 3.10 environment with conda use:
+To create a Python 3.10 environment with conda use:
 
 ```
-conda create -n raven_environment python=3.10
-conda activate raven_environment
+conda create -n raven_libraries python=3.10
+conda activate raven_libraries
 ```
 
 To install with PIP:
