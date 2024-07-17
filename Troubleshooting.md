@@ -174,6 +174,41 @@ or if the LD_LIBRARY_PATH is already defined:
 LD_LIBRARY_PATH="/home/fred/miniconda3/envs/raven_libraries/lib/:$LD_LIBRARY_PATH"
 ```
 
+# invalid index-pack output error
+
+Example of this error:
+
+```
+git clone https://github.com/idaholab/raven.git
+Cloning into 'raven'...
+remote: Enumerating objects: 113201, done.
+remote: Counting objects: 100% (173/173), done.
+remote: Compressing objects: 100% (101/101), done.
+error: 6041 bytes of body are still expected88 MiB | 12.58 MiB/s
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+```
+
+This is a network problem, and your network provider might be able to help get this fixed.
+
+A work around is to do a shallow clone to decrease the amount of data transferred:
+
+```
+git clone https://github.com/idaholab/raven.git --depth 0
+```
+
+Later other commits can be added with (the below command grabs 100 more commits):
+```
+git fetch --deepen=100
+```
+
+or the complete history can be gotten (after the network issues are fixed):
+
+```
+git fetch --unshallow
+```
+
 # SSL Issues
 
 ## Network errors and diagnosis
