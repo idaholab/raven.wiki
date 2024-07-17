@@ -397,6 +397,13 @@ The amsc library can be manually compiled with setup.py
 cd ../raven/
 python setup.py build_ext build  install --install-platlib=`pwd`/src/contrib
 ```
+
+Running run_tests for a pip installed raven but with a tests from a clone. (note that plugins need to be installed with pip, or not installed in the clone):
+
+```
+./run_tests --re="user_guide" --tester-command RavenFramework raven_framework --skip-load-env
+```
+
 # Directory list:
 
 * crow - python libraries for RAVEN
