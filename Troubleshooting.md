@@ -195,7 +195,7 @@ This is a network problem, and your network provider might be able to help get t
 A work around is to do a shallow clone to decrease the amount of data transferred:
 
 ```
-git clone https://github.com/idaholab/raven.git --depth 0
+git clone https://github.com/idaholab/raven.git --depth 1
 ```
 
 Later other commits can be added with (the below command grabs 100 more commits):
