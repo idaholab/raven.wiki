@@ -10,14 +10,34 @@ See [Updating RAVEN](https://github.com/idaholab/raven/wiki/Updating-and-testing
 
 * If you want to run qsub test on HPC cluster, first you need to make sure RAVEN is installed correctly on the cluster, then
 you need to specify values for parameter ```<NodeParameter>``` and ```<RemoteRunCommand>``` inside ```<RunInfo>``` block. 
-Take INL SAWTOOTH for example, the ```<RunInfo>``` of your RAVEN XML input file will include the following specific information:
+Take INL Sawtooth (which uses PBS) for example, the ```<RunInfo>``` of your RAVEN XML input file will include the following specific information:
 ```
   <RunInfo>
     <NodeParameter>--hostfile</NodeParameter>
-    <clusterParameters>-P moose</clusterParameters>
+    <clusterParameters>-P neams</clusterParameters>
     <RemoteRunCommand>raven_ec_qsub_command.sh</RemoteRunCommand>
+    <mode>
+      pbs
+      <runQSUB/>
+    </mode>
   </RunInfo>
 ```
+For INL Bitterroot (which uses slurm) an example of what should be added to the ```<RunInfo>``` of your RAVEN XML input file is:
+```
+  <RunInfo>
+    <NodeParameter> --hostfile</NodeParameter>
+    <clusterParameters>--wckey=neams</clusterParameters>
+    <RemoteRunCommand>raven_ec_slurm_command.sh</RemoteRunCommand>
+    <mode>
+      slurm
+      <runSbatch />
+    </mode>
+  </RunInfo>
+
+```
+
+Note that RAVEN will combine RunInfo sections in multiple input files provided at the command line, so a Sawtooth and a Bitterroot runinfo could be created and then run like `raven_framework main.xml bitterroot.xml` and `raven_framework main.xml sawtooth.xml` to be able to switch which cluster paramaters are used.
+
 Also, please try to update the ```<clusterParameters>``` to your related PBS project name (http://hpcweb.inl.gov/home/pbs).
 The following is the example for ```raven_ec_qsub_command.sh``` that RAVEN is used for SAWTOOTH cluster
 ```
