@@ -398,7 +398,7 @@ cd ../raven/
 python setup.py build_ext build  install --install-platlib=`pwd`/src/contrib
 ```
 
-Running run_tests for a pip installed raven but with a tests from a clone. (note that plugins need to be installed with pip, or not installed in the clone):
+Running run_tests for a pip installed raven but with a tests from a clone. (note that plugins need to be installed with pip, or not installed in the clone. note that you may need to checkout the tag that matches the pip version to get this to work since the devel branch may have changed since the pip version was created.):
 
 ```
 ./run_tests --re="user_guide" --tester-command RavenFramework raven_framework --skip-load-env
