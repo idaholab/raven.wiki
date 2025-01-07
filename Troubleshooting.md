@@ -115,6 +115,21 @@ Linking packages ...
 sh-3.2# 
 ```
 
+# EnvironmentNotWritableError
+
+If you get an error when trying to initially create the conda environment like:
+```
+EnvironmentNotWritableError: The current user does not have write permissions to the target environment.
+  environment location: /usr/local/mambaforge/envs/raven_libraries
+```
+
+then there is an existing raven_libraries environment in a directory you cannot modify, so just give a new name for the libraries before running scripts/establish_conda_env.sh:
+
+```
+export RAVEN_LIBS_NAME=my_raven_libraries
+```
+
+
 # Missing crow libaries
 
 If there are problems with distribution1D or interpolationND these are problems with the crow libraries.  These can be built with ```./build_raven``` in the raven directory.
