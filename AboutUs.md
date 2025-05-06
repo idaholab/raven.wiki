@@ -1,5 +1,5 @@
 # WEB Page
-* [RAVEN](https://raven.inl.gov/)
+* [RAVEN](https://inl.gov/raven/)
 # History
 
 The RAVEN development started in 2012 at the Idaho National Laboratory (INL). The Department of Energy (DOE) programs that funded RAVEN are:
