@@ -24,15 +24,17 @@ RAVEN (https://inl.gov/raven/) is a flexible and multi-purpose uncertainty quant
  * [Advanced installation methods](installationAdvanced)
 
 ## Documents 
- * [Raven flyer](docs/Pop-up-Backdrop-RiskAnalysisVirtualENviroment-flyer.pdf) 
- * [Raven user manual](built_docs/raven_user_manual.pdf) [(release)](docs/raven_user_manual.pdf)
- * [User guide](built_docs/raven_user_guide.pdf) [(release)](docs/raven_user_guide.pdf)
- * [Theory manual](built_docs/raven_theory_manual.pdf) [(release)](docs/raven_theory_manual.pdf)
- * [Tests' documentation](docs/regression_tests_documentation.pdf)
- * [Analytical tests' documentation](built_docs/analytic_tests.pdf) [(release)](docs/analytic_tests.pdf)
- * [Workshop slide sets](workshop) 
- * [INL Open Source Contributor License Agreement for external contributors](docs/INL_OCLA_RAVEN.docx)
- * [Software Quality Assurance Page](RAVEN-Software-Quality-Assurance)
+ * Latest
+   * [Raven flyer](docs/Pop-up-Backdrop-RiskAnalysisVirtualENviroment-flyer.pdf) 
+   * [Raven user manual](built_docs/raven_user_manual.pdf)
+   * [User guide](built_docs/raven_user_guide.pdf)
+   * [Theory manual](built_docs/raven_theory_manual.pdf)
+   * [Tests' documentation](docs/regression_tests_documentation.pdf)
+   * [Analytical tests' documentation](built_docs/analytic_tests.pdf)
+   * [Workshop slide sets](workshop) 
+   * [INL Open Source Contributor License Agreement for external contributors](docs/INL_OCLA_RAVEN.docx)
+   * [Software Quality Assurance Page](RAVEN-Software-Quality-Assurance)
+* [Latest release](https://github.com/idaholab/raven/releases)
   
 ## Community
  * [About us](AboutUs) 
