@@ -62,19 +62,19 @@ VS Code allows launching python and using debugging tools. This allows us to set
 Add the following to the global or workspace `launch.json` file under `configurations`:
 ```json
     { "name": "RAVEN",
-      "type": "python",
+      "type": "debugpy",
       "request": "launch",
       "python": "${command:python.interpreterPath}",
       "program": "/Users/talbpw/projects/raven/raven_framework.py",
-      // "cwd": "/Users/talbpw/projects/raven/tests/framework/ROM/TimeSeries/SyntheticHistory",
-      // "args": ["fourier.xml"],
+      "cwd": "/Users/talbpw/projects/raven/tests/framework/ROM/TimeSeries/SyntheticHistory",
+      "args": ["fourier.xml"],
       "justMyCode": false,
       "args": ["${file}"]
     },
 ```
-Then, by changing the `cwd` and `args` entries, different RAVEN inputs can be executed.
+Then, by changing the `cwd` and `args` entries, different RAVEN inputs can be executed. `cwd` should point to the folder of the input you want RAVEN to run, and `args` should be the name of the RAVEN input file you're interested in running.
 
-- NOTE: The user paths must be changed from `/Users/talbpw` to the corresponding path on your machine!
+- NOTE: The user paths must be changed from `/Users/talbpw/projects` to the corresponding path on your machine!
 
 ## Remote-SSH to INL HPC on VS Code
 
